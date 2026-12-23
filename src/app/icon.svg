@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="United Pakistan emblem">
+  <defs>
+    <clipPath id="seal"><circle cx="256" cy="256" r="172"/></clipPath>
+    <clipPath id="halfR"><polygon points="512,0 512,512 0,512"/></clipPath>
+    <clipPath id="halfL"><polygon points="0,0 512,0 0,512"/></clipPath>
+    <g id="fist">
+      <path d="M52 62 L52 92 Q52 96 56 96 L70 96 Q74 96 74 92 L74 62 Q74 44 63 44 Q52 44 52 62 Z"/>
+      <path d="M76 62 L76 92 Q76 96 80 96 L94 96 Q98 96 98 92 L98 62 Q98 38 87 38 Q76 38 76 62 Z"/>
+      <path d="M100 62 L100 92 Q100 96 104 96 L118 96 Q122 96 122 92 L122 62 Q122 42 111 42 Q100 42 100 62 Z"/>
+      <path d="M124 62 L124 92 Q124 96 128 96 L142 96 Q146 96 146 92 L146 66 Q146 50 135 50 Q124 50 124 62 Z"/>
+      <path d="M50 112 Q50 88 74 88 L126 88 Q150 88 150 112 L150 152 Q150 176 126 176 L74 176 Q50 176 50 152 Z"/>
+      <path d="M74 172 L126 172 L126 196 Q126 204 118 204 L82 204 Q74 204 74 196 Z"/>
+      <path d="M50 106 L116 96 Q132 94 134 106 Q136 118 120 121 L54 131 Q38 133 36 121 Q34 109 50 106 Z"/>
+    </g>
+  </defs>
+
+  <circle cx="256" cy="256" r="252" fill="#E11B22"/>
+  <circle cx="256" cy="256" r="238" fill="#FFFFFF"/>
+
+  <circle cx="256" cy="256" r="172" fill="#E11B22"/>
+  <g clip-path="url(#seal)"><polygon points="512,0 512,512 0,512" fill="#FFFFFF"/></g>
+
+  <g clip-path="url(#seal)" stroke="#1A0A0A" stroke-width="2.4" stroke-linejoin="round">
+    <g clip-path="url(#halfL)"><use href="#fist" transform="translate(151 142) scale(1.05)" fill="#FFFFFF"/></g>
+    <g clip-path="url(#halfR)"><use href="#fist" transform="translate(151 142) scale(1.05)" fill="#E11B22"/></g>
+  </g>
+
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#E11B22" stroke-width="2"/>
+
+  <path d="M0 -11 L2.6 -3.4 L10.6 -3.4 L4.1 1.5 L6.6 9.2 L0 4.3 L-6.6 9.2 L-4.1 1.5 L-10.6 -3.4 L-2.6 -3.4 Z" fill="#E11B22" stroke="#1A0A0A" stroke-width="1" transform="translate(58 256)"/>
+  <path d="M0 -11 L2.6 -3.4 L10.6 -3.4 L4.1 1.5 L6.6 9.2 L0 4.3 L-6.6 9.2 L-4.1 1.5 L-10.6 -3.4 L-2.6 -3.4 Z" fill="#E11B22" stroke="#1A0A0A" stroke-width="1" transform="translate(454 256)"/>
+
+  <path id="arc" d="M 66 256 A 190 190 0 0 0 446 256" fill="none"/>
+  <text fill="#E11B22" font-family="Arial Narrow, Impact, sans-serif" font-size="46" font-weight="700" letter-spacing="2">
+    <textPath href="#arc" startOffset="50%" text-anchor="middle">UNITED PAKISTAN</textPath>
+  </text>
+</svg>

@@ -1,0 +1,2783 @@
+{
+  "WORKING_BUREAU_MEMBERS": [
+    {
+      "name": {
+        "en": "Dr. Sana Tariq",
+        "ur": "ڈاکٹر ثناء طارق"
+      },
+      "title": {
+        "en": "Bureau Chair",
+        "ur": "بیورو چیئر"
+      },
+      "image": "/images/archive/up-157349635914-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Karim Bhatti",
+        "ur": "کریم بھٹی"
+      },
+      "title": {
+        "en": "Secretary General",
+        "ur": "سیکریٹری جنرل"
+      },
+      "image": "/images/archive/up-150064876779-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Dr. Ayesha Rahman",
+        "ur": "ڈاکٹر عائشہ رحمٰن"
+      },
+      "title": {
+        "en": "Policy Director",
+        "ur": "ڈائریکٹر پالیسی"
+      },
+      "image": "/images/archive/up-143876168103-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Justice Tahir Khan",
+        "ur": "جسٹس طاہر خان"
+      },
+      "title": {
+        "en": "Legal Advisor",
+        "ur": "قانونی مشیر"
+      },
+      "image": "/images/archive/up-1560250097-0-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Saima Hussain",
+        "ur": "ثائمہ حسین"
+      },
+      "title": {
+        "en": "Organising Secretary",
+        "ur": "تنظیمی سیکریٹری"
+      },
+      "image": "/images/archive/up-1544005313-9-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Faisal Anwar",
+        "ur": "فیصل انور"
+      },
+      "title": {
+        "en": "Treasurer",
+        "ur": "خازن"
+      },
+      "image": "/images/archive/up-150700321116-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Nadia Iqbal",
+        "ur": "نادیہ اقبال"
+      },
+      "title": {
+        "en": "Communications Lead",
+        "ur": "رابطہ کار سربراہ"
+      },
+      "image": "/images/archive/up-149479010837-sm.jpg"
+    },
+    {
+      "name": {
+        "en": "Bilal Ahmed",
+        "ur": "بلال احمد"
+      },
+      "title": {
+        "en": "Youth Wing Convener",
+        "ur": "یوتھ ونگ کنوینر"
+      },
+      "image": "/images/archive/up-147209964578-sm.jpg"
+    }
+  ],
+  "UNITED_TIMES_ISSUES": [
+    {
+      "number": 18,
+      "title": {
+        "en": "The People's Decade",
+        "ur": "عوام کی دہائی"
+      },
+      "date": {
+        "en": "March 2026",
+        "ur": "مارچ 2026"
+      },
+      "topics": 9,
+      "pages": 84,
+      "image": "/images/journal-cover.jpg",
+      "color": "#C53030",
+      "summary": {
+        "en": "Marking eighteen issues with a stocktake of where the movement has reached, what we've won, and the long road still ahead.",
+        "ur": "اٹھارہ شماروں کی یاد منانا - تحریک کہاں پہنچی، ہم نے کیا جیتا، اور آگے کا لمبا راستہ۔"
+      }
+    },
+    {
+      "number": 17,
+      "title": {
+        "en": "After The Bailout",
+        "ur": "بیل آؤٹ کے بعد"
+      },
+      "date": {
+        "en": "November 2025",
+        "ur": "نومبر 2025"
+      },
+      "topics": 8,
+      "pages": 76,
+      "image": "/images/archive/up-1554224155-6-lg.jpg",
+      "color": "#1E3A8A",
+      "summary": {
+        "en": "Pakistan's twenty-third IMF programme expired in October. This issue asks the only honest question - what comes next, and who pays for it.",
+        "ur": "پاکستان کا تیئسواں آئی ایم ایف پروگرام اکتوبر میں ختم ہوا۔ یہ شمارہ صرف ایمانداری کا سوال پوچھتا ہے - آگے کیا، اور قیمت کون چکائے گا؟"
+      }
+    },
+    {
+      "number": 16,
+      "title": {
+        "en": "Voices From The Floods",
+        "ur": "سیلابوں سے آوازیں"
+      },
+      "date": {
+        "en": "August 2025",
+        "ur": "اگست 2025"
+      },
+      "topics": 11,
+      "pages": 92,
+      "image": "/images/archive/up-1547683905-f-lg.jpg",
+      "color": "#0F766E",
+      "summary": {
+        "en": "Three years after the 2022 floods, dispatches from Sindh and South Punjab on what was rebuilt, what wasn't, and the climate adaptation we still owe ourselves.",
+        "ur": "2022 کے سیلابوں کے تین سال بعد، سندھ اور جنوبی پنجاب سے رپورٹیں کہ کیا دوبارہ بنا، کیا نہیں بنا، اور وہ موسمیاتی تیاری جو اب بھی ہم پر بقایا ہے۔"
+      }
+    },
+    {
+      "number": 15,
+      "title": {
+        "en": "The Federal Question",
+        "ur": "وفاقی سوال"
+      },
+      "date": {
+        "en": "April 2025",
+        "ur": "اپریل 2025"
+      },
+      "topics": 7,
+      "pages": 68,
+      "image": "/images/archive/up-158999805917-lg.jpg",
+      "color": "#7C2D12",
+      "summary": {
+        "en": "What does federalism actually mean for Balochistan, KP, Sindh and Punjab? Five constitutional scholars and five district organisers respond.",
+        "ur": "بلوچستان، خیبرپختونخوا، سندھ اور پنجاب کے لیے وفاق کا اصل مطلب کیا ہے؟ پانچ آئینی ماہرین اور پانچ ضلعی منتظمین جواب دیتے ہیں۔"
+      }
+    },
+    {
+      "number": 14,
+      "title": {
+        "en": "Women, Work, Wages",
+        "ur": "خواتین، کام، اجرت"
+      },
+      "date": {
+        "en": "December 2024",
+        "ur": "دسمبر 2024"
+      },
+      "topics": 10,
+      "pages": 80,
+      "image": "/images/archive/up-159311359833-lg.jpg",
+      "color": "#581C87",
+      "summary": {
+        "en": "From Lyari fish markets to Lahore garment factories, an issue dedicated to the women whose labour holds Pakistan together.",
+        "ur": "لیاری کی مچھلی منڈیوں سے لاہور کی گارمنٹ فیکٹریوں تک، ان خواتین کے نام شمارہ جن کی محنت پاکستان کو جوڑے رکھتی ہے۔"
+      }
+    },
+    {
+      "number": 13,
+      "title": {
+        "en": "A Foreign Policy Of Dignity",
+        "ur": "وقار کی خارجہ پالیسی"
+      },
+      "date": {
+        "en": "August 2024",
+        "ur": "اگست 2024"
+      },
+      "topics": 6,
+      "pages": 64,
+      "image": "/images/archive/up-1526470498-9-lg.jpg",
+      "color": "#92400E",
+      "summary": {
+        "en": "Why Pakistan's foreign policy must be re-anchored in our own neighbourhood - peace with India, partnership with the Global South, and independence from imperial blocs.",
+        "ur": "پاکستان کی خارجہ پالیسی کو اپنے خطے میں دوبارہ کیوں جڑنا چاہیے - بھارت کے ساتھ امن، گلوبل ساؤتھ کے ساتھ شراکت، اور سامراجی بلاکوں سے آزادی۔"
+      }
+    }
+  ],
+  "ROADMAP": [
+    {
+      "phase": {
+        "en": "Phase 1",
+        "ur": "مرحلہ ۱"
+      },
+      "title": {
+        "en": "Movement Expansion",
+        "ur": "تحریک کی توسیع"
+      },
+      "period": "2024–2025",
+      "status": "active",
+      "color": "#C53030",
+      "summary": {
+        "en": "Building the grassroots infrastructure for national change.",
+        "ur": "قومی تبدیلی کے لیے بنیادی ڈھانچے کی تعمیر۔"
+      },
+      "goals": [
+        {
+          "en": "Establish 2,000+ local chapters in every district",
+          "ur": "ہر ضلع میں 2,000 سے زیادہ مقامی شاخیں قائم کریں"
+        },
+        {
+          "en": "Recruit and train 50,000 community organisers",
+          "ur": "50,000 کمیونٹی منتظمین کی بھرتی اور تربیت کریں"
+        },
+        {
+          "en": "Grow membership from 2M to 5M active members",
+          "ur": "رکنیت کو 20 لاکھ سے 50 لاکھ فعال اراکین تک بڑھائیں"
+        },
+        {
+          "en": "Launch United Pakistan Youth Wing in 50 universities",
+          "ur": "50 یونیورسٹیوں میں متحدہ پاکستان یوتھ ونگ لانچ کریں"
+        },
+        {
+          "en": "Build a digital membership and donations platform",
+          "ur": "ڈیجیٹل رکنیت اور چندہ پلیٹ فارم بنائیں"
+        },
+        {
+          "en": "Establish the United Pakistan Policy Research Institute",
+          "ur": "متحدہ پاکستان پالیسی ریسرچ انسٹی ٹیوٹ قائم کریں"
+        }
+      ],
+      "kpis": [
+        {
+          "label": {
+            "en": "Districts with Chapters",
+            "ur": "شاخوں والے اضلاع"
+          },
+          "current": "85%",
+          "target": "100%"
+        },
+        {
+          "label": {
+            "en": "Trained Organisers",
+            "ur": "تربیت یافتہ منتظمین"
+          },
+          "current": "31,200",
+          "target": "50,000"
+        },
+        {
+          "label": {
+            "en": "University Chapters",
+            "ur": "یونیورسٹی شاخیں"
+          },
+          "current": "34",
+          "target": "50"
+        }
+      ]
+    },
+    {
+      "phase": {
+        "en": "Phase 2",
+        "ur": "مرحلہ ۲"
+      },
+      "title": {
+        "en": "Public Awareness",
+        "ur": "عوامی شعور"
+      },
+      "period": "2025–2026",
+      "status": "upcoming",
+      "color": "#B45309",
+      "summary": {
+        "en": "Making United Pakistan's manifesto a national conversation.",
+        "ur": "متحدہ پاکستان کے منشور کو ایک قومی گفتگو بنانا۔"
+      },
+      "goals": [
+        {
+          "en": "National media campaign across TV, radio, and digital platforms",
+          "ur": "ٹی وی، ریڈیو اور ڈیجیٹل پلیٹ فارمز پر قومی میڈیا مہم"
+        },
+        {
+          "en": "100+ town hall meetings in every province",
+          "ur": "ہر صوبے میں 100 سے زیادہ ٹاؤن ہال اجلاس"
+        },
+        {
+          "en": "Publication of detailed policy white papers",
+          "ur": "تفصیلی پالیسی وائٹ پیپرز کی اشاعت"
+        },
+        {
+          "en": "Partnership with civil society and trade unions",
+          "ur": "سول سوسائٹی اور ٹریڈ یونینوں کے ساتھ شراکت"
+        },
+        {
+          "en": "Launch UP TV — a dedicated digital news channel",
+          "ur": "یو پی ٹی وی لانچ — ایک مخصوص ڈیجیٹل نیوز چینل"
+        },
+        {
+          "en": "Manifesto translation into all regional languages",
+          "ur": "تمام علاقائی زبانوں میں منشور کا ترجمہ"
+        }
+      ],
+      "kpis": [
+        {
+          "label": {
+            "en": "Media Impressions",
+            "ur": "میڈیا امپریشنز"
+          },
+          "current": "0",
+          "target": "500M"
+        },
+        {
+          "label": {
+            "en": "Town Halls Held",
+            "ur": "ٹاؤن ہال منعقد"
+          },
+          "current": "0",
+          "target": "100+"
+        },
+        {
+          "label": {
+            "en": "Policy Papers",
+            "ur": "پالیسی پیپرز"
+          },
+          "current": "0",
+          "target": "25"
+        }
+      ]
+    },
+    {
+      "phase": {
+        "en": "Phase 3",
+        "ur": "مرحلہ ۳"
+      },
+      "title": {
+        "en": "Institutional Reform",
+        "ur": "ادارہ جاتی اصلاح"
+      },
+      "period": "2026–2028",
+      "status": "upcoming",
+      "color": "#1D4ED8",
+      "summary": {
+        "en": "Contesting elections and beginning the work of reform.",
+        "ur": "انتخابات میں حصہ لینا اور اصلاحات کا آغاز کرنا۔"
+      },
+      "goals": [
+        {
+          "en": "Contest elections at federal, provincial, and local government level",
+          "ur": "وفاقی، صوبائی اور مقامی حکومتی سطح پر انتخابات میں حصہ لیں"
+        },
+        {
+          "en": "Achieve 30%+ of National Assembly seats",
+          "ur": "قومی اسمبلی کی 30 فیصد سے زیادہ نشستیں حاصل کریں"
+        },
+        {
+          "en": "Introduce Electoral Reform Bill within first 90 days",
+          "ur": "پہلے 90 دنوں میں انتخابی اصلاحات بل متعارف کرائیں"
+        },
+        {
+          "en": "Pass Anti-Corruption and Asset Declaration legislation",
+          "ur": "انسداد بدعنوانی اور اثاثہ اعلامیہ قانون سازی منظور کریں"
+        },
+        {
+          "en": "Begin judicial reform process through parliamentary committee",
+          "ur": "پارلیمانی کمیٹی کے ذریعے عدالتی اصلاحات کا عمل شروع کریں"
+        },
+        {
+          "en": "Establish independent parliamentary oversight of military budget",
+          "ur": "فوجی بجٹ کی آزاد پارلیمانی نگرانی قائم کریں"
+        }
+      ],
+      "kpis": [
+        {
+          "label": {
+            "en": "Target NA Seats",
+            "ur": "ہدف قومی اسمبلی نشستیں"
+          },
+          "current": "—",
+          "target": "100+"
+        },
+        {
+          "label": {
+            "en": "Legislation Target",
+            "ur": "قانون سازی ہدف"
+          },
+          "current": "—",
+          "target": "Year 1: 12 Bills"
+        },
+        {
+          "label": {
+            "en": "Courts Reformed",
+            "ur": "اصلاح شدہ عدالتیں"
+          },
+          "current": "—",
+          "target": "District Level"
+        }
+      ]
+    },
+    {
+      "phase": {
+        "en": "Phase 4",
+        "ur": "مرحلہ ۴"
+      },
+      "title": {
+        "en": "National Transformation",
+        "ur": "قومی تبدیلی"
+      },
+      "period": "2028 onwards",
+      "status": "upcoming",
+      "color": "#065F46",
+      "summary": {
+        "en": "Full implementation of the people's manifesto.",
+        "ur": "عوامی منشور کا مکمل نفاذ۔"
+      },
+      "goals": [
+        {
+          "en": "Universal free education from primary through university",
+          "ur": "ابتدائی سے یونیورسٹی تک عالمگیر مفت تعلیم"
+        },
+        {
+          "en": "Universal public healthcare coverage in every district",
+          "ur": "ہر ضلع میں عالمگیر عوامی صحت کا احاطہ"
+        },
+        {
+          "en": "Judicial system fully independent and accessible to all",
+          "ur": "عدالتی نظام مکمل طور پر آزاد اور سب کے لیے قابل رسائی"
+        },
+        {
+          "en": "Economic reform: progressive taxation, minimum wage enforcement",
+          "ur": "معاشی اصلاح: ترقی پسند ٹیکس، کم از کم اجرت کا نفاذ"
+        },
+        {
+          "en": "Federal structure rebalanced — resources flow fairly to all provinces",
+          "ur": "وفاقی ڈھانچے کا توازن — وسائل تمام صوبوں میں منصفانہ طور پر تقسیم ہوں"
+        },
+        {
+          "en": "Pakistan recognised internationally as a model progressive democracy",
+          "ur": "پاکستان کو بین الاقوامی سطح پر ایک نمونہ ترقی پسند جمہوریت کے طور پر تسلیم کریں"
+        }
+      ],
+      "kpis": [
+        {
+          "label": {
+            "en": "Literacy Rate Target",
+            "ur": "خواندگی شرح ہدف"
+          },
+          "current": "60%",
+          "target": "95%"
+        },
+        {
+          "label": {
+            "en": "Healthcare Coverage",
+            "ur": "صحت کا احاطہ"
+          },
+          "current": "45%",
+          "target": "100%"
+        },
+        {
+          "label": {
+            "en": "Corruption Index",
+            "ur": "بدعنوانی انڈیکس"
+          },
+          "current": "Bottom 30%",
+          "target": "Top 50% globally"
+        }
+      ]
+    }
+  ],
+  "EVENTS": [
+    {
+      "title": {
+        "en": "Grand Unity Rally — Lahore",
+        "ur": "عظیم اتحاد جلسہ — لاہور"
+      },
+      "date": "Oct 24, 2024",
+      "location": "Minar-e-Pakistan Grounds",
+      "attendance": "500,000+",
+      "type": {
+        "en": "Rally",
+        "ur": "جلسہ"
+      },
+      "description": {
+        "en": "The largest political gathering in Lahore in 30 years. Half a million Pakistanis stood together to demand justice, accountability, and a new political dawn.",
+        "ur": "30 سالوں میں لاہور کا سب سے بڑا سیاسی اجتماع۔ پانچ لاکھ پاکستانی انصاف، جوابدہی اور ایک نئی سیاسی صبح کا مطالبہ کرنے کے لیے ایک ساتھ کھڑے ہوئے۔"
+      },
+      "image": "/images/event-lahore.jpg"
+    },
+    {
+      "title": {
+        "en": "Youth Convention — Karachi",
+        "ur": "یوتھ کنونشن — کراچی"
+      },
+      "date": "Oct 15, 2024",
+      "location": "Expo Centre, Karachi",
+      "attendance": "85,000",
+      "type": {
+        "en": "Convention",
+        "ur": "کنونشن"
+      },
+      "description": {
+        "en": "Pakistan's largest political youth convention. Three days of policy debates, leadership training, and the launch of UP's Youth Manifesto.",
+        "ur": "پاکستان کا سب سے بڑا سیاسی یوتھ کنونشن۔ پالیسی مباحثوں، قیادت کی تربیت اور یو پی کے یوتھ منشور کے اجراء کے تین دن۔"
+      },
+      "image": "/images/event-karachi-youth.jpg"
+    },
+    {
+      "title": {
+        "en": "Long March to Islamabad",
+        "ur": "اسلام آباد لانگ مارچ"
+      },
+      "date": "Oct 5, 2024",
+      "location": "D-Chowk, Islamabad",
+      "attendance": "200,000+",
+      "type": {
+        "en": "March",
+        "ur": "مارچ"
+      },
+      "description": {
+        "en": "A week-long march from Lahore to Islamabad culminating in a historic gathering at D-Chowk, demanding immediate electoral reform.",
+        "ur": "لاہور سے اسلام آباد تک ایک ہفتے طویل مارچ جو ڈی چوک میں ایک تاریخی اجتماع پر ختم ہوا، فوری انتخابی اصلاحات کا مطالبہ کرتے ہوئے۔"
+      },
+      "image": "/images/event-islamabad-march.jpg"
+    },
+    {
+      "title": {
+        "en": "Workers Conference — Peshawar",
+        "ur": "ورکرز کانفرنس — پشاور"
+      },
+      "date": "Sep 28, 2024",
+      "location": "Qayyum Stadium",
+      "attendance": "40,000",
+      "type": {
+        "en": "Conference",
+        "ur": "کانفرنس"
+      },
+      "description": {
+        "en": "United Pakistan's first dedicated workers and labour conference, bringing together trade union leaders from across KPK and FATA.",
+        "ur": "متحدہ پاکستان کی پہلی مخصوص ورکرز اور لیبر کانفرنس، کے پی کے اور فاٹا کے تمام حصوں سے ٹریڈ یونین لیڈروں کو اکٹھا کرتی ہے۔"
+      },
+      "image": "/images/event-peshawar-workers.jpg"
+    },
+    {
+      "title": {
+        "en": "Women's Rights Summit — Islamabad",
+        "ur": "خواتین کے حقوق سمٹ — اسلام آباد"
+      },
+      "date": "Sep 12, 2024",
+      "location": "Convention Centre",
+      "attendance": "15,000",
+      "type": {
+        "en": "Summit",
+        "ur": "سمٹ"
+      },
+      "description": {
+        "en": "A landmark summit on women's rights in Pakistan. Lawyers, activists, and policymakers presented concrete legislative proposals.",
+        "ur": "پاکستان میں خواتین کے حقوق پر ایک تاریخ ساز سمٹ۔ وکلاء، سرگرم کارکنوں اور پالیسی سازوں نے ٹھوس قانون سازی کی تجاویز پیش کیں۔"
+      },
+      "image": "/images/event-women-summit.jpg"
+    },
+    {
+      "title": {
+        "en": "Karachi Night Rally",
+        "ur": "کراچی نائٹ ریلی"
+      },
+      "date": "Aug 14, 2024",
+      "location": "Shahrah-e-Faisal",
+      "attendance": "1,000,000+",
+      "type": {
+        "en": "Rally",
+        "ur": "جلسہ"
+      },
+      "description": {
+        "en": "Independence Day rally. One million Pakistanis took to Karachi's main boulevard to declare: we are not done fighting for the Pakistan that was promised.",
+        "ur": "یوم آزادی جلسہ۔ دس لاکھ پاکستانیوں نے کراچی کی مرکزی شاہراہ پر اعلان کرنے کے لیے نکلے: ہم اس پاکستان کے لیے لڑنا بند نہیں کریں گے جس کا وعدہ کیا گیا تھا۔"
+      },
+      "image": "/images/event-karachi-night.jpg"
+    }
+  ],
+  "IDEOLOGIES": [
+    {
+      "slug": "socialism",
+      "title": {
+        "en": "Socialism",
+        "ur": "سوشلزم"
+      },
+      "short": {
+        "en": "Economic equality through fair distribution of resources and public ownership.",
+        "ur": "وسائل کی منصفانہ تقسیم اور عوامی ملکیت کے ذریعے معاشی مساوات۔"
+      },
+      "long": {
+        "en": "United Pakistan's socialist vision rejects the concentration of wealth in elite hands. We believe essential industries — energy, water, transport, and healthcare — must serve the people, not private profit. Our model draws on the best of progressive economics: strong labour protections, progressive taxation, universal social services, and government investment in infrastructure. We do not seek to abolish private enterprise — we seek to ensure it operates within a framework of justice and accountability. Every worker deserves a living wage. Every family deserves a secure home. These are not luxuries — they are rights.",
+        "ur": "متحدہ پاکستان کا سوشلسٹ وژن دولت کے اشرافیہ کے ہاتھوں میں ارتکاز کو رد کرتا ہے۔ ہم یقین رکھتے ہیں کہ ضروری صنعتیں — توانائی، پانی، نقل و حمل اور صحت — نجی منافع کے لیے نہیں بلکہ عوام کی خدمت کے لیے ہونی چاہئیں۔ ہمارا ماڈل ترقی پسند معاشیات کے بہترین اصولوں پر مبنی ہے: مضبوط محنت کشوں کے حقوق، ترقی پسند ٹیکس، عالمگیر سماجی خدمات، اور بنیادی ڈھانچے میں حکومتی سرمایہ کاری۔ ہم نجی کاروبار کو ختم کرنے کی کوشش نہیں کرتے — ہم یہ یقینی بنانا چاہتے ہیں کہ یہ انصاف اور جوابدہی کے دائرے میں کام کرے۔ ہر مزدور ایک قابلِ زندگی اجرت کا مستحق ہے۔ ہر خاندان ایک محفوظ گھر کا مستحق ہے۔ یہ عیاشی نہیں — یہ حقوق ہیں۔"
+      },
+      "pillars": [
+        {
+          "en": "Universal Basic Services",
+          "ur": "عالمگیر بنیادی خدمات"
+        },
+        {
+          "en": "Progressive Taxation",
+          "ur": "ترقی پسند ٹیکس"
+        },
+        {
+          "en": "Labour Rights & Living Wages",
+          "ur": "محنت کشوں کے حقوق اور معقول اجرت"
+        },
+        {
+          "en": "Public Ownership of Utilities",
+          "ur": "افادیت کی عوامی ملکیت"
+        },
+        {
+          "en": "Wealth Redistribution Through Policy",
+          "ur": "پالیسی کے ذریعے دولت کی منصفانہ تقسیم"
+        }
+      ],
+      "color": "#C53030"
+    },
+    {
+      "slug": "nationalism",
+      "title": {
+        "en": "Nationalism",
+        "ur": "قوم پرستی"
+      },
+      "short": {
+        "en": "Unwavering commitment to Pakistan's sovereignty and cultural heritage.",
+        "ur": "پاکستان کی خودمختاری اور ثقافتی ورثے کے تئیں غیر متزلزل عزم۔"
+      },
+      "long": {
+        "en": "Our nationalism is not the narrow, exclusionary kind that pits Pakistanis against each other. It is a nationalism of shared destiny — rooted in the belief that every citizen, regardless of province, ethnicity, or mother tongue, belongs equally to this land and has an equal stake in its future. We oppose foreign interference in Pakistan's political economy. We will renegotiate exploitative trade and debt agreements. We will build a military and foreign policy doctrine that serves Pakistani interests — not the interests of global powers. Our flag is a promise to every Pakistani.",
+        "ur": "ہماری قوم پرستی وہ تنگ، خارجی قسم نہیں جو پاکستانیوں کو ایک دوسرے کے خلاف کھڑا کرے۔ یہ مشترکہ تقدیر کی قوم پرستی ہے — اس یقین پر مبنی کہ ہر شہری، چاہے کسی بھی صوبے، نسل یا مادری زبان سے ہو، اس سرزمین کا یکساں حصہ ہے اور اس کے مستقبل میں برابر کا حصہ دار ہے۔ ہم پاکستان کی سیاسی معیشت میں بیرونی مداخلت کی مخالفت کرتے ہیں۔ ہم استحصالی تجارت اور قرض کے معاہدوں پر دوبارہ گفت و شنید کریں گے۔ ہم ایک ایسا فوجی اور خارجہ پالیسی نظریہ تعمیر کریں گے جو پاکستانی مفادات کی خدمت کرے — نہ کہ عالمی طاقتوں کے مفادات کی۔ ہمارا پرچم ہر پاکستانی سے ایک وعدہ ہے۔"
+      },
+      "pillars": [
+        {
+          "en": "Sovereignty Over Foreign Debt",
+          "ur": "بیرونی قرضے پر خودمختاری"
+        },
+        {
+          "en": "Independent Foreign Policy",
+          "ur": "آزاد خارجہ پالیسی"
+        },
+        {
+          "en": "Cultural Heritage Preservation",
+          "ur": "ثقافتی ورثے کا تحفظ"
+        },
+        {
+          "en": "Provincial Equality & Federalism",
+          "ur": "صوبائی مساوات اور وفاقیت"
+        },
+        {
+          "en": "National Identity Through Pluralism",
+          "ur": "تکثیریت کے ذریعے قومی شناخت"
+        }
+      ],
+      "color": "#B45309"
+    },
+    {
+      "slug": "secularism",
+      "title": {
+        "en": "Secularism",
+        "ur": "سیکولرازم"
+      },
+      "short": {
+        "en": "Governance rooted in law and reason, equal rights for all faiths.",
+        "ur": "قانون اور عقل پر مبنی حکمرانی، تمام مذاہب کے لیے مساوی حقوق۔"
+      },
+      "long": {
+        "en": "Secularism does not mean hostility to religion — it means the state belongs equally to all citizens. In Pakistan, where dozens of ethnic and religious communities coexist, a secular state is the only fair state. Laws must be grounded in reason and human rights, not in the dictates of any single religious interpretation. United Pakistan will protect the right to practice any faith freely. We will reform blasphemy laws that are routinely weaponised against minorities. We will ensure equal citizenship for Christians, Hindus, Ahmadis, Shia, and all communities. Faith is a personal and community matter — the state has no business in the mosque, the church, or the temple.",
+        "ur": "سیکولرازم کا مطلب مذہب دشمنی نہیں — اس کا مطلب ہے کہ ریاست تمام شہریوں کی یکساں ملکیت ہے۔ پاکستان میں، جہاں درجنوں نسلی اور مذہبی برادریاں ایک ساتھ رہتی ہیں، ایک سیکولر ریاست ہی واحد منصفانہ ریاست ہے۔ قوانین کی بنیاد عقل اور انسانی حقوق پر ہونی چاہیے، نہ کہ کسی ایک مذہبی تشریح کے احکامات پر۔ متحدہ پاکستان کسی بھی مذہب پر آزادانہ عمل کرنے کے حق کی حفاظت کرے گا۔ ہم توہین رسالت کے قوانین میں اصلاح کریں گے جو اقلیتوں کے خلاف ہتھیار کے طور پر استعمال ہوتے ہیں۔ ہم مسیحیوں، ہندوؤں، احمدیوں، شیعوں اور تمام برادریوں کے لیے یکساں شہریت یقینی بنائیں گے۔ عقیدہ ایک ذاتی اور سماجی معاملہ ہے — ریاست کو مسجد، گرجاگھر یا مندر میں کوئی دخل نہیں۔"
+      },
+      "pillars": [
+        {
+          "en": "Equal Citizenship for All Faiths",
+          "ur": "تمام مذاہب کے لیے یکساں شہریت"
+        },
+        {
+          "en": "Blasphemy Law Reform",
+          "ur": "توہین رسالت قانون میں اصلاح"
+        },
+        {
+          "en": "Minority Rights Enforcement",
+          "ur": "اقلیتی حقوق کا نفاذ"
+        },
+        {
+          "en": "Separation of Religious & State Law",
+          "ur": "مذہبی اور ریاستی قانون کی علیحدگی"
+        },
+        {
+          "en": "Protection of Religious Sites & Freedom",
+          "ur": "مذہبی مقامات اور آزادی کا تحفظ"
+        }
+      ],
+      "color": "#1D4ED8"
+    },
+    {
+      "slug": "national-democracy",
+      "title": {
+        "en": "National Democracy",
+        "ur": "قومی جمہوریت"
+      },
+      "short": {
+        "en": "True representation through transparent elections and accountable institutions.",
+        "ur": "شفاف انتخابات اور جوابدہ اداروں کے ذریعے حقیقی نمائندگی۔"
+      },
+      "long": {
+        "en": "Pakistan's democratic institutions have been captured — by generals, by dynastic politicians, by feudal lords who pass constituencies to their children like inherited land. United Pakistan will break this cycle. We demand an independent Election Commission free from political interference. We demand an independent judiciary that cannot be bought or intimidated. We demand a parliament that actually legislates, and a civil service that serves citizens — not the political class. Democracy is not just elections every five years — it is the daily accountability of power to the people.",
+        "ur": "پاکستان کے جمہوری اداروں کو قبضہ میں لے لیا گیا ہے — جرنیلوں، موروثی سیاستدانوں، اور جاگیرداروں نے جو حلقے اپنے بچوں کو وراثت میں دیتے ہیں۔ متحدہ پاکستان اس چکر کو توڑے گا۔ ہم ایک آزاد الیکشن کمیشن کا مطالبہ کرتے ہیں جو سیاسی مداخلت سے پاک ہو۔ ہم ایک آزاد عدلیہ کا مطالبہ کرتے ہیں جو خریدی یا ڈرائی نہ جا سکے۔ ہم ایک ایسی پارلیمنٹ کا مطالبہ کرتے ہیں جو واقعی قانون سازی کرے، اور ایک سول سروس جو شہریوں کی خدمت کرے — سیاسی طبقے کی نہیں۔ جمہوریت صرف پانچ سال بعد انتخابات نہیں ہے — یہ اقتدار کی عوام کے سامنے روزانہ جوابدہی ہے۔"
+      },
+      "pillars": [
+        {
+          "en": "Electoral Reform & Independent Commission",
+          "ur": "انتخابی اصلاحات اور آزاد کمیشن"
+        },
+        {
+          "en": "Judicial Independence",
+          "ur": "عدالتی آزادی"
+        },
+        {
+          "en": "Civil Service Accountability",
+          "ur": "سول سروس کی جوابدہی"
+        },
+        {
+          "en": "Decentralisation of Power",
+          "ur": "اقتدار کی لامرکزیت"
+        },
+        {
+          "en": "Anti-Dynasty & Merit-Based Politics",
+          "ur": "موروثی سیاست مخالف اور میرٹ پر مبنی سیاست"
+        }
+      ],
+      "color": "#065F46"
+    },
+    {
+      "slug": "national-unity",
+      "title": {
+        "en": "National Unity",
+        "ur": "قومی اتحاد"
+      },
+      "short": {
+        "en": "Bridging provincial, ethnic, and cultural divides into one unified Pakistani identity.",
+        "ur": "صوبائی، نسلی اور ثقافتی اختلافات کو ایک متحد پاکستانی شناخت میں ضم کرنا۔"
+      },
+      "long": {
+        "en": "The greatest threat to Pakistan is not external — it is internal fracture. Decades of divide-and-rule politics have set Punjabis against Sindhis, Pashtuns against Baloch, the powerful against the marginalised. United Pakistan refuses this game. We believe in a federalism where every province is genuinely equal, where resources flow fairly, where no one is made to feel like a second-class Pakistani because of where they were born or what language they speak. We will invest heavily in conflict-affected regions like Balochistan and KPK. We will listen to marginalised voices. National unity is not imposed — it is earned through justice.",
+        "ur": "پاکستان کو سب سے بڑا خطرہ بیرونی نہیں — یہ اندرونی انتشار ہے۔ تقسیم کرو اور حکومت کرو کی دہائیوں کی سیاست نے پنجابیوں کو سندھیوں کے خلاف، پشتونوں کو بلوچوں کے خلاف، طاقتوروں کو پسماندہ لوگوں کے خلاف کھڑا کیا ہے۔ متحدہ پاکستان اس کھیل سے انکار کرتا ہے۔ ہم ایسے وفاق پر یقین رکھتے ہیں جہاں ہر صوبہ حقیقتاً برابر ہو، جہاں وسائل منصفانہ طور پر تقسیم ہوں، جہاں کوئی پاکستانی اپنی پیدائش کی جگہ یا بولی جانے والی زبان کی وجہ سے دوسرے درجے کا پاکستانی نہ سمجھا جائے۔ ہم بلوچستان اور کے پی کے جیسے متاثرہ علاقوں میں بھاری سرمایہ کاری کریں گے۔ ہم پسماندہ آوازوں کو سنیں گے۔ قومی اتحاد مسلط نہیں کیا جاتا — یہ انصاف کے ذریعے حاصل کیا جاتا ہے۔"
+      },
+      "pillars": [
+        {
+          "en": "Fair Resource Distribution to All Provinces",
+          "ur": "تمام صوبوں میں منصفانہ وسائل کی تقسیم"
+        },
+        {
+          "en": "Investment in Conflict-Affected Regions",
+          "ur": "متاثرہ علاقوں میں سرمایہ کاری"
+        },
+        {
+          "en": "Multilingual Policy & Education",
+          "ur": "کثیر لسانی پالیسی اور تعلیم"
+        },
+        {
+          "en": "Indigenous Rights Recognition",
+          "ur": "مقامی حقوق کی پہچان"
+        },
+        {
+          "en": "Inter-Provincial Dialogue Institutions",
+          "ur": "بین الصوبائی مکالمے کے ادارے"
+        }
+      ],
+      "color": "#7C3AED"
+    }
+  ],
+  "COLUMNS": [
+    {
+      "title": {
+        "en": "Why The Elite Fear Us",
+        "ur": "اشرافیہ ہم سے کیوں ڈرتی ہے"
+      },
+      "author": {
+        "en": "Dr. Sana Tariq",
+        "ur": "ڈاکٹر ثناء طارق"
+      },
+      "date": {
+        "en": "April 18, 2026",
+        "ur": "18 اپریل 2026"
+      },
+      "read": 7,
+      "category": {
+        "en": "Politics",
+        "ur": "سیاست"
+      },
+      "excerpt": {
+        "en": "When two million Pakistanis march through Karachi without a single corporate sponsor, the message is clear - the era of top-down politics is ending.",
+        "ur": "جب بیس لاکھ پاکستانی بغیر کسی کارپوریٹ سرپرستی کے کراچی میں مارچ کرتے ہیں، تو پیغام واضح ہے - اوپر سے نیچے کی سیاست کا دور ختم ہو رہا ہے۔"
+      },
+      "image": "/images/archive/up-159311359833-lg.jpg",
+      "imageAlt": {
+        "en": "Crowd at a large outdoor protest — hero for Why The Elite Fear Us by Dr. Sana Tariq (Politics).",
+        "ur": "بڑے بیرونی احتجاج میں ہجوم — «اشرافیہ ہم سے کیوں ڈرتی ہے»، ڈاکٹر ثناء طارق (سیاست) کی مرکزی تصویر۔"
+      },
+      "body": {
+        "en": "For seventy years, Pakistan's politics has been a closed conversation between three or four families and the institutions that protect them. Elections came and went. Generals came and went. The names on the ballot changed. The conversation did not.\n\nWhat happened in Karachi on the 14th of April was different. Two million people gathered without a single corporate sponsor, without a single feudal landlord chartering buses, without a single network of patronage holding the crowd together. They came because they decided to come.\n\nThis is what terrifies the elite. Not our numbers - they have outnumbered popular movements before. Not our slogans - slogans can be co-opted. What terrifies them is the realisation that politics no longer flows downward from drawing rooms, but upward from neighbourhoods, factories, campuses and farms.\n\nThe old politics survived because most Pakistanis believed it was the only politics possible. That belief is dying. And without it, the structures of elite privilege cannot stand. We are not begging for a seat at their table. We are building a different table.",
+        "ur": "ستر سال سے پاکستان کی سیاست تین چار خاندانوں اور انہیں تحفظ دینے والے اداروں کے درمیان ایک بند گفتگو رہی ہے۔ انتخابات آئے اور گئے۔ جنرل آئے اور گئے۔ بیلٹ پر نام بدلے۔ گفتگو نہیں بدلی۔\n\n14 اپریل کو کراچی میں جو ہوا وہ مختلف تھا۔ بیس لاکھ افراد بغیر کسی کارپوریٹ سرپرستی کے، بغیر کسی جاگیردار کے بسیں کرائے پر لیے، بغیر کسی سرپرستی کے نیٹ ورک کے ہجوم کو سنبھالے بغیر اکٹھے ہوئے۔ وہ آئے کیونکہ انہوں نے فیصلہ کیا کہ آنا ہے۔\n\nیہی چیز اشرافیہ کو خوفزدہ کرتی ہے۔ ہماری تعداد نہیں - وہ پہلے بھی عوامی تحریکوں سے بڑی رہی ہیں۔ ہمارے نعرے نہیں - نعرے ہائی جیک کیے جا سکتے ہیں۔ انہیں جس بات سے ڈر لگتا ہے وہ یہ احساس ہے کہ سیاست اب ڈرائنگ روموں سے نیچے نہیں آتی، بلکہ محلوں، فیکٹریوں، کیمپسوں اور کھیتوں سے اوپر اٹھتی ہے۔"
+      }
+    },
+    {
+      "title": {
+        "en": "The IMF Is Not Our Friend",
+        "ur": "آئی ایم ایف ہمارا دوست نہیں"
+      },
+      "author": {
+        "en": "Dr. Ayesha Rahman",
+        "ur": "ڈاکٹر عائشہ رحمٰن"
+      },
+      "date": {
+        "en": "April 14, 2026",
+        "ur": "14 اپریل 2026"
+      },
+      "read": 9,
+      "category": {
+        "en": "Economy",
+        "ur": "معیشت"
+      },
+      "excerpt": {
+        "en": "Three decades of structural adjustment have hollowed out Pakistan's productive economy. We need an exit strategy, not another bailout.",
+        "ur": "تین دہائیوں کی ساختی ایڈجسٹمنٹ نے پاکستان کی پیداواری معیشت کو کھوکھلا کر دیا ہے۔ ہمیں ایک اور بیل آؤٹ نہیں، ایک خروج کی حکمت عملی چاہیے۔"
+      },
+      "image": "/images/archive/up-159311359833-lg.jpg",
+      "imageAlt": {
+        "en": "Financial charts and data on screens — hero for The IMF Is Not Our Friend by Dr. Ayesha Rahman (Economy).",
+        "ur": "اسکرینوں پر مالیاتی چارٹس اور ڈیٹا — «آئی ایم ایف ہمارا دوست نہیں»، ڈاکٹر عائشہ رحمٰن (معیشت) کی مرکزی تصویر۔"
+      },
+      "body": {
+        "en": "Every government in Pakistan since the late 1980s has gone to the IMF. Every government has come back with the same prescription: cut subsidies, raise indirect taxes, devalue the rupee, sell state assets, repeat. Three decades of this medicine have left the patient in worse shape than before.\n\nThe IMF is not a charity. It is a creditor. Its prescriptions serve the interests of its largest shareholders - the same governments and financial institutions that benefit from a weak rupee, cheap Pakistani exports, and a captive consumer market.\n\nA United Pakistan economic policy must begin with the recognition that no country has ever industrialised under structural adjustment. We need productive investment, strategic protection of nascent industries, progressive taxation that captures wealth not just consumption, and a sovereign monetary policy oriented toward full employment.",
+        "ur": "1980 کی دہائی کے آخر سے پاکستان کی ہر حکومت آئی ایم ایف کے پاس گئی ہے۔ ہر حکومت ایک ہی نسخے کے ساتھ واپس آئی ہے: سبسڈی ختم کرو، بالواسطہ ٹیکس بڑھاؤ، روپے کی قدر گراؤ، ریاستی اثاثے بیچو، دہراؤ۔ تین دہائیوں کی اس دوا نے مریض کو پہلے سے بدتر حالت میں چھوڑ دیا ہے۔\n\nآئی ایم ایف کوئی خیراتی ادارہ نہیں۔ یہ ایک قرض دہندہ ہے۔ اس کے نسخے اپنے سب سے بڑے شیئر ہولڈرز کے مفادات کی خدمت کرتے ہیں - وہی حکومتیں اور مالیاتی ادارے جو کمزور روپے، سستے پاکستانی برآمدات اور ایک قیدی صارف منڈی سے فائدہ اٹھاتے ہیں۔\n\nمتحدہ پاکستان کی معاشی پالیسی کا آغاز اس اعتراف سے ہونا چاہیے کہ کوئی ملک ساختی ایڈجسٹمنٹ کے تحت صنعتی نہیں ہوا۔ ہمیں پیداواری سرمایہ کاری، نوزائیدہ صنعتوں کا تزویراتی تحفظ، ترقی پسند ٹیکس، اور مکمل روزگار کی طرف مرکوز خود مختار مالیاتی پالیسی چاہیے۔"
+      }
+    },
+    {
+      "title": {
+        "en": "Women on the Frontline",
+        "ur": "محاذ پر خواتین"
+      },
+      "author": {
+        "en": "Saima Hussain",
+        "ur": "ثائمہ حسین"
+      },
+      "date": {
+        "en": "April 9, 2026",
+        "ur": "9 اپریل 2026"
+      },
+      "read": 6,
+      "category": {
+        "en": "Society",
+        "ur": "معاشرہ"
+      },
+      "excerpt": {
+        "en": "From Lyari fisherwomen to Lahore factory workers, women are the backbone of this movement. They demand more than tokenism.",
+        "ur": "لیاری کی ماہی گیر خواتین سے لاہور کی فیکٹری کارکنوں تک، خواتین اس تحریک کی ریڑھ کی ہڈی ہیں۔ وہ علامتی نمائندگی سے زیادہ کا مطالبہ کرتی ہیں۔"
+      },
+      "image": "/images/archive/up-159311359833-lg.jpg",
+      "imageAlt": {
+        "en": "Group of women together in discussion — hero for Women on the Frontline by Saima Hussain (Society).",
+        "ur": "بات چیت میں اکٹھی خواتین کا گروہ — «محاذ پر خواتین»، ثائمہ حسین (معاشرہ) کی مرکزی تصویر۔"
+      },
+      "body": {
+        "en": "Walk into any United Pakistan organising meeting in any of our 120 districts and one fact will hit you immediately: the women are doing the work. They run the phone banks. They organise the door-knocking shifts. They train new members. They write the meeting agendas.\n\nThis is not new. Women have always been the invisible backbone of Pakistani political organising - from the Aurat March to the Lady Health Workers' strike to the Okara military farms protests. What is new is that we are no longer willing to be invisible.\n\nA movement that demands justice for the people of Pakistan cannot reproduce the patriarchy of the society it seeks to transform.",
+        "ur": "ہمارے 120 اضلاع میں سے کسی بھی متحدہ پاکستان کی منظم میٹنگ میں جائیں اور ایک حقیقت آپ کے سامنے فوراً واضح ہو جائے گی: کام خواتین کر رہی ہیں۔ وہ فون بینک چلاتی ہیں۔ وہ گھر گھر مہم کی شفٹیں منظم کرتی ہیں۔ وہ نئے ارکان کی تربیت کرتی ہیں۔ وہ میٹنگ کے ایجنڈے لکھتی ہیں۔\n\nیہ کوئی نئی بات نہیں۔ خواتین ہمیشہ پاکستانی سیاسی تنظیم سازی کی غیر مرئی ریڑھ کی ہڈی رہی ہیں - عورت مارچ سے لیڈی ہیلتھ ورکرز کی ہڑتال تک اوکاڑہ ملٹری فارمز کے احتجاج تک۔ جو نیا ہے وہ یہ کہ ہم اب غیر مرئی رہنے پر تیار نہیں۔\n\nایک تحریک جو پاکستان کے عوام کے لیے انصاف کا مطالبہ کرتی ہے وہ اس معاشرے کی پدر شاہی کو دہرا نہیں سکتی جسے وہ تبدیل کرنا چاہتی ہے۔"
+      }
+    },
+    {
+      "title": {
+        "en": "Rethinking Our Region",
+        "ur": "ہمارے خطے پر نظر ثانی"
+      },
+      "author": {
+        "en": "Faisal Anwar",
+        "ur": "فیصل انور"
+      },
+      "date": {
+        "en": "April 3, 2026",
+        "ur": "3 اپریل 2026"
+      },
+      "read": 11,
+      "category": {
+        "en": "Foreign Policy",
+        "ur": "خارجہ پالیسی"
+      },
+      "excerpt": {
+        "en": "A people-centred foreign policy must put dignity first - peace with neighbours, solidarity with the Global South, and independence from imperial blocs.",
+        "ur": "ایک عوام پر مرکوز خارجہ پالیسی کو وقار کو پہلے رکھنا چاہیے - ہمسایوں کے ساتھ امن، گلوبل ساؤتھ کے ساتھ یکجہتی، اور سامراجی بلاکوں سے آزادی۔"
+      },
+      "image": "/images/archive/up-1526470498-9-lg.jpg",
+      "imageAlt": {
+        "en": "World map and travel planning — hero for Rethinking Our Region by Faisal Anwar (Foreign Policy).",
+        "ur": "دنیا کا نقشہ اور سفر کی منصوبہ بندی — «ہمارے خطے پر نظر ثانی»، فیصل انور (خارجہ پالیسی) کی مرکزی تصویر۔"
+      },
+      "body": {
+        "en": "Pakistan's foreign policy has been written in Washington, Riyadh, Beijing and Brussels - in any capital, it sometimes seems, except Islamabad. We have been a frontline state in the Cold War, a frontline state in the War on Terror, a frontline state in the Belt and Road, and a frontline state in whatever comes next.\n\nA United Pakistan foreign policy will be guided by three principles. First, peace with our neighbours - including India, Afghanistan and Iran - pursued patiently and without preconditions. Second, solidarity with the Global South through trade, knowledge sharing and joint diplomacy. Third, independence from imperial blocs.",
+        "ur": "پاکستان کی خارجہ پالیسی واشنگٹن، ریاض، بیجنگ اور برسلز میں لکھی گئی ہے - کسی بھی دارالحکومت میں، بعض اوقات لگتا ہے، سوائے اسلام آباد کے۔ ہم سرد جنگ میں فرنٹ لائن ریاست رہے، دہشت گردی کے خلاف جنگ میں فرنٹ لائن ریاست رہے، بیلٹ اینڈ روڈ میں فرنٹ لائن ریاست رہے، اور آگے جو بھی آئے گا اس میں فرنٹ لائن ریاست رہیں گے۔\n\nمتحدہ پاکستان کی خارجہ پالیسی تین اصولوں پر مبنی ہو گی۔ پہلا، اپنے ہمسایوں کے ساتھ امن - بشمول بھارت، افغانستان اور ایران - صبر کے ساتھ اور بغیر شرائط کے۔ دوسرا، گلوبل ساؤتھ کے ساتھ یکجہتی - افریقہ، لاطینی امریکہ، جنوب مشرقی ایشیا - تجارت، علم کے تبادلے اور مشترکہ سفارت کاری کے ذریعے۔ تیسرا، سامراجی بلاکوں سے آزادی۔"
+      }
+    },
+    {
+      "title": {
+        "en": "The Songs We Sing at Rallies",
+        "ur": "ہم جلسوں میں جو گیت گاتے ہیں"
+      },
+      "author": {
+        "en": "Karim Bhatti",
+        "ur": "کریم بھٹی"
+      },
+      "date": {
+        "en": "March 27, 2026",
+        "ur": "27 مارچ 2026"
+      },
+      "read": 5,
+      "category": {
+        "en": "Culture",
+        "ur": "ثقافت"
+      },
+      "excerpt": {
+        "en": "Every revolution has a soundtrack. From Faiz to Junoon to the qawwals of Multan, our movement sings in many voices and one demand - justice.",
+        "ur": "ہر انقلاب کا اپنا ساؤنڈ ٹریک ہے۔ فیض سے جنون اور ملتان کے قوالوں تک، ہماری تحریک بہت سی آوازوں اور ایک مطالبے میں گاتی ہے - انصاف۔"
+      },
+      "image": "/images/archive/up-142996271445-lg.jpg",
+      "imageAlt": {
+        "en": "Concert crowd with stage lights — hero for The Songs We Sing at Rallies by Karim Bhatti (Culture).",
+        "ur": "اسٹیج لائٹس کے ساتھ کنسرٹ کا ہجوم — «ہم جلسوں میں جو گیت گاتے ہیں»، کریم بھٹی (ثقافت) کی مرکزی تصویر۔"
+      },
+      "body": {
+        "en": "I have walked at the front of perhaps fifty United Pakistan rallies and I can tell you: the music is what makes the march. Without it, you have a crowd. With it, you have a movement.\n\nIn Lahore, it is Faiz Ahmed Faiz - Bol ki lab azad hain tere - sung by hundreds of thousands. In Karachi, it is Junoon's Sayonee. In Multan, the qawwals come out and the crowd listens.\n\nA revolution is not only a programme. It is a culture.",
+        "ur": "میں نے شاید پچاس متحدہ پاکستان جلسوں میں سب سے آگے چل کر کہا ہے: موسیقی ہی مارچ کو بناتی ہے۔ اس کے بغیر آپ کے پاس ہجوم ہوتا ہے۔ اس کے ساتھ آپ کے پاس ایک تحریک ہوتی ہے۔\n\nلاہور میں، یہ فیض احمد فیض ہے - بول کہ لب آزاد ہیں تیرے۔ کراچی میں، یہ جنون کا سائیونی ہے۔ ملتان میں، قوال نکلتے ہیں اور ہجوم سنتا ہے۔\n\nانقلاب صرف ایک پروگرام نہیں ہے۔ یہ ایک ثقافت ہے۔"
+      }
+    }
+  ],
+  "MANIFESTO": [
+    {
+      "slug": "education",
+      "title": {
+        "en": "Education",
+        "ur": "تعلیم"
+      },
+      "color": "#7C3AED",
+      "quote": {
+        "en": "Knowledge is the weapon of revolution.",
+        "ur": "علم انقلاب کا ہتھیار ہے۔"
+      },
+      "overview": {
+        "en": "Pakistan's education system is one of the most unequal in the world. Elite private schools and universities produce one Pakistan; crumbling government schools produce another. We will end this two-tier system and build a single, world-class national education system available to every Pakistani child.",
+        "ur": "پاکستان کا تعلیمی نظام دنیا کے سب سے غیر مساوی نظاموں میں سے ایک ہے۔ اشرافیہ کے نجی اسکول اور یونیورسٹیاں ایک پاکستان بناتے ہیں؛ گرتے ہوئے سرکاری اسکول دوسرا پاکستان۔ ہم اس دو درجاتی نظام کو ختم کریں گے اور ہر پاکستانی بچے کے لیے ایک واحد، عالمی معیار کا قومی تعلیمی نظام قائم کریں گے۔"
+      },
+      "policies": [
+        {
+          "title": {
+            "en": "Universal Free Education",
+            "ur": "عالمگیر مفت تعلیم"
+          },
+          "detail": {
+            "en": "Free, quality education from nursery to undergraduate level for all Pakistani citizens, funded through progressive taxation and reallocation of military-heavy budgets.",
+            "ur": "تمام پاکستانی شہریوں کے لیے نرسری سے انڈر گریجویٹ سطح تک مفت، معیاری تعلیم، ترقی پسند ٹیکس اور فوجی بھاری بجٹ کی دوبارہ تخصیص سے مالی اعانت۔"
+          }
+        },
+        {
+          "title": {
+            "en": "National Curriculum Reform",
+            "ur": "قومی نصاب اصلاح"
+          },
+          "detail": {
+            "en": "A single unified national curriculum, taught in regional mother tongues with Urdu and English as additional languages. Focus on critical thinking, science, and technology.",
+            "ur": "ایک واحد یکساں قومی نصاب، علاقائی مادری زبانوں میں پڑھایا جائے گا جس میں اردو اور انگریزی اضافی زبانوں کے طور پر شامل ہوں گی۔ تنقیدی سوچ، سائنس اور ٹیکنالوجی پر توجہ۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Teacher Revolution",
+            "ur": "اساتذہ کا انقلاب"
+          },
+          "detail": {
+            "en": "Triple teacher salaries, raise entry requirements, and create a national teachers academy. The most important profession in the country must attract the best people.",
+            "ur": "اساتذہ کی تنخواہیں تین گنا کریں، داخلے کی ضروریات بڑھائیں اور ایک قومی اساتذہ اکیڈمی قائم کریں۔ ملک کے سب سے اہم پیشے کو بہترین لوگ اپنی طرف راغب کرنے چاہئیں۔"
+          }
+        },
+        {
+          "title": {
+            "en": "100,000 New School Buildings",
+            "ur": "ایک لاکھ نئی اسکول عمارات"
+          },
+          "detail": {
+            "en": "A national programme to build, repair, and fully equip 100,000 school buildings across Pakistan, prioritising rural and under-served areas.",
+            "ur": "پاکستان بھر میں ایک لاکھ اسکول عمارات بنانے، مرمت کرنے اور مکمل آلات سے لیس کرنے کا قومی پروگرام، دیہی اور کم خدمت والے علاقوں کو ترجیح دیتے ہوئے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "University Expansion",
+            "ur": "یونیورسٹیوں کی توسیع"
+          },
+          "detail": {
+            "en": "Establish 10 new public research universities, one in each major regional city, with free tuition for all enrolled students.",
+            "ur": "ہر بڑے علاقائی شہر میں ایک ایک، 10 نئی عوامی تحقیقی یونیورسٹیاں قائم کریں، تمام داخل شدہ طلباء کے لیے مفت ٹیوشن کے ساتھ۔"
+          }
+        }
+      ],
+      "target": {
+        "en": "95% literacy rate by 2030. Every child in school by 2026.",
+        "ur": "2030 تک 95 فیصد خواندگی کی شرح۔ 2026 تک ہر بچہ اسکول میں۔"
+      }
+    },
+    {
+      "slug": "healthcare",
+      "title": {
+        "en": "Healthcare",
+        "ur": "صحت"
+      },
+      "color": "#C53030",
+      "quote": {
+        "en": "No Pakistani should die because they cannot afford treatment.",
+        "ur": "کوئی پاکستانی اس لیے نہ مرے کیونکہ وہ علاج کے لیے ادا نہیں کر سکتا۔"
+      },
+      "overview": {
+        "en": "Pakistan's public health system is in collapse. Out-of-pocket healthcare spending is catastrophically high for average families. A child's chance of surviving birth depends almost entirely on their parents' income. This is not acceptable in any civilised society.",
+        "ur": "پاکستان کا عوامی صحت کا نظام تباہ حال ہے۔ اوسط خاندانوں کے لیے صحت کے اخراجات انتہائی زیادہ ہیں۔ بچے کی پیدائش کا موقع تقریباً مکمل طور پر والدین کی آمدنی پر منحصر ہے۔ یہ کسی بھی مہذب معاشرے میں قابل قبول نہیں ہے۔"
+      },
+      "policies": [
+        {
+          "title": {
+            "en": "Universal Public Healthcare",
+            "ur": "عالمگیر عوامی صحت"
+          },
+          "detail": {
+            "en": "Every Pakistani citizen will have access to free primary, secondary, and emergency healthcare through a revitalised national public health system.",
+            "ur": "ہر پاکستانی شہری کو ایک نئے عوامی صحت کے نظام کے ذریعے مفت بنیادی، ثانوی اور ہنگامی صحت کی خدمات تک رسائی حاصل ہوگی۔"
+          }
+        },
+        {
+          "title": {
+            "en": "10,000 New Community Health Centres",
+            "ur": "10,000 نئے کمیونٹی ہیلتھ سنٹر"
+          },
+          "detail": {
+            "en": "One community health centre per 10,000 people, staffed with doctors, nurses, and pharmacists, providing free essential medicines and services.",
+            "ur": "ہر 10,000 افراد کے لیے ایک کمیونٹی ہیلتھ سنٹر، ڈاکٹروں، نرسوں اور فارماسسٹوں سے لیس، مفت ضروری دوائیں اور خدمات فراہم کریں گے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Doctor & Nurse Retention",
+            "ur": "ڈاکٹروں اور نرسوں کو برقرار رکھنا"
+          },
+          "detail": {
+            "en": "Triple public sector medical salaries to end the brain drain of Pakistani healthcare professionals to the Gulf and beyond.",
+            "ur": "سرکاری شعبے کی طبی تنخواہیں تین گنا کریں تاکہ پاکستانی صحت کے پیشہ ور افراد کا خلیج اور دیگر ممالک جانے کا سلسلہ ختم ہو۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Mental Health Revolution",
+            "ur": "دماغی صحت کا انقلاب"
+          },
+          "detail": {
+            "en": "Pakistan has 10 psychiatrists per million people. We will establish mental health departments in every district hospital and train 20,000 community mental health workers.",
+            "ur": "پاکستان میں فی 10 لاکھ افراد پر صرف 10 نفسیاتی ڈاکٹر ہیں۔ ہم ہر ضلع کے ہسپتال میں دماغی صحت کے شعبے قائم کریں گے اور 20,000 کمیونٹی دماغی صحت کارکن تیار کریں گے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Clean Water for All",
+            "ur": "سب کے لیے صاف پانی"
+          },
+          "detail": {
+            "en": "A national clean water infrastructure programme. Contaminated water causes more Pakistani deaths than terrorism. This ends.",
+            "ur": "ایک قومی صاف پانی کا بنیادی ڈھانچہ پروگرام۔ آلودہ پانی دہشت گردی سے زیادہ پاکستانی اموات کا سبب بنتا ہے۔ یہ ختم ہوگا۔"
+          }
+        }
+      ],
+      "target": {
+        "en": "Universal health coverage by 2028. Zero maternal deaths from preventable causes by 2030.",
+        "ur": "2028 تک عالمگیر صحت کا احاطہ۔ 2030 تک قابل علاج وجوہات سے زچہ کی کوئی اموات نہ ہوں۔"
+      }
+    },
+    {
+      "slug": "judicial-reform",
+      "title": {
+        "en": "Judicial Reform",
+        "ur": "عدالتی اصلاح"
+      },
+      "color": "#1D4ED8",
+      "quote": {
+        "en": "Justice delayed is justice denied — and Pakistan's courts have denied justice for decades.",
+        "ur": "انصاف میں تاخیر انصاف سے انکار ہے — اور پاکستان کی عدالتیں دہائیوں سے انصاف سے انکار کرتی رہی ہیں۔"
+      },
+      "overview": {
+        "en": "The average civil case in Pakistan's courts takes 10–15 years to resolve. The poor cannot afford lawyers. The powerful can afford to delay justice indefinitely. The judiciary has been repeatedly weaponised for political purposes. We will build a judicial system that is genuinely independent, fast, and accessible to all.",
+        "ur": "پاکستان کی عدالتوں میں ایک اوسط دیوانی مقدمے کو حل ہونے میں 10 سے 15 سال لگتے ہیں۔ غریب وکیل کی فیس ادا نہیں کر سکتا۔ طاقتور انصاف کو غیر معینہ مدت تک ملتوی کر سکتے ہیں۔ عدلیہ کو بار بار سیاسی مقاصد کے لیے ہتھیار بنایا گیا۔ ہم ایک ایسا عدالتی نظام بنائیں گے جو حقیقتاً آزاد، تیز اور سب کے لیے قابل رسائی ہو۔"
+      },
+      "policies": [
+        {
+          "title": {
+            "en": "Judicial Independence Act",
+            "ur": "عدالتی آزادی ایکٹ"
+          },
+          "detail": {
+            "en": "Constitutional amendment to fully insulate the Supreme Court and High Courts from executive and military interference in appointments, transfers, and decisions.",
+            "ur": "تقرریوں، تبادلوں اور فیصلوں میں ایگزیکٹو اور فوجی مداخلت سے سپریم کورٹ اور ہائی کورٹس کو مکمل طور پر محفوظ کرنے کے لیے آئینی ترمیم۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Case Resolution Timeline",
+            "ur": "مقدمے کی تصفیہ مدت"
+          },
+          "detail": {
+            "en": "Mandatory resolution timelines: 30 days for criminal bail hearings, 1 year for criminal trials, 2 years for major civil cases.",
+            "ur": "لازمی تصفیہ مدت: فوجداری ضمانت سماعت کے لیے 30 دن، فوجداری مقدمات کے لیے 1 سال، بڑے دیوانی مقدمات کے لیے 2 سال۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Legal Aid for All",
+            "ur": "سب کے لیے قانونی امداد"
+          },
+          "detail": {
+            "en": "A National Legal Aid Service providing free representation for all citizens who cannot afford a lawyer — in criminal, civil, and family law matters.",
+            "ur": "ایک قومی قانونی امداد سروس جو تمام شہریوں کو مفت نمائندگی فراہم کرتی ہے جو وکیل کی فیس ادا نہیں کر سکتے — فوجداری، دیوانی اور خاندانی قانون کے معاملات میں۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Anti-Corruption Courts",
+            "ur": "انسداد بدعنوانی عدالتیں"
+          },
+          "detail": {
+            "en": "Dedicated fast-track anti-corruption courts with mandatory asset declarations for all public officials, and automatic prosecution of those who lie.",
+            "ur": "تمام سرکاری اہلکاروں کے لیے لازمی اثاثہ اعلامیوں کے ساتھ مخصوص فاسٹ ٹریک انسداد بدعنوانی عدالتیں، اور جھوٹ بولنے والوں کے خلاف خودکار مقدمہ بازی۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Police Reform",
+            "ur": "پولیس اصلاح"
+          },
+          "detail": {
+            "en": "Depoliticise police appointments. Establish a Civilian Police Oversight Board. End the culture of political deployment of police against opponents.",
+            "ur": "پولیس تقرریوں کو سیاست سے پاک کریں۔ سویلین پولیس نگرانی بورڈ قائم کریں۔ مخالفین کے خلاف پولیس کی سیاسی تعیناتی کی ثقافت ختم کریں۔"
+          }
+        }
+      ],
+      "target": {
+        "en": "Average case resolution under 2 years by 2028. 100% of citizens with access to legal representation.",
+        "ur": "2028 تک اوسط مقدمے کی تصفیہ 2 سال سے کم۔ تمام شہریوں کو قانونی نمائندگی تک 100 فیصد رسائی۔"
+      }
+    },
+    {
+      "slug": "economic-reform",
+      "title": {
+        "en": "Economic Reform",
+        "ur": "معاشی اصلاح"
+      },
+      "color": "#B45309",
+      "quote": {
+        "en": "An economy that works for everyone — not just for those who already have everything.",
+        "ur": "ایک ایسی معیشت جو سب کے لیے کام کرے — نہ کہ صرف ان کے لیے جن کے پاس سب کچھ پہلے سے ہے۔"
+      },
+      "overview": {
+        "en": "Pakistan's economy has been structurally designed to benefit the top 1%. The agricultural feudal class pays almost no taxes. Industrial and business elites use loopholes and connections to avoid their obligations. The middle class and working poor bear a disproportionate tax burden.",
+        "ur": "پاکستان کی معیشت کو ساختیاتی طور پر سرفہرست 1 فیصد کے فائدے کے لیے ڈیزائن کیا گیا ہے۔ زرعی جاگیردار طبقہ تقریباً کوئی ٹیکس نہیں دیتا۔ صنعتی اور کاروباری اشرافیہ اپنی ذمہ داریوں سے بچنے کے لیے خامیوں اور تعلقات کا استعمال کرتے ہیں۔ متوسط طبقہ اور محنت کش غریب ایک غیر متناسب ٹیکس کا بوجھ اٹھاتے ہیں۔"
+      },
+      "policies": [
+        {
+          "title": {
+            "en": "Progressive Income Tax",
+            "ur": "ترقی پسند آمدنی ٹیکس"
+          },
+          "detail": {
+            "en": "A genuinely progressive tax system that raises effective rates on incomes above Rs. 5 million per year, while cutting the GST burden on essential goods consumed by the poor.",
+            "ur": "ایک حقیقی معنوں میں ترقی پسند ٹیکس نظام جو سالانہ 50 لاکھ روپے سے زیادہ آمدنی پر موثر شرحیں بڑھاتا ہے، جبکہ غریبوں کے استعمال شدہ ضروری اشیاء پر جی ایس ٹی کا بوجھ کم کرتا ہے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Agricultural Tax Reform",
+            "ur": "زرعی ٹیکس اصلاح"
+          },
+          "detail": {
+            "en": "End the exemption of large landowners from income tax. Pakistan loses an estimated Rs. 700 billion per year from untaxed agricultural income of large feudals.",
+            "ur": "بڑے زمینداروں کو آمدنی ٹیکس سے استثنیٰ ختم کریں۔ پاکستان کو بڑے جاگیرداروں کی غیر ٹیکس شدہ زرعی آمدنی سے سالانہ تقریباً 700 ارب روپے کا نقصان ہوتا ہے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Minimum Wage Enforcement",
+            "ur": "کم از کم اجرت کا نفاذ"
+          },
+          "detail": {
+            "en": "Raise and enforce the minimum wage nationally. Establish labour inspectorates with real power to prosecute wage theft.",
+            "ur": "قومی سطح پر کم از کم اجرت بڑھائیں اور نافذ کریں۔ اجرت چوری کے خلاف مقدمہ چلانے کی حقیقی طاقت کے ساتھ لیبر انسپکٹوریٹ قائم کریں۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Domestic Industry Investment",
+            "ur": "ملکی صنعت میں سرمایہ کاری"
+          },
+          "detail": {
+            "en": "A Rs. 500 billion National Development Fund to invest in Pakistani manufacturing, technology, and agriculture.",
+            "ur": "پاکستانی مینوفیکچرنگ، ٹیکنالوجی اور زراعت میں سرمایہ کاری کے لیے 500 ارب روپے کا قومی ترقیاتی فنڈ۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Debt Renegotiation",
+            "ur": "قرض کی دوبارہ گفت و شنید"
+          },
+          "detail": {
+            "en": "Renegotiate exploitative IMF and bilateral debt agreements that force austerity on working Pakistanis while leaving elite tax evasion untouched.",
+            "ur": "استحصالی آئی ایم ایف اور دو طرفہ قرض کے معاہدوں پر دوبارہ گفت و شنید کریں جو محنت کش پاکستانیوں پر کفایت شعاری مسلط کرتے ہیں جبکہ اشرافیہ کی ٹیکس چوری کو برقرار رکھتے ہیں۔"
+          }
+        }
+      ],
+      "target": {
+        "en": "Reduce income inequality (Gini coefficient) by 15 points by 2030. Formal employment up 40%.",
+        "ur": "2030 تک آمدنی میں عدم مساوات (جینی گنانک) کو 15 پوائنٹس کم کریں۔ باضابطہ روزگار میں 40 فیصد اضافہ۔"
+      }
+    },
+    {
+      "slug": "social-welfare",
+      "title": {
+        "en": "Social Welfare",
+        "ur": "سماجی بہبود"
+      },
+      "color": "#065F46",
+      "quote": {
+        "en": "The measure of a society is how it treats its most vulnerable members.",
+        "ur": "معاشرے کی پیمائش اس بات سے ہوتی ہے کہ وہ اپنے کمزور ترین اراکین کے ساتھ کیسا سلوک کرتا ہے۔"
+      },
+      "overview": {
+        "en": "Pakistan's social protection system covers less than 10% of those who need it. Women, the elderly, disabled persons, religious minorities, and the rural poor are systematically excluded from the prosperity they help create.",
+        "ur": "پاکستان کا سماجی تحفظ کا نظام اپنی ضرورت مندوں کے 10 فیصد سے بھی کم کو ڈھکتا ہے۔ خواتین، بزرگ، معذور افراد، مذہبی اقلیتیں اور دیہی غریب منظم طریقے سے اس خوشحالی سے خارج ہیں جسے بنانے میں وہ مدد کرتے ہیں۔"
+      },
+      "policies": [
+        {
+          "title": {
+            "en": "Universal Basic Income Pilot",
+            "ur": "عالمگیر بنیادی آمدنی پائلٹ"
+          },
+          "detail": {
+            "en": "A pilot Universal Basic Income programme for 500,000 families in the poorest districts, providing a monthly income floor of Rs. 25,000 per family.",
+            "ur": "غریب ترین اضلاع میں 5 لاکھ خاندانوں کے لیے ایک پائلٹ عالمگیر بنیادی آمدنی پروگرام، فی خاندان 25,000 روپے ماہانہ آمدنی کی بنیاد فراہم کرتا ہے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Women's Rights Enforcement",
+            "ur": "خواتین کے حقوق کا نفاذ"
+          },
+          "detail": {
+            "en": "Enforce existing inheritance laws. Criminalise marital rape. Establish 500 women's safety shelters nationwide. Mandatory 33% female representation in all public institutions.",
+            "ur": "موجودہ وراثت کے قوانین نافذ کریں۔ ازدواجی عصمت دری کو جرم قرار دیں۔ ملک بھر میں 500 خواتین کی حفاظتی پناہ گاہیں قائم کریں۔ تمام سرکاری اداروں میں 33 فیصد لازمی خواتین کی نمائندگی۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Disability Rights Act",
+            "ur": "معذوری کے حقوق ایکٹ"
+          },
+          "detail": {
+            "en": "A comprehensive Disability Rights Act mandating accessibility, employment quotas in public sector, and a dedicated monthly disability support payment.",
+            "ur": "ایک جامع معذوری کے حقوق ایکٹ جو سرکاری شعبے میں رسائی، روزگار کوٹہ اور ایک مخصوص ماہانہ معذوری امدادی ادائیگی کو لازمی قرار دیتا ہے۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Child Protection System",
+            "ur": "بچوں کا تحفظ نظام"
+          },
+          "detail": {
+            "en": "A national child protection service to address Pakistan's catastrophic child labour, malnutrition, and abuse crises.",
+            "ur": "پاکستان کے تباہ کن چائلڈ لیبر، غذائی قلت اور استحصال کے بحرانوں سے نمٹنے کے لیے ایک قومی بچوں کا تحفظ سروس۔"
+          }
+        },
+        {
+          "title": {
+            "en": "Elder Care Infrastructure",
+            "ur": "بزرگوں کی دیکھ بھال کا بنیادی ڈھانچہ"
+          },
+          "detail": {
+            "en": "Pakistan has no national elder care system. We will establish community elder care centres in every district, providing dignity and support to Pakistanis over 65.",
+            "ur": "پاکستان کا کوئی قومی بزرگ نگہداشت نظام نہیں ہے۔ ہم ہر ضلع میں کمیونٹی بزرگ نگہداشت مراکز قائم کریں گے، جو 65 سال سے زیادہ کے پاکستانیوں کو وقار اور مدد فراہم کریں۔"
+          }
+        }
+      ],
+      "target": {
+        "en": "Poverty rate below 10% by 2030. Zero child labour by 2028.",
+        "ur": "2030 تک غربت کی شرح 10 فیصد سے کم۔ 2028 تک صفر چائلڈ لیبر۔"
+      }
+    }
+  ],
+  "SOCIAL_LINKS": [
+    {
+      "id": "facebook",
+      "href": "https://www.facebook.com/unitedpakistan"
+    },
+    {
+      "id": "x",
+      "href": "https://x.com/unitedpakistan"
+    },
+    {
+      "id": "instagram",
+      "href": "https://www.instagram.com/unitedpakistan"
+    },
+    {
+      "id": "youtube",
+      "href": "https://www.youtube.com/@unitedpakistan"
+    },
+    {
+      "id": "tiktok",
+      "href": "https://www.tiktok.com/@unitedpakistan"
+    }
+  ],
+  "EN_DICT": {
+    "common": {
+      "brand": {
+        "siteName": "United Pakistan",
+        "tagline": "A movement for justice, equality, and systemic reform. The voice of the voiceless — united for a new Pakistan."
+      },
+      "actions": {
+        "joinNow": "Join Now",
+        "becomeMember": "Become a Member",
+        "readMore": "Read Excerpt",
+        "readArticle": "Read Article",
+        "readOnline": "Read Online",
+        "downloadPdf": "Download PDF",
+        "submit": "Send Message",
+        "sending": "Sending…",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "labels": {
+        "all": "All",
+        "target": "Target",
+        "active": "Active",
+        "latest": "Latest Issue",
+        "minRead": "min read",
+        "by": "By",
+        "pages": "pages",
+        "topics": "topics"
+      },
+      "states": {
+        "loading": "Loading...",
+        "empty": "No data available",
+        "error": "Something went wrong"
+      }
+    },
+    "layout": {
+      "nav": {
+        "home": "Home",
+        "ideologies": "Ideologies",
+        "manifesto": "Manifesto",
+        "gallery": "Gallery",
+        "news": "News",
+        "history": "History",
+        "about": "About",
+        "roadmap": "Roadmap",
+        "hierarchy": "Hierarchy",
+        "books": "Books",
+        "columns": "Columns",
+        "unitedTimes": "United Times",
+        "social": "Social",
+        "contact": "Contact",
+        "groups": {
+          "about": "About",
+          "vision": "Vision",
+          "publications": "Publications",
+          "media": "Media"
+        },
+        "languageGroupAria": "Language",
+        "themeGroupAria": "Color theme",
+        "langEnglish": "English",
+        "langUrdu": "Urdu",
+        "themeLightAria": "Use light theme",
+        "themeDarkAria": "Use dark theme"
+      },
+      "footer": {
+        "tagline": "A movement for justice, equality, and systemic reform. The voice of the voiceless — united for a new Pakistan.",
+        "rights": "© {year} United Pakistan. All Rights Reserved.",
+        "privacy": "Privacy Policy",
+        "sitemap": "Sitemap"
+      }
+    },
+    "home": {
+      "hero": {
+        "badge": "The Time Is Now",
+        "title": {
+          "main": "Power to the",
+          "accent": "People."
+        },
+        "subtitle": "A movement for justice, equality, and unyielding reform. Pakistan belongs to its people. It is time to take it back.",
+        "cta": {
+          "primary": "Join Now",
+          "secondary": "Become a Member"
+        }
+      },
+      "stats": {
+        "members": "Members",
+        "chapters": "Chapters",
+        "rallies": "Rallies",
+        "cities": "Cities"
+      },
+      "sections": {
+        "about": {
+          "tag": "About the Movement",
+          "heading": "We Are the",
+          "accent": "Storm.",
+          "body": "For decades, the system has worked only for the privileged few. United Pakistan is not just another political party — we are a revolution born from streets, universities, factories, and farms.",
+          "link": "Learn More"
+        },
+        "ideologies": {
+          "tag": "Ideological Foundation",
+          "heading": "Five",
+          "accent": "Pillars",
+          "link": "Explore All"
+        },
+        "history": {
+          "tag": "Our Story",
+          "heading": "Party",
+          "accent": "History",
+          "body": "From Pakistan's founding in 1947 to the birth of United Pakistan in 2015 — a movement rooted in decades of resistance, sacrifice, and the relentless pursuit of justice.",
+          "link": "Full Timeline",
+          "items": [
+            {
+              "year": "1947",
+              "title": "Foundation of Pakistan"
+            },
+            {
+              "year": "2015",
+              "title": "United Pakistan Founded"
+            },
+            {
+              "year": "2024",
+              "title": "The Movement Rises"
+            }
+          ]
+        },
+        "roadmap": {
+          "tag": "Strategic Vision",
+          "heading": "Our",
+          "accent": "Roadmap",
+          "link": "Full Strategy",
+          "active": "Active"
+        },
+        "manifesto": {
+          "tag": "Our Platform",
+          "heading": "The",
+          "accent": "Manifesto",
+          "link": "Read Full Manifesto"
+        },
+        "news": {
+          "tag": "Stay Updated",
+          "heading": "Latest",
+          "accent": "News",
+          "link": "All Updates"
+        },
+        "gallery": {
+          "tag": "On the Ground",
+          "heading": "Events",
+          "accent": "Gallery",
+          "link": "Full Gallery"
+        },
+        "books": {
+          "tag": "Read the Movement",
+          "heading": "Featured",
+          "accent": "Books",
+          "link": "All Books"
+        },
+        "columns": {
+          "tag": "Voices of the Movement",
+          "heading": "Latest",
+          "accent": "Columns",
+          "link": "All Columns"
+        },
+        "unitedTimes": {
+          "tag": "Quarterly Journal",
+          "heading": "United",
+          "accent": "Times",
+          "link": "All Issues",
+          "summary": "Read the official journal of the movement — long-form essays, dispatches and analysis published every three to four months."
+        },
+        "leadership": {
+          "tag": "Party Leadership",
+          "heading": "Working",
+          "accent": "Bureau",
+          "link": "Full Hierarchy"
+        }
+      },
+      "cta": {
+        "tag": "Join Us",
+        "heading": "Stand With the",
+        "accent": "Movement",
+        "body": "The revolution requires your voice. Whether you march, donate, or organise — every Pakistani has a role to play.",
+        "primary": "Join Now",
+        "secondary": "Become a Member"
+      }
+    },
+    "pages": {
+      "about": {
+        "heroTag": "Who We Are",
+        "heroTitle": "About",
+        "heroAccent": "United Pakistan",
+        "heroSubtitle": "A movement born from the streets, factories, and universities of Pakistan — demanding justice, equality, and a government that truly serves its people.",
+        "whyTag": "Why We Exist",
+        "whyHeading": "Why We",
+        "whyAccent": "Exist",
+        "whyP1": "For seventy-seven years since independence, Pakistan has cycled through military dictators, corrupt civilian governments, and sham democracies. The promises of 1947 — a just, equal, democratic Pakistan — remain unfulfilled. The elite have captured every institution: parliament, courts, the military, the civil service, the media.",
+        "whyP2": "United Pakistan was founded on a simple, radical premise: the people of Pakistan deserve better, and they are the only force capable of delivering it. Not another charismatic politician. Not a sympathetic general. The people — organised, informed, and united.",
+        "whyP3": "We are not a traditional political party. We are a mass movement that contests elections as a vehicle for change, not as an end in itself. Whether we are in government or in opposition, our purpose is the same: to build the power of working people and to dismantle the structures of elite privilege that have strangled Pakistan's potential.",
+        "founded": "Founded",
+        "foundedDesc": "In a community hall in Lahore's old city, 47 activists signed the founding charter.",
+        "members": "Active Members",
+        "membersDesc": "Across all four provinces and Pakistan-administered Kashmir.",
+        "chaptersLabel": "District Chapters",
+        "chaptersDesc": "On-the-ground organisation in every corner of Pakistan.",
+        "valuesTag": "What We Stand For",
+        "valuesHeading": "Our Core",
+        "valuesAccent": "Values",
+        "values": [
+          {
+            "title": "Absolute Justice",
+            "desc": "Justice cannot be purchased or delayed. Every Pakistani deserves equal access to a functioning legal system that protects their rights."
+          },
+          {
+            "title": "Economic Equality",
+            "desc": "An economy where the profits of growth are shared fairly. Where the worker who creates wealth shares in it. Where tax obligations fall on those with the most."
+          },
+          {
+            "title": "Institutional Integrity",
+            "desc": "Independent courts, a neutral civil service, a professional military that stays in its barracks, and a free press. These are the foundations of civilised governance."
+          },
+          {
+            "title": "Democratic Pluralism",
+            "desc": "Every Pakistani — regardless of province, faith, ethnicity, gender, or mother tongue — is an equal citizen with equal rights. Diversity is our strength."
+          },
+          {
+            "title": "Environmental Justice",
+            "desc": "Pakistan is among the most climate-vulnerable nations on earth. We demand climate justice globally and a green transition domestically."
+          },
+          {
+            "title": "People Power",
+            "desc": "Change does not come from the top down. It comes from millions of ordinary people who decide that enough is enough and will not accept the status quo."
+          }
+        ],
+        "quote": "\"We do not seek power for its own sake. We seek to change the conditions that make unjust power possible.\"",
+        "quoteSource": "— United Pakistan Founding Charter, 2015",
+        "ctaHeading": "Ready to",
+        "ctaAccent": "Join?",
+        "ctaBody": "The movement belongs to those who build it. Your voice, your time, your conviction — that is what changes nations.",
+        "ctaJoin": "Join Now",
+        "ctaIdeologies": "Our Ideologies"
+      },
+      "history": {
+        "heroTag": "Our Story",
+        "heroTitle": "Party",
+        "heroAccent": "History",
+        "heroSubtitle": "From Pakistan's founding in 1947 to the birth of United Pakistan in 2015 and the mass movement of 2024 — a timeline of resistance, sacrifice, and hope."
+      },
+      "roadmap": {
+        "heroTag": "Strategic Vision",
+        "heroTitle": "Our",
+        "heroAccent": "Roadmap",
+        "heroSubtitle": "Four phases. One goal. The complete transformation of Pakistan into a just, democratic, and prosperous nation that serves all of its people — not just the privileged few.",
+        "activeNow": "● Active Now",
+        "keyGoals": "Key Goals",
+        "progress": "Progress Indicators",
+        "target": "Target",
+        "timeline": "Full Timeline"
+      },
+      "ideologies": {
+        "heroTag": "Ideological Foundation",
+        "heroTitle": "Five",
+        "heroAccent": "Pillars",
+        "heroSubtitle": "United Pakistan's political vision rests on five interconnected ideological principles. Together they form a coherent philosophy for a just, democratic, and prosperous Pakistan.",
+        "corePrinciples": "Core Principles",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "manifesto": {
+        "heroTag": "The People's Platform",
+        "heroTitle": "Our",
+        "heroAccent": "Manifesto",
+        "heroSubtitle": "Five chapters. Dozens of concrete policies. A clear, detailed plan for how a United Pakistan government will transform every aspect of Pakistani life.",
+        "target": "Target"
+      },
+      "news": {
+        "heroTag": "Stay Updated",
+        "heroTitle": "Latest",
+        "heroAccent": "News",
+        "heroSubtitle": "All the latest from United Pakistan — rally announcements, policy updates, social media highlights, and movement news from across the country.",
+        "socialTag": "Social Media",
+        "socialHeading": "Live",
+        "socialAccent": "Feed",
+        "eventsTag": "On the Ground",
+        "eventsHeading": "Recent",
+        "eventsAccent": "Events",
+        "categories": [
+          "All",
+          "Rallies",
+          "Policy",
+          "Justice",
+          "Leadership",
+          "Economy",
+          "Rights"
+        ]
+      },
+      "gallery": {
+        "heroTag": "The Movement in Pictures",
+        "heroTitle": "Events",
+        "heroAccent": "Gallery",
+        "heroSubtitle": "From Karachi to Islamabad, from the smallest community meeting to the largest public gathering in Pakistan's history — this is the movement.",
+        "statsLabels": [
+          "Events Held",
+          "Participants",
+          "Cities",
+          "Peak Year"
+        ],
+        "types": [
+          "All",
+          "Rally",
+          "Convention",
+          "March",
+          "Conference",
+          "Summit"
+        ],
+        "prev": "Prev",
+        "next": "Next"
+      },
+      "contact": {
+        "heroTag": "Get In Touch",
+        "heroTitle": "Contact",
+        "heroAccent": "Us",
+        "heroSubtitle": "Reach out with your questions, ideas, volunteer offers or media enquiries. We read every message and respond within 48 hours.",
+        "formTitle": "Send Us a Message",
+        "formSubtitle": "Fill the form below and our team will get back to you shortly.",
+        "name": "Full Name",
+        "namePh": "Your full name",
+        "phone": "Phone Number",
+        "phonePh": "03XX-XXXXXXX",
+        "email": "Email Address",
+        "emailPh": "you@email.com",
+        "subject": "Subject",
+        "subjectPh": "What's this about?",
+        "message": "Message",
+        "messagePh": "Tell us what's on your mind…",
+        "submit": "Send Message",
+        "sending": "Sending…",
+        "thanks": "Message Sent!",
+        "thanksDesc": "Thank you for reaching out. We'll respond within 48 hours.",
+        "reachUs": "Reach Us Directly",
+        "addr": "Head Office",
+        "mail": "Email",
+        "tel": "Phone",
+        "hours": "Office Hours",
+        "hoursV": "Mon – Fri · 9 AM to 6 PM PKT"
+      },
+      "hierarchy": {
+        "heroTag": "Party Structure",
+        "heroTitle": "Party",
+        "heroAccent": "Hierarchy",
+        "heroSubtitle": "United Pakistan is built bottom-up — from neighbourhood units to district chapters, provincial councils, and the central general council. Every member has a vote.",
+        "central": {
+          "title": "Central",
+          "items": [
+            "Central General Council",
+            "Executive Bureau",
+            "Working Bureau"
+          ]
+        },
+        "provincial": {
+          "title": "Province / State",
+          "items": [
+            "Provincial General Council",
+            "Provincial Executive Committee",
+            "Provincial Working Committee"
+          ]
+        },
+        "division": {
+          "title": "Division",
+          "items": [
+            "Divisional General Council",
+            "Divisional Executive Committee",
+            "Divisional Working Committee"
+          ]
+        },
+        "district": {
+          "title": "District / City / University",
+          "items": [
+            "Executive Committee",
+            "Working Committee"
+          ]
+        },
+        "sector": {
+          "title": "Sector",
+          "items": [
+            "Executive Committee",
+            "Working Committee"
+          ]
+        },
+        "unit": {
+          "title": "Unit",
+          "items": [
+            "Working Committee"
+          ]
+        },
+        "bureauTag": "Leadership",
+        "bureauHeading": "Working Bureau",
+        "bureauAccent": "Members",
+        "bureauSubtitle": "The standing leadership team responsible for day-to-day execution of party programmes across Pakistan."
+      },
+      "books": {
+        "heroTag": "The Library",
+        "heroTitle": "Movement",
+        "heroAccent": "Books",
+        "heroSubtitle": "Essential reading from United Pakistan — books that shape the movement, written by activists, scholars, and leaders of the people's revolution.",
+        "featured": "Featured",
+        "readMore": "Read Excerpt",
+        "buyNow": "Get a Copy"
+      },
+      "columns": {
+        "heroTag": "Voices of the Movement",
+        "heroTitle": "Opinion",
+        "heroAccent": "Columns",
+        "heroSubtitle": "Sharp commentary, lived experience, and bold analysis from writers across the United Pakistan movement. Updated weekly.",
+        "readArticle": "Read Article",
+        "minRead": "min read",
+        "by": "By"
+      },
+      "unitedTimes": {
+        "heroTag": "The Quarterly Journal",
+        "heroTitle": "United",
+        "heroAccent": "Times",
+        "heroSubtitle": "United Times is the official journal of United Pakistan, published every three to four months. Each issue gathers the movement's deepest thinking on politics, economics, society and culture into a single PDF — distributed free, read everywhere.",
+        "bannerTitle": "Read Every Issue",
+        "bannerDesc": "Six years. Eighteen issues. A growing archive of essays, dispatches, interviews and analysis from across Pakistan and the diaspora. Browse the catalogue, read on screen, or download the PDF.",
+        "bannerStat1": "18 Issues",
+        "bannerStat2": "Since 2020",
+        "bannerStat3": "Free Forever",
+        "issueLabel": "Issue",
+        "topicsLabel": "topics",
+        "pagesLabel": "pages",
+        "readOnline": "Read Online",
+        "downloadPdf": "Download PDF",
+        "latest": "Latest Issue"
+      },
+      "social": {
+        "heroTag": "Stay Connected",
+        "heroTitle": "Social",
+        "heroAccent": "Media",
+        "heroSubtitle": "Follow United Pakistan on every channel — rally footage, statements, and daily movement updates. Links open in a new tab.",
+        "openAria": "Open {platform} in a new tab",
+        "platforms": {
+          "facebook": "Facebook",
+          "x": "X",
+          "instagram": "Instagram",
+          "youtube": "YouTube",
+          "tiktok": "TikTok"
+        }
+      },
+      "join": {
+        "title": "Join the Movement",
+        "subtitle": "Every voice matters. Add yours to the revolution.",
+        "memberTitle": "Become a Member",
+        "memberSubtitle": "Formal membership gives you a vote and a voice in party decisions."
+      }
+    },
+    "seo": {
+      "defaults": {
+        "siteName": "United Pakistan"
+      },
+      "routes": {
+        "home": {
+          "title": "United Pakistan — Power to the People",
+          "description": "United Pakistan is a mass movement for justice, equality, and systemic reform. Join 2 million Pakistanis demanding a government that truly serves its people."
+        },
+        "about": {
+          "title": "About United Pakistan — Our Story, Values & Vision",
+          "description": "Learn about United Pakistan — founded in 2015, now 2 million strong. A movement born from the streets to dismantle elite privilege and build a just Pakistan."
+        },
+        "history": {
+          "title": "United Pakistan Party History — From 1947 to Today",
+          "description": "Explore the full historical timeline of United Pakistan — from the founding of Pakistan in 1947 to our movement's birth in 2015 and the mass rallies of 2024."
+        },
+        "roadmap": {
+          "title": "United Pakistan Strategic Roadmap — Four Phases to National Transformation",
+          "description": "United Pakistan's four-phase roadmap for transforming Pakistan: movement expansion, public awareness, institutional reform, and full national transformation by 2030."
+        },
+        "ideologies": {
+          "title": "United Pakistan Ideologies — Five Pillars of Political Vision",
+          "description": "United Pakistan's five core ideological pillars: socialism, nationalism, secularism, national democracy, and national unity — a coherent philosophy for a just Pakistan."
+        },
+        "manifesto": {
+          "title": "United Pakistan Manifesto — Education, Healthcare, Justice & Reform",
+          "description": "Read the United Pakistan manifesto: five chapters covering free education, universal healthcare, judicial reform, economic equality, and social welfare for all Pakistanis."
+        },
+        "news": {
+          "title": "United Pakistan News — Latest Updates & Movement Coverage",
+          "description": "Latest news from United Pakistan: rally announcements, policy positions, social media highlights, and movement coverage from across Pakistan."
+        },
+        "gallery": {
+          "title": "United Pakistan Events Gallery — Rallies, Marches & Conventions",
+          "description": "Gallery of United Pakistan events across Pakistan — from the Karachi Independence Day rally of 1 million to youth conventions and national marches for democracy."
+        },
+        "books": {
+          "title": "United Pakistan Books — Movement Reading List",
+          "description": "Explore movement books, political writing, and essential reading from United Pakistan on justice, democracy, and systemic reform."
+        },
+        "columns": {
+          "title": "United Pakistan Columns — Opinion and Analysis",
+          "description": "Read weekly columns and analysis from United Pakistan voices on politics, economy, society, and democratic change."
+        },
+        "contact": {
+          "title": "Contact United Pakistan — Get in Touch",
+          "description": "Contact United Pakistan for media enquiries, volunteer opportunities, collaborations, or general questions."
+        },
+        "social": {
+          "title": "United Pakistan on Social Media — Follow the Movement",
+          "description": "Official United Pakistan profiles on X, Facebook, Instagram, YouTube, and TikTok. Follow for news, rallies, and statements."
+        },
+        "hierarchy": {
+          "title": "United Pakistan Hierarchy — Party Structure",
+          "description": "Understand the United Pakistan organizational hierarchy from local units to central leadership and how member representation works."
+        },
+        "unitedTimes": {
+          "title": "United Times — United Pakistan Quarterly Journal",
+          "description": "Read United Times, the official quarterly journal of United Pakistan featuring essays, reports, and movement analysis."
+        }
+      }
+    }
+  },
+  "UR_DICT": {
+    "common": {
+      "brand": {
+        "siteName": "متحدہ پاکستان",
+        "tagline": "انصاف، مساوات اور نظامی اصلاحات کی تحریک۔ بے آواز لوگوں کی آواز — ایک نئے پاکستان کے لیے متحد۔"
+      },
+      "actions": {
+        "joinNow": "ابھی شامل ہوں",
+        "becomeMember": "رکن بنیں",
+        "readMore": "اقتباس پڑھیں",
+        "readArticle": "مضمون پڑھیں",
+        "readOnline": "آن لائن پڑھیں",
+        "downloadPdf": "پی ڈی ایف ڈاؤن لوڈ",
+        "submit": "پیغام بھیجیں",
+        "sending": "بھیجا جا رہا ہے…",
+        "previous": "پچھلا",
+        "next": "اگلا"
+      },
+      "labels": {
+        "all": "سب",
+        "target": "ہدف",
+        "active": "فعال",
+        "latest": "تازہ ترین شمارہ",
+        "minRead": "منٹ پڑھائی",
+        "by": "از",
+        "pages": "صفحات",
+        "topics": "موضوعات"
+      },
+      "states": {
+        "loading": "Loading...",
+        "empty": "No data available",
+        "error": "Something went wrong"
+      }
+    },
+    "layout": {
+      "nav": {
+        "home": "ہوم",
+        "ideologies": "نظریات",
+        "manifesto": "منشور",
+        "gallery": "گیلری",
+        "news": "خبریں",
+        "history": "تاریخ",
+        "about": "تعارف",
+        "roadmap": "روڈ میپ",
+        "hierarchy": "تنظیمی ڈھانچہ",
+        "books": "کتابیں",
+        "columns": "کالم",
+        "unitedTimes": "یونائیٹڈ ٹائمز",
+        "social": "سوشل میڈیا",
+        "contact": "رابطہ",
+        "groups": {
+          "about": "تعارف",
+          "vision": "وژن",
+          "publications": "اشاعت",
+          "media": "میڈیا"
+        },
+        "languageGroupAria": "زبان",
+        "themeGroupAria": "رنگ تھیم",
+        "langEnglish": "انگریزی",
+        "langUrdu": "اردو",
+        "themeLightAria": "روشن تھیم",
+        "themeDarkAria": "گہرا تھیم"
+      },
+      "footer": {
+        "tagline": "انصاف، مساوات اور نظامی اصلاحات کی تحریک۔ بے آواز لوگوں کی آواز — ایک نئے پاکستان کے لیے متحد۔",
+        "rights": "© {year} یونائیٹڈ پاکستان۔ تمام حقوق محفوظ ہیں۔",
+        "privacy": "رازداری کی پالیسی",
+        "sitemap": "سائٹ میپ"
+      }
+    },
+    "home": {
+      "hero": {
+        "badge": "وقت آ گیا ہے",
+        "title": {
+          "main": "عوام کو",
+          "accent": "طاقت دو۔"
+        },
+        "subtitle": "انصاف، مساوات اور بنیادی اصلاحات کی تحریک۔ پاکستان اپنے عوام کا ہے۔ اسے واپس لینے کا وقت آ گیا ہے۔",
+        "cta": {
+          "primary": "ابھی شامل ہوں",
+          "secondary": "رکن بنیں"
+        }
+      },
+      "stats": {
+        "members": "اراکین",
+        "chapters": "شاخیں",
+        "rallies": "جلسے",
+        "cities": "شہر"
+      },
+      "sections": {
+        "about": {
+          "tag": "تحریک کے بارے میں",
+          "heading": "ہم",
+          "accent": "طوفان ہیں۔",
+          "body": "دہائیوں سے، یہ نظام صرف مراعات یافتہ لوگوں کے لیے کام کر رہا ہے۔ متحدہ پاکستان محض ایک اور سیاسی جماعت نہیں — ہم گلیوں، یونیورسٹیوں، کارخانوں اور کھیتوں سے جنم لینے والا ایک انقلاب ہیں۔",
+          "link": "مزید جانیں"
+        },
+        "ideologies": {
+          "tag": "نظریاتی بنیاد",
+          "heading": "پانچ",
+          "accent": "ستون",
+          "link": "سب دیکھیں"
+        },
+        "history": {
+          "tag": "ہماری کہانی",
+          "heading": "پارٹی کی",
+          "accent": "تاریخ",
+          "body": "1947 میں پاکستان کے قیام سے لے کر 2015 میں متحدہ پاکستان کی پیدائش تک — مزاحمت، قربانی اور انصاف کی انتھک جستجو میں جڑی ایک تحریک۔",
+          "link": "مکمل تاریخ",
+          "items": [
+            {
+              "year": "1947",
+              "title": "پاکستان کا قیام"
+            },
+            {
+              "year": "2015",
+              "title": "متحدہ پاکستان کا قیام"
+            },
+            {
+              "year": "2024",
+              "title": "تحریک کا عروج"
+            }
+          ]
+        },
+        "roadmap": {
+          "tag": "حکمت عملی کا وژن",
+          "heading": "ہمارا",
+          "accent": "روڈ میپ",
+          "link": "مکمل حکمت عملی",
+          "active": "فعال"
+        },
+        "manifesto": {
+          "tag": "ہمارا پلیٹ فارم",
+          "heading": "ہمارا",
+          "accent": "منشور",
+          "link": "مکمل منشور پڑھیں"
+        },
+        "news": {
+          "tag": "اپ ڈیٹ رہیں",
+          "heading": "تازہ",
+          "accent": "خبریں",
+          "link": "تمام اپ ڈیٹس"
+        },
+        "gallery": {
+          "tag": "زمین پر",
+          "heading": "واقعات کی",
+          "accent": "گیلری",
+          "link": "مکمل گیلری"
+        },
+        "books": {
+          "tag": "تحریک کا مطالعہ",
+          "heading": "نمایاں",
+          "accent": "کتابیں",
+          "link": "تمام کتابیں"
+        },
+        "columns": {
+          "tag": "تحریک کی آوازیں",
+          "heading": "تازہ",
+          "accent": "کالم",
+          "link": "تمام کالم"
+        },
+        "unitedTimes": {
+          "tag": "سہ ماہی جریدہ",
+          "heading": "یونائیٹڈ",
+          "accent": "ٹائمز",
+          "link": "تمام شمارے",
+          "summary": "تحریک کا سرکاری جریدہ پڑھیں — تین سے چار ماہ میں شائع ہونے والے تفصیلی مضامین، رپورٹس اور تجزیے۔"
+        },
+        "leadership": {
+          "tag": "پارٹی قیادت",
+          "heading": "ورکنگ",
+          "accent": "بیورو",
+          "link": "مکمل ڈھانچہ"
+        }
+      },
+      "cta": {
+        "tag": "ہمارے ساتھ شامل ہوں",
+        "heading": "تحریک کے ساتھ",
+        "accent": "کھڑے ہوں",
+        "body": "انقلاب کو آپ کی آواز کی ضرورت ہے۔ چاہے آپ مارچ کریں، عطیہ دیں یا منظم کریں — ہر پاکستانی کا کردار ادا کرنا ہے۔",
+        "primary": "ابھی شامل ہوں",
+        "secondary": "رکن بنیں"
+      }
+    },
+    "pages": {
+      "about": {
+        "heroTag": "ہم کون ہیں",
+        "heroTitle": "متحدہ",
+        "heroAccent": "پاکستان کے بارے میں",
+        "heroSubtitle": "پاکستان کی گلیوں، کارخانوں اور یونیورسٹیوں سے جنم لینے والی ایک تحریک — انصاف، مساوات اور ایک ایسی حکومت کا مطالبہ جو واقعی اپنے عوام کی خدمت کرے۔",
+        "whyTag": "ہم کیوں موجود ہیں",
+        "whyHeading": "ہم کیوں",
+        "whyAccent": "موجود ہیں",
+        "whyP1": "آزادی کے ستتر سالوں سے، پاکستان فوجی آمروں، بدعنوان سویلین حکومتوں اور جھوٹی جمہوریتوں کے چکر میں پھنسا ہے۔ 1947 کے وعدے — ایک منصفانہ، مساوی، جمہوری پاکستان — ابھی تک پورے نہیں ہوئے۔ اشرافیہ نے ہر ادارے کو قبضے میں لے لیا ہے: پارلیمنٹ، عدالتیں، فوج، سول سروس، میڈیا۔",
+        "whyP2": "متحدہ پاکستان ایک سادہ، انقلابی بنیاد پر قائم ہوا: پاکستان کے عوام بہتر کے مستحق ہیں، اور وہی واحد قوت ہیں جو اسے فراہم کر سکتے ہیں۔ کوئی اور کرشماتی سیاستدان نہیں۔ کوئی ہمدرد جنرل نہیں۔ عوام — منظم، باخبر اور متحد۔",
+        "whyP3": "ہم ایک روایتی سیاسی جماعت نہیں ہیں۔ ہم ایک عوامی تحریک ہیں جو انتخابات کو تبدیلی کے ذریعے کے طور پر استعمال کرتی ہے، نہ کہ بذات خود مقصد کے طور پر۔ چاہے ہم حکومت میں ہوں یا اپوزیشن میں، ہمارا مقصد ایک ہے: محنت کشوں کی طاقت کو بڑھانا اور اشرافیائی مراعات کی انہی ڈھانچوں کو توڑنا جنہوں نے پاکستان کی صلاحیتوں کا گلا گھونٹا ہے۔",
+        "founded": "قیام",
+        "foundedDesc": "لاہور کی پرانی بستی میں ایک کمیونٹی ہال میں، 47 کارکنوں نے بانی منشور دستخط کیا۔",
+        "members": "فعال اراکین",
+        "membersDesc": "چاروں صوبوں اور آزاد کشمیر میں۔",
+        "chaptersLabel": "ضلعی شاخیں",
+        "chaptersDesc": "پاکستان کے ہر کونے میں زمینی تنظیم۔",
+        "valuesTag": "ہم کس کے لیے کھڑے ہیں",
+        "valuesHeading": "ہماری بنیادی",
+        "valuesAccent": "اقدار",
+        "values": [
+          {
+            "title": "مطلق انصاف",
+            "desc": "انصاف خریدا یا ملتوی نہیں کیا جا سکتا۔ ہر پاکستانی ایک فعال قانونی نظام تک مساوی رسائی کا مستحق ہے جو ان کے حقوق کی حفاظت کرے۔"
+          },
+          {
+            "title": "معاشی مساوات",
+            "desc": "ایک ایسی معیشت جہاں ترقی کے منافع منصفانہ طور پر تقسیم ہوں۔ جہاں دولت پیدا کرنے والا مزدور اس میں حصہ دار ہو۔ جہاں ٹیکس کی ذمہ داری ان پر پڑے جن کے پاس زیادہ ہے۔"
+          },
+          {
+            "title": "ادارہ جاتی سالمیت",
+            "desc": "آزاد عدالتیں، ایک غیر جانبدار سول سروس، ایک پیشہ ور فوج جو اپنی بیرکوں میں رہے، اور آزاد پریس۔ یہ مہذب حکمرانی کی بنیادیں ہیں۔"
+          },
+          {
+            "title": "جمہوری تکثیریت",
+            "desc": "ہر پاکستانی — چاہے کسی بھی صوبے، عقیدے، نسل، جنس یا مادری زبان سے ہو — مساوی حقوق کے ساتھ ایک مساوی شہری ہے۔ تنوع ہماری طاقت ہے۔"
+          },
+          {
+            "title": "ماحولیاتی انصاف",
+            "desc": "پاکستان دنیا کے موسمیاتی تبدیلی سے سب سے زیادہ متاثر ممالک میں سے ہے۔ ہم عالمی سطح پر موسمیاتی انصاف اور ملکی سطح پر سبز منتقلی کا مطالبہ کرتے ہیں۔"
+          },
+          {
+            "title": "عوامی طاقت",
+            "desc": "تبدیلی اوپر سے نیچے نہیں آتی۔ یہ لاکھوں عام لوگوں سے آتی ہے جو فیصلہ کرتے ہیں کہ اب بس ہو گیا اور وہ موجودہ صورت حال کو قبول نہیں کریں گے۔"
+          }
+        ],
+        "quote": "\"ہم اپنی خاطر اقتدار نہیں چاہتے۔ ہم ان حالات کو بدلنا چاہتے ہیں جو ناجائز اقتدار کو ممکن بناتے ہیں۔\"",
+        "quoteSource": "— متحدہ پاکستان بانی منشور، 2015",
+        "ctaHeading": "شامل ہونے کے لیے",
+        "ctaAccent": "تیار ہیں؟",
+        "ctaBody": "یہ تحریک ان کی ہے جو اسے بناتے ہیں۔ آپ کی آواز، آپ کا وقت، آپ کا یقین — یہی قومیں بدلتا ہے۔",
+        "ctaJoin": "ابھی شامل ہوں",
+        "ctaIdeologies": "ہمارے نظریات"
+      },
+      "history": {
+        "heroTag": "ہماری کہانی",
+        "heroTitle": "پارٹی کی",
+        "heroAccent": "تاریخ",
+        "heroSubtitle": "1947 میں پاکستان کے قیام سے لے کر 2015 میں متحدہ پاکستان کی پیدائش اور 2024 کی عوامی تحریک تک — مزاحمت، قربانی اور امید کی تاریخ۔"
+      },
+      "roadmap": {
+        "heroTag": "حکمت عملی کا وژن",
+        "heroTitle": "ہمارا",
+        "heroAccent": "روڈ میپ",
+        "heroSubtitle": "چار مراحل۔ ایک ہدف۔ پاکستان کو ایک منصفانہ، جمہوری اور خوشحال قوم میں مکمل تبدیل کرنا جو اپنے تمام عوام کی خدمت کرے — نہ کہ صرف مراعات یافتہ لوگوں کی۔",
+        "activeNow": "● ابھی فعال",
+        "keyGoals": "اہم اہداف",
+        "progress": "ترقی کے اشارے",
+        "target": "ہدف",
+        "timeline": "مکمل ٹائم لائن"
+      },
+      "ideologies": {
+        "heroTag": "نظریاتی بنیاد",
+        "heroTitle": "پانچ",
+        "heroAccent": "ستون",
+        "heroSubtitle": "متحدہ پاکستان کا سیاسی وژن پانچ باہم مربوط نظریاتی اصولوں پر مبنی ہے۔ مل کر وہ ایک منصفانہ، جمہوری اور خوشحال پاکستان کے لیے ایک مربوط فلسفہ بناتے ہیں۔",
+        "corePrinciples": "بنیادی اصول",
+        "previous": "پچھلا",
+        "next": "اگلا"
+      },
+      "manifesto": {
+        "heroTag": "عوامی پلیٹ فارم",
+        "heroTitle": "ہمارا",
+        "heroAccent": "منشور",
+        "heroSubtitle": "پانچ ابواب۔ درجنوں ٹھوس پالیسیاں۔ ایک واضح، تفصیلی منصوبہ کہ متحدہ پاکستان حکومت پاکستانی زندگی کے ہر پہلو کو کیسے تبدیل کرے گی۔",
+        "target": "ہدف"
+      },
+      "news": {
+        "heroTag": "اپ ڈیٹ رہیں",
+        "heroTitle": "تازہ",
+        "heroAccent": "خبریں",
+        "heroSubtitle": "متحدہ پاکستان کی تمام تازہ ترین خبریں — جلسوں کے اعلانات، پالیسی اپ ڈیٹس، سوشل میڈیا جھلکیاں اور ملک بھر سے تحریک کی خبریں۔",
+        "socialTag": "سوشل میڈیا",
+        "socialHeading": "لائیو",
+        "socialAccent": "فیڈ",
+        "eventsTag": "زمین پر",
+        "eventsHeading": "حالیہ",
+        "eventsAccent": "واقعات",
+        "categories": [
+          "سب",
+          "جلسے",
+          "پالیسی",
+          "انصاف",
+          "قیادت",
+          "معیشت",
+          "حقوق"
+        ]
+      },
+      "gallery": {
+        "heroTag": "تحریک تصویروں میں",
+        "heroTitle": "واقعات کی",
+        "heroAccent": "گیلری",
+        "heroSubtitle": "کراچی سے اسلام آباد تک، سب سے چھوٹی کمیونٹی میٹنگ سے لے کر پاکستان کی تاریخ کے سب سے بڑے عوامی اجتماع تک — یہ ہے تحریک۔",
+        "statsLabels": [
+          "واقعات منعقد",
+          "شرکاء",
+          "شہر",
+          "عروج کا سال"
+        ],
+        "types": [
+          "سب",
+          "جلسہ",
+          "کنونشن",
+          "مارچ",
+          "کانفرنس",
+          "سمٹ"
+        ],
+        "prev": "پچھلا",
+        "next": "اگلا"
+      },
+      "contact": {
+        "heroTag": "ہم سے رابطہ کریں",
+        "heroTitle": "رابطہ",
+        "heroAccent": "کریں",
+        "heroSubtitle": "اپنے سوالات، تجاویز، رضاکارانہ پیشکشیں یا میڈیا انکوائری بھیجیں۔ ہم ہر پیغام پڑھتے ہیں اور 48 گھنٹوں میں جواب دیتے ہیں۔",
+        "formTitle": "ہمیں پیغام بھیجیں",
+        "formSubtitle": "نیچے دیا گیا فارم بھریں، ہماری ٹیم جلد آپ سے رابطہ کرے گی۔",
+        "name": "پورا نام",
+        "namePh": "آپ کا پورا نام",
+        "phone": "فون نمبر",
+        "phonePh": "03XX-XXXXXXX",
+        "email": "ای میل پتہ",
+        "emailPh": "you@email.com",
+        "subject": "موضوع",
+        "subjectPh": "یہ کس بارے میں ہے؟",
+        "message": "پیغام",
+        "messagePh": "ہمیں بتائیں آپ کے ذہن میں کیا ہے…",
+        "submit": "پیغام بھیجیں",
+        "sending": "بھیجا جا رہا ہے…",
+        "thanks": "پیغام بھیج دیا گیا!",
+        "thanksDesc": "رابطہ کرنے کا شکریہ۔ ہم 48 گھنٹوں میں جواب دیں گے۔",
+        "reachUs": "براہ راست ہم سے رابطہ کریں",
+        "addr": "ہیڈ آفس",
+        "mail": "ای میل",
+        "tel": "فون",
+        "hours": "دفتری اوقات",
+        "hoursV": "پیر – جمعہ · صبح 9 سے شام 6 بجے (PKT)"
+      },
+      "hierarchy": {
+        "heroTag": "پارٹی کا ڈھانچہ",
+        "heroTitle": "پارٹی",
+        "heroAccent": "تنظیمی ڈھانچہ",
+        "heroSubtitle": "متحدہ پاکستان نیچے سے اوپر بنایا گیا ہے — یونٹ سے ضلعی شاخوں، صوبائی کونسلوں اور مرکزی جنرل کونسل تک۔ ہر رکن کا ووٹ ہے۔",
+        "central": {
+          "title": "مرکزی",
+          "items": [
+            "مرکزی جنرل کونسل",
+            "ایگزیکٹو بیورو",
+            "ورکنگ بیورو"
+          ]
+        },
+        "provincial": {
+          "title": "صوبہ / ریاست",
+          "items": [
+            "صوبائی جنرل کونسل",
+            "صوبائی ایگزیکٹو کمیٹی",
+            "صوبائی ورکنگ کمیٹی"
+          ]
+        },
+        "division": {
+          "title": "ڈویژن",
+          "items": [
+            "ڈویژنل جنرل کونسل",
+            "ڈویژنل ایگزیکٹو کمیٹی",
+            "ڈویژنل ورکنگ کمیٹی"
+          ]
+        },
+        "district": {
+          "title": "ضلع / شہر / یونیورسٹی",
+          "items": [
+            "ایگزیکٹو کمیٹی",
+            "ورکنگ کمیٹی"
+          ]
+        },
+        "sector": {
+          "title": "سیکٹر",
+          "items": [
+            "ایگزیکٹو کمیٹی",
+            "ورکنگ کمیٹی"
+          ]
+        },
+        "unit": {
+          "title": "یونٹ",
+          "items": [
+            "ورکنگ کمیٹی"
+          ]
+        },
+        "bureauTag": "قیادت",
+        "bureauHeading": "ورکنگ بیورو",
+        "bureauAccent": "اراکین",
+        "bureauSubtitle": "وہ مستقل قیادت کی ٹیم جو پاکستان بھر میں پارٹی پروگراموں کے روزمرہ نفاذ کی ذمہ دار ہے۔"
+      },
+      "books": {
+        "heroTag": "کتب خانہ",
+        "heroTitle": "تحریک کی",
+        "heroAccent": "کتابیں",
+        "heroSubtitle": "متحدہ پاکستان کی لازمی پڑھائی — وہ کتابیں جو تحریک کو شکل دیتی ہیں، کارکنوں، علماء اور عوامی انقلاب کے رہنماؤں کی تحریر کردہ۔",
+        "featured": "نمایاں",
+        "readMore": "اقتباس پڑھیں",
+        "buyNow": "نقل حاصل کریں"
+      },
+      "columns": {
+        "heroTag": "تحریک کی آوازیں",
+        "heroTitle": "رائے کے",
+        "heroAccent": "کالم",
+        "heroSubtitle": "متحدہ پاکستان تحریک کے لکھاریوں سے تیز تبصرے، زندہ تجربات اور بے باک تجزیے۔ ہر ہفتے اپ ڈیٹ۔",
+        "readArticle": "مضمون پڑھیں",
+        "minRead": "منٹ پڑھائی",
+        "by": "از"
+      },
+      "unitedTimes": {
+        "heroTag": "سہ ماہی جریدہ",
+        "heroTitle": "یونائیٹڈ",
+        "heroAccent": "ٹائمز",
+        "heroSubtitle": "یونائیٹڈ ٹائمز متحدہ پاکستان کا سرکاری جریدہ ہے، جو ہر تین سے چار ماہ بعد شائع ہوتا ہے۔ ہر شمارہ تحریک کی گہری سوچ کو سیاست، معیشت، معاشرے اور ثقافت پر ایک پی ڈی ایف میں جمع کرتا ہے — مفت تقسیم، ہر جگہ پڑھا جاتا ہے۔",
+        "bannerTitle": "ہر شمارہ پڑھیں",
+        "bannerDesc": "چھ سال۔ اٹھارہ شمارے۔ پاکستان اور بیرون ملک سے مضامین، رپورٹس، انٹرویوز اور تجزیوں کا بڑھتا ہوا ذخیرہ۔ کیٹلاگ دیکھیں، اسکرین پر پڑھیں، یا پی ڈی ایف ڈاؤن لوڈ کریں۔",
+        "bannerStat1": "18 شمارے",
+        "bannerStat2": "2020 سے",
+        "bannerStat3": "ہمیشہ مفت",
+        "issueLabel": "شمارہ",
+        "topicsLabel": "موضوعات",
+        "pagesLabel": "صفحات",
+        "readOnline": "آن لائن پڑھیں",
+        "downloadPdf": "پی ڈی ایف ڈاؤن لوڈ",
+        "latest": "تازہ ترین شمارہ"
+      },
+      "social": {
+        "heroTag": "جڑے رہیں",
+        "heroTitle": "سوشل",
+        "heroAccent": "میڈیا",
+        "heroSubtitle": "یونائیٹڈ پاکستان کو ہر چینل پر فالو کریں — ریلیوں کی ویڈیوز، بیانات اور روزانہ کی تازہ کاری۔ لنک نئی ٹیب میں کھلتے ہیں۔",
+        "openAria": "{platform} نئی ٹیب میں کھولیں",
+        "platforms": {
+          "facebook": "فیس بک",
+          "x": "ایکس",
+          "instagram": "انسٹاگرام",
+          "youtube": "یوٹیوب",
+          "tiktok": "ٹک ٹاک"
+        }
+      },
+      "join": {
+        "title": "تحریک میں شامل ہوں",
+        "subtitle": "ہر آواز اہمیت رکھتی ہے۔ انقلاب میں اپنی آواز شامل کریں۔",
+        "memberTitle": "رکن بنیں",
+        "memberSubtitle": "باضابطہ رکنیت آپ کو پارٹی فیصلوں میں ووٹ اور آواز دیتی ہے۔"
+      }
+    },
+    "seo": {
+      "defaults": {
+        "siteName": "متحدہ پاکستان"
+      },
+      "routes": {
+        "home": {
+          "title": "متحدہ پاکستان — عوام کو طاقت دو",
+          "description": "متحدہ پاکستان انصاف، مساوات اور نظامی اصلاحات کی ایک عوامی تحریک ہے۔ 20 لاکھ پاکستانیوں کے ساتھ شامل ہوں جو ایک ایسی حکومت کا مطالبہ کر رہے ہیں جو واقعی عوام کی خدمت کرے۔"
+        },
+        "about": {
+          "title": "متحدہ پاکستان کے بارے میں — ہماری کہانی، اقدار اور وژن",
+          "description": "متحدہ پاکستان کے بارے میں جانیں — 2015 میں قائم، اب 20 لاکھ سے زیادہ مضبوط۔ اشرافیائی مراعات کو ختم کرنے اور ایک منصفانہ پاکستان بنانے کی تحریک۔"
+        },
+        "history": {
+          "title": "متحدہ پاکستان کی تاریخ — 1947 سے آج تک",
+          "description": "متحدہ پاکستان کی مکمل تاریخی ٹائم لائن دیکھیں — 1947 میں پاکستان کے قیام سے لے کر 2015 میں ہماری تحریک کی پیدائش اور 2024 کے عوامی جلسوں تک۔"
+        },
+        "roadmap": {
+          "title": "متحدہ پاکستان روڈ میپ — قومی تبدیلی کے چار مراحل",
+          "description": "پاکستان کو تبدیل کرنے کے لیے متحدہ پاکستان کا چار مرحلہ روڈ میپ: تحریک کی توسیع، عوامی شعور، ادارہ جاتی اصلاح، اور 2030 تک مکمل قومی تبدیلی۔"
+        },
+        "ideologies": {
+          "title": "متحدہ پاکستان نظریات — سیاسی وژن کے پانچ ستون",
+          "description": "متحدہ پاکستان کے پانچ بنیادی نظریاتی ستون: سوشلزم، قوم پرستی، سیکولرازم، قومی جمہوریت، اور قومی اتحاد — ایک منصفانہ پاکستان کے لیے ایک مربوط فلسفہ۔"
+        },
+        "manifesto": {
+          "title": "متحدہ پاکستان منشور — تعلیم، صحت، انصاف اور اصلاح",
+          "description": "متحدہ پاکستان کا منشور پڑھیں: پانچ ابواب جن میں مفت تعلیم، عالمگیر صحت، عدالتی اصلاح، معاشی مساوات، اور تمام پاکستانیوں کے لیے سماجی بہبود شامل ہیں۔"
+        },
+        "news": {
+          "title": "متحدہ پاکستان خبریں — تازہ ترین اپ ڈیٹس",
+          "description": "متحدہ پاکستان کی تازہ ترین خبریں: جلسوں کے اعلانات، پالیسی موقف، سوشل میڈیا جھلکیاں، اور پاکستان بھر سے تحریک کی خبریں۔"
+        },
+        "gallery": {
+          "title": "متحدہ پاکستان واقعات گیلری — جلسے، مارچ اور کنونشن",
+          "description": "پاکستان بھر میں متحدہ پاکستان کے واقعات کی گیلری — کراچی کے یوم آزادی جلسے سے لے کر یوتھ کنونشن اور قومی مارچ تک۔"
+        },
+        "books": {
+          "title": "متحدہ پاکستان کتابیں — تحریک کا مطالعہ",
+          "description": "انصاف، جمہوریت اور نظامی اصلاحات سے متعلق متحدہ پاکستان کی تجویز کردہ کتابیں اور تحریریں پڑھیں۔"
+        },
+        "columns": {
+          "title": "متحدہ پاکستان کالم — رائے اور تجزیہ",
+          "description": "سیاست، معیشت، معاشرہ اور جمہوری تبدیلی پر متحدہ پاکستان کی آوازوں کے ہفتہ وار کالم اور تجزیے پڑھیں۔"
+        },
+        "contact": {
+          "title": "متحدہ پاکستان سے رابطہ کریں",
+          "description": "میڈیا سوالات، رضاکارانہ مواقع، اشتراک، یا عمومی معلومات کے لیے متحدہ پاکستان سے رابطہ کریں۔"
+        },
+        "social": {
+          "title": "متحدہ پاکستان سوشل میڈیا — تحریک کو فالو کریں",
+          "description": "ایکس، فیس بک، انسٹاگرام، یوٹیوب اور ٹک ٹاک پر متحدہ پاکستان کے سرکاری پروفائلز۔ خبروں، جلسوں اور بیانات کے لیے فالو کریں۔"
+        },
+        "hierarchy": {
+          "title": "متحدہ پاکستان تنظیمی ڈھانچہ — پارٹی ہائیرارکی",
+          "description": "یونٹ سطح سے مرکزی قیادت تک متحدہ پاکستان کے تنظیمی ڈھانچے اور نمائندگی کے نظام کو سمجھیں۔"
+        },
+        "unitedTimes": {
+          "title": "یونائیٹڈ ٹائمز — متحدہ پاکستان سہ ماہی جریدہ",
+          "description": "یونائیٹڈ ٹائمز پڑھیں، متحدہ پاکستان کا سرکاری سہ ماہی جریدہ جس میں مضامین، رپورٹس اور تحریکی تجزیہ شامل ہیں۔"
+        }
+      }
+    }
+  },
+  "BOOKS": [
+    {
+      "title": {
+        "en": "The People's Pakistans",
+        "ur": "عوام کا پاکستان"
+      },
+      "author": {
+        "en": "Dr. Sana Tariq",
+        "ur": "ڈاکٹر ثناء طارق"
+      },
+      "year": "2024",
+      "category": {
+        "en": "Politics",
+        "ur": "سیاست"
+      },
+      "description": {
+        "en": "A comprehensive vision for transforming Pakistan into a true democracy that works for the working class.",
+        "ur": "پاکستان کو ایک حقیقی جمہوریت میں بدلنے کا ایک جامع وژن جو محنت کش طبقے کے لیے کام کرے۔"
+      },
+      "color": "#C53030",
+      "image": "/images/archive/up-158999805917-md.jpg",
+      "imageAlt": {
+        "en": "Open book with reading glasses — cover for The People's Pakistans by Dr. Sana Tariq (Politics).",
+        "ur": "کھلی کتاب اور پڑھنے کے چشمے — «عوام کا پاکستان»، ڈاکٹر ثناء طارق (سیاست) کا سرورق۔"
+      }
+    },
+    {
+      "title": {
+        "en": "Streets of Resistance",
+        "ur": "مزاحمت کی گلیاں"
+      },
+      "author": {
+        "en": "Karim Bhatti",
+        "ur": "کریم بھٹی"
+      },
+      "year": "2023",
+      "category": {
+        "en": "History",
+        "ur": "تاریخ"
+      },
+      "description": {
+        "en": "An oral history of grassroots movements across Pakistan from 1968 to today, told by those who marched.",
+        "ur": "1968 سے آج تک پاکستان بھر کی عوامی تحریکوں کی زبانی تاریخ، انہی کی زبانی جنہوں نے مارچ کیا۔"
+      },
+      "color": "#1E40AF",
+      "image": "/images/history-heritage.jpg"
+    },
+    {
+      "title": {
+        "en": "Capital and the Crescent",
+        "ur": "سرمایہ اور ہلال"
+      },
+      "author": {
+        "en": "Dr. Ayesha Rahman",
+        "ur": "ڈاکٹر عائشہ رحمٰن"
+      },
+      "year": "2024",
+      "category": {
+        "en": "Economics",
+        "ur": "معیشت"
+      },
+      "description": {
+        "en": "How global capitalism colonised Pakistan's economy — and how a sovereign socialist alternative can be built.",
+        "ur": "عالمی سرمایہ داری نے پاکستان کی معیشت کو کیسے نوآبادیاتی بنایا — اور ایک خود مختار سوشلسٹ متبادل کیسے بنایا جا سکتا ہے۔"
+      },
+      "color": "#047857",
+      "image": "/images/archive/up-1554224155-6-md.jpg",
+      "imageAlt": {
+        "en": "Desk with documents and calculator — cover for Capital and the Crescent by Dr. Ayesha Rahman (Economics).",
+        "ur": "دستاویزوں اور کیلکولیٹر والی میز — «سرمایہ اور ہلال»، ڈاکٹر عائشہ رحمٰن (معیشت) کا سرورق۔"
+      }
+    },
+    {
+      "title": {
+        "en": "On Justice",
+        "ur": "انصاف پر"
+      },
+      "author": {
+        "en": "Justice Tahir Khan (Retd.)",
+        "ur": "جسٹس طاہر خان (ریٹائرڈ)"
+      },
+      "year": "2022",
+      "category": {
+        "en": "Philosophy",
+        "ur": "فلسفہ"
+      },
+      "description": {
+        "en": "Reflections from the bench on what justice means in a society where the law serves the powerful.",
+        "ur": "ایک ایسے معاشرے میں انصاف کا کیا مطلب ہے جہاں قانون طاقتوروں کی خدمت کرتا ہے — منصف کے قلم سے۔"
+      },
+      "color": "#7C2D12",
+      "image": "/images/archive/up-153215397507-md.jpg"
+    },
+    {
+      "title": {
+        "en": "From Lyari to Lahore",
+        "ur": "لیاری سے لاہور تک"
+      },
+      "author": {
+        "en": "Saima Hussain",
+        "ur": "ثائمہ حسین"
+      },
+      "year": "2024",
+      "category": {
+        "en": "Memoir",
+        "ur": "یادداشت"
+      },
+      "description": {
+        "en": "A young organiser's journey through Pakistan's most overlooked communities, building the movement from the ground up.",
+        "ur": "ایک نوجوان منتظم کا سفر پاکستان کی سب سے نظر انداز کمیونٹیز میں — تحریک کو زمین سے بناتے ہوئے۔"
+      },
+      "color": "#581C87",
+      "image": "/images/archive/up-153215397507-md.jpg",
+      "imageAlt": {
+        "en": "Vintage journal and pen — cover for From Lyari to Lahore by Saima Hussain (Memoir).",
+        "ur": "پرانی ڈائری اور قلم — «لیاری سے لاہور تک»، ثائمہ حسین (یادداشت) کا سرورق۔"
+      }
+    },
+    {
+      "title": {
+        "en": "The Republic We Deserve",
+        "ur": "وہ جمہوریہ جس کے ہم مستحق ہیں"
+      },
+      "author": {
+        "en": "Faisal Anwar",
+        "ur": "فیصل انور"
+      },
+      "year": "2023",
+      "category": {
+        "en": "Politics",
+        "ur": "سیاست"
+      },
+      "description": {
+        "en": "A blueprint for constitutional reform and the creation of a truly representative federal Pakistan.",
+        "ur": "آئینی اصلاح اور ایک حقیقی نمائندہ وفاقی پاکستان کی تخلیق کا منصوبہ۔"
+      },
+      "color": "#92400E",
+      "image": "/images/journal-cover.jpg"
+    }
+  ],
+  "NEWS": [
+    {
+      "platform": "twitter",
+      "handle": "@UnitedPakistanPK",
+      "name": {
+        "en": "United Pakistan",
+        "ur": "United Pakistan"
+      },
+      "time": "2h",
+      "category": {
+        "en": "Rallies",
+        "ur": "Rallies"
+      },
+      "content": {
+        "en": "Today we march not just in the streets — but in the halls of history. Over 500,000 joined us in Lahore for the largest political gathering in a decade. This is what people power looks like. 🇵🇰 #UnitedPakistan #PeopleFirst",
+        "ur": "Today we march not just in the streets — but in the halls of history. Over 500,000 joined us in Lahore for the largest political gathering in a decade. This is what people power looks like. 🇵🇰 #UnitedPakistan #PeopleFirst"
+      },
+      "likes": "48.2K",
+      "retweets": "12.1K",
+      "replies": "3.4K"
+    },
+    {
+      "platform": "facebook",
+      "handle": "United Pakistan Movement",
+      "name": {
+        "en": "United Pakistan Movement",
+        "ur": "United Pakistan Movement"
+      },
+      "time": "5h",
+      "category": {
+        "en": "Policy",
+        "ur": "Policy"
+      },
+      "content": {
+        "en": "BREAKING: Our policy paper on free universal education has been formally submitted to the National Assembly Education Committee. Every child in Pakistan deserves a world-class education — regardless of their family's income. Download the full 87-page paper at our website. #EducationForAll",
+        "ur": "BREAKING: Our policy paper on free universal education has been formally submitted to the National Assembly Education Committee. Every child in Pakistan deserves a world-class education — regardless of their family's income. Download the full 87-page paper at our website. #EducationForAll"
+      },
+      "likes": "92,400",
+      "shares": "28,100",
+      "comments": "7,200"
+    },
+    {
+      "platform": "twitter",
+      "handle": "@UnitedPakistanPK",
+      "name": {
+        "en": "United Pakistan",
+        "ur": "United Pakistan"
+      },
+      "time": "1d",
+      "category": {
+        "en": "Justice",
+        "ur": "Justice"
+      },
+      "content": {
+        "en": "Justice cannot wait. We formally call on the Supreme Court to fast-track the 47 pending cases against senior officials accused of high-level corruption. The people are watching. The world is watching. Accountability is not optional. #JusticeNow #UnitedPakistan",
+        "ur": "Justice cannot wait. We formally call on the Supreme Court to fast-track the 47 pending cases against senior officials accused of high-level corruption. The people are watching. The world is watching. Accountability is not optional. #JusticeNow #UnitedPakistan"
+      },
+      "likes": "31.7K",
+      "retweets": "9.8K",
+      "replies": "2.1K"
+    },
+    {
+      "platform": "facebook",
+      "handle": "United Pakistan Movement",
+      "name": {
+        "en": "United Pakistan Movement",
+        "ur": "United Pakistan Movement"
+      },
+      "time": "2d",
+      "category": {
+        "en": "Leadership",
+        "ur": "Leadership"
+      },
+      "content": {
+        "en": "Our Chairman's address to the nation drew over 10 million live viewers — a record for any political broadcast in Pakistan's history. This is not just a party — this is a movement whose time has come. Watch the full 90-minute address on our YouTube channel.",
+        "ur": "Our Chairman's address to the nation drew over 10 million live viewers — a record for any political broadcast in Pakistan's history. This is not just a party — this is a movement whose time has come. Watch the full 90-minute address on our YouTube channel."
+      },
+      "likes": "156,000",
+      "shares": "45,300",
+      "comments": "12,800"
+    },
+    {
+      "platform": "twitter",
+      "handle": "@UnitedPakistanPK",
+      "name": {
+        "en": "United Pakistan",
+        "ur": "United Pakistan"
+      },
+      "time": "3d",
+      "category": {
+        "en": "Economy",
+        "ur": "Economy"
+      },
+      "content": {
+        "en": "Thread on Pakistan's tax crisis: The top 2,000 families in Pakistan collectively pay less income tax than 20,000 small business owners in Lahore. This is not a mistake. It is a system designed by the elite, for the elite. We will change it. 🧵 #TaxJustice",
+        "ur": "Thread on Pakistan's tax crisis: The top 2,000 families in Pakistan collectively pay less income tax than 20,000 small business owners in Lahore. This is not a mistake. It is a system designed by the elite, for the elite. We will change it. 🧵 #TaxJustice"
+      },
+      "likes": "22.4K",
+      "retweets": "8.1K",
+      "replies": "1.8K"
+    },
+    {
+      "platform": "facebook",
+      "handle": "United Pakistan Movement",
+      "name": {
+        "en": "United Pakistan Movement",
+        "ur": "United Pakistan Movement"
+      },
+      "time": "4d",
+      "category": {
+        "en": "Rights",
+        "ur": "Rights"
+      },
+      "content": {
+        "en": "United Pakistan launches its Women's Rights Task Force — 50 lawyers, doctors, and social workers dedicated to enforcing women's legal rights at the district level. Because laws on paper mean nothing without enforcement on the ground. Applications open now.",
+        "ur": "United Pakistan launches its Women's Rights Task Force — 50 lawyers, doctors, and social workers dedicated to enforcing women's legal rights at the district level. Because laws on paper mean nothing without enforcement on the ground. Applications open now."
+      },
+      "likes": "78,200",
+      "shares": "21,400",
+      "comments": "5,600"
+    }
+  ],
+  "PLACEHOLDER_BOOK_COVER": "/images/archive/up-158999805917-md.jpg",
+  "CONTACT_DETAILS": {
+    "email": "info@unitedpakistan.pk",
+    "phoneDisplay": "+92-51-1234-5678",
+    "address": {
+      "en": "Blue Area, Islamabad, Pakistan",
+      "ur": "بلیو ایریا، اسلام آباد، پاکستان"
+    },
+    "locationShort": {
+      "en": "Islamabad, Pakistan",
+      "ur": "اسلام آباد، پاکستان"
+    }
+  },
+  "HISTORY": [
+    {
+      "year": "1947",
+      "period": {
+        "en": "Foundation Era",
+        "ur": "بنیادی دور"
+      },
+      "title": {
+        "en": "The Birth of Pakistan",
+        "ur": "پاکستان کی پیدائش"
+      },
+      "detail": {
+        "en": "Pakistan's independence in August 1947 was not just a political event — it was a social revolution. Millions migrated, sacrificed, and died for the promise of a homeland where justice, equality, and dignity would prevail. Yet the founding vision was immediately contested. The tensions between democratic ideals and authoritarian impulses began on day one. United Pakistan traces its ideological roots to this founding moment — and to the question that has haunted every generation since: did we achieve what we sacrificed for?",
+        "ur": "اگست 1947 میں پاکستان کی آزادی محض ایک سیاسی واقعہ نہیں تھا — یہ ایک سماجی انقلاب تھا۔ لاکھوں لوگوں نے ایک ایسے وطن کے وعدے کے لیے ہجرت کی، قربانیاں دیں اور جانیں دیں جہاں انصاف، مساوات اور وقار قائم ہوگا۔ لیکن بانی وژن کو فوری طور پر چیلنج کیا گیا۔ جمہوری آدرشوں اور آمرانہ تحریکوں کے درمیان کشیدگی پہلے دن سے شروع ہوئی۔ متحدہ پاکستان اپنی نظریاتی جڑیں اس بنیادی لمحے سے جوڑتا ہے — اور اس سوال سے جو ہر نسل کو پریشان کرتا رہا ہے: کیا ہم نے وہ حاصل کیا جس کے لیے قربانی دی؟"
+      },
+      "figure": {
+        "name": "Muhammad Ali Jinnah",
+        "role": {
+          "en": "Founder of Pakistan",
+          "ur": "بانی پاکستان"
+        },
+        "detail": {
+          "en": "Jinnah's founding vision was a democratic, pluralist Pakistan — a state for Muslims, but not a theocratic state. His vision of equal citizenship regardless of faith remains unfulfilled. United Pakistan considers the completion of Jinnah's democratic vision as an unfinished mandate.",
+          "ur": "جناح کا بانی وژن ایک جمہوری، کثیر الجماعتی پاکستان تھا — مسلمانوں کے لیے ایک ریاست، لیکن ایک مذہبی ریاست نہیں۔ عقیدے سے قطع نظر یکساں شہریت کا ان کا وژن ابھی تک پورا نہیں ہوا۔ متحدہ پاکستان جناح کے جمہوری وژن کی تکمیل کو ایک نامکمل فریضہ سمجھتا ہے۔"
+        }
+      }
+    },
+    {
+      "year": "1958–71",
+      "period": {
+        "en": "Military Rule & Resistance",
+        "ur": "فوجی حکمرانی اور مزاحمت"
+      },
+      "title": {
+        "en": "The First Betrayal",
+        "ur": "پہلی غداری"
+      },
+      "detail": {
+        "en": "General Ayub Khan's coup in 1958 inaugurated Pakistan's long tradition of military interference in politics. Two decades of 'development dictatorship' produced economic growth for elites while rural poverty deepened. The 1971 Civil War — ending in the creation of Bangladesh — was the catastrophic result of the state's failure to honour democratic outcomes and the rights of its eastern citizens. This era taught our movement that no economic progress is legitimate if it denies political rights.",
+        "ur": "1958 میں جنرل ایوب خان کی بغاوت نے سیاست میں فوجی مداخلت کی پاکستان کی طویل روایت کا آغاز کیا۔ دو دہائیوں کی 'ترقیاتی آمریت' نے اشرافیہ کے لیے معاشی ترقی پیدا کی جبکہ دیہی غربت گہری ہوتی گئی۔ 1971 کی خانہ جنگی — جو بنگلہ دیش کی تخلیق پر ختم ہوئی — ریاست کی جانب سے جمہوری نتائج اور اس کے مشرقی شہریوں کے حقوق کو تسلیم نہ کرنے کا تباہ کن نتیجہ تھا۔ اس دور نے ہماری تحریک کو سکھایا کہ کوئی بھی معاشی ترقی جائز نہیں اگر وہ سیاسی حقوق سے انکار کرے۔"
+      },
+      "figure": {
+        "name": "Faiz Ahmad Faiz",
+        "role": {
+          "en": "Poet of the Revolution",
+          "ur": "انقلاب کا شاعر"
+        },
+        "detail": {
+          "en": "Faiz's revolutionary poetry gave voice to generations of Pakistanis who suffered under authoritarian rule. His poems — censored, banned, recited in secret — articulated what journalists could not write and politicians dared not say. His work remains the emotional core of the progressive movement in Pakistan.",
+          "ur": "فیض کی انقلابی شاعری نے ان پاکستانیوں کی نسلوں کو آواز دی جنہوں نے آمرانہ حکمرانی کے تحت تکلیف اٹھائی۔ ان کی نظمیں — سنسر، پابندی، خفیہ طور پر پڑھی گئی — وہ بات کہتی تھیں جو صحافی لکھ نہیں سکتے تھے اور سیاستدان کہنے کی جرأت نہیں رکھتے تھے۔ ان کا کام پاکستان میں ترقی پسند تحریک کا جذباتی مرکز ہے۔"
+        }
+      }
+    },
+    {
+      "year": "1970s–80s",
+      "period": {
+        "en": "Ideological Consolidation",
+        "ur": "نظریاتی استحکام"
+      },
+      "title": {
+        "en": "The Left Rises, Then Falls",
+        "ur": "بائیں بازو کا عروج، پھر زوال"
+      },
+      "detail": {
+        "en": "The 1970s saw the rise of the Pakistan People's Party under Bhutto — the first serious attempt at left-wing governance in Pakistan. Land reforms, nationalisation, and labour rights briefly transformed the political landscape. But Bhutto's own authoritarian tendencies, followed by Zia ul-Haq's brutal military dictatorship and Islamisation programme, decimated the progressive movement. Thousands of activists were imprisoned, tortured, and killed. The 1980s were the darkest decade for Pakistani democracy.",
+        "ur": "1970 کی دہائی میں بھٹو کی قیادت میں پاکستان پیپلز پارٹی کا عروج ہوا — پاکستان میں بائیں بازو کی حکمرانی کی پہلی سنجیدہ کوشش۔ زمینی اصلاحات، قومیانے اور محنت کشوں کے حقوق نے مختصر طور پر سیاسی منظر نامے کو تبدیل کیا۔ لیکن بھٹو کے اپنے آمرانہ رجحانات، اس کے بعد ضیاء الحق کی بے رحم فوجی آمریت اور اسلامائزیشن پروگرام نے ترقی پسند تحریک کو تباہ کر دیا۔ ہزاروں کارکنوں کو قید، تشدد اور قتل کیا گیا۔ 1980 کی دہائی پاکستانی جمہوریت کے لیے تاریک ترین دہائی تھی۔"
+      },
+      "figure": {
+        "name": "Dr. Nazir Hussain",
+        "role": {
+          "en": "Progressive Ideologist",
+          "ur": "ترقی پسند نظریہ ساز"
+        },
+        "detail": {
+          "en": "Working in underground intellectual circles during the Zia years, Dr. Hussain synthesised a uniquely Pakistani version of democratic socialism — one that drew on Islamic principles of justice alongside Marxist economic analysis and liberal democratic theory. His writings, circulated in photocopied pamphlets, formed the ideological foundation of what would become United Pakistan.",
+          "ur": "ضیاء کے دور میں زیر زمین علمی حلقوں میں کام کرتے ہوئے، ڈاکٹر حسین نے جمہوری سوشلزم کا ایک منفرد پاکستانی نسخہ مرتب کیا — ایک ایسا جو مارکسی معاشی تجزیے اور لبرل جمہوری نظریے کے ساتھ ساتھ اسلامی اصولوں سے بھی استفادہ کرتا تھا۔ فوٹو کاپی کیے گئے پمفلٹوں میں گردش کرنے والی ان کی تحریریں اس کا نظریاتی بنیاد بنیں جو بعد میں متحدہ پاکستان بنا۔"
+        }
+      }
+    },
+    {
+      "year": "1990s–2000s",
+      "period": {
+        "en": "Democratic Decade & Disillusionment",
+        "ur": "جمہوری دہائی اور مایوسی"
+      },
+      "title": {
+        "en": "The False Promise of Civilian Rule",
+        "ur": "سویلین حکمرانی کا جھوٹا وعدہ"
+      },
+      "detail": {
+        "en": "The return of civilian government in 1988 brought hope — briefly. The decade of musical chairs between the PPP and PML governments produced neither development nor democracy. Corruption became institutionalised. The judiciary was weaponised. The military remained the real power. By 2000, a generation of young Pakistanis had grown up seeing every democratic government fail, every reformer co-opted or exiled. The disillusionment of this era created the constituency that would eventually demand something entirely different.",
+        "ur": "1988 میں سویلین حکومت کی واپسی نے امید دلائی — مختصر وقت کے لیے۔ پی پی پی اور پی ایم ایل حکومتوں کے درمیان میوزیکل چیئرز کی دہائی نے نہ ترقی دی اور نہ جمہوریت۔ بدعنوانی ادارہ جاتی ہو گئی۔ عدلیہ کو ہتھیار بنایا گیا۔ فوج اصل طاقت کے طور پر برقرار رہی۔ 2000 تک، نوجوان پاکستانیوں کی ایک نسل نے ہر جمہوری حکومت کو ناکام، ہر اصلاح پسند کو شامل یا جلاوطن ہوتے دیکھا تھا۔ اس دور کی مایوسی نے وہ حلقے تیار کیے جو بالآخر کسی بالکل مختلف چیز کا مطالبہ کریں گے۔"
+      }
+    },
+    {
+      "year": "2007–2013",
+      "period": {
+        "en": "Lawyers Movement & Renewal",
+        "ur": "وکلاء تحریک اور تجدید"
+      },
+      "title": {
+        "en": "The People Reawaken",
+        "ur": "عوام کی بیداری"
+      },
+      "detail": {
+        "en": "The lawyers' movement of 2007–2008 — demanding the restoration of Chief Justice Iftikhar Chaudhry — was a watershed. For the first time in decades, ordinary Pakistanis saw that sustained civil disobedience could challenge power. Social media began to transform political organising. A new generation entered politics with idealism uncorrupted by the 1990s. The ingredients for United Pakistan were assembling.",
+        "ur": "2007–2008 کی وکلاء تحریک — چیف جسٹس افتخار چوہدری کی بحالی کا مطالبہ کرتے ہوئے — ایک سنگ میل تھی۔ دہائیوں میں پہلی بار، عام پاکستانیوں نے دیکھا کہ مستقل سول نافرمانی طاقت کو چیلنج کر سکتی ہے۔ سوشل میڈیا نے سیاسی منظم کاری کو تبدیل کرنا شروع کیا۔ ایک نئی نسل نے 1990 کی دہائی کی بدعنوانی سے ناآشنا آدرشوں کے ساتھ سیاست میں قدم رکھا۔ متحدہ پاکستان کے اجزاء جمع ہو رہے تھے۔"
+      }
+    },
+    {
+      "year": "2015",
+      "period": {
+        "en": "Founding",
+        "ur": "قیام"
+      },
+      "title": {
+        "en": "United Pakistan is Born",
+        "ur": "متحدہ پاکستان کا جنم"
+      },
+      "detail": {
+        "en": "In October 2015, in a community hall in Lahore's old city, 47 activists, lawyers, academics, labour organisers, and students signed the founding charter of United Pakistan. They came from every province. They represented every political tradition within the progressive spectrum. The founding charter — still our guiding document — declared: 'We do not seek power for its own sake. We seek to change the conditions that make unjust power possible.'",
+        "ur": "اکتوبر 2015 میں، لاہور کی پرانی بستی میں ایک کمیونٹی ہال میں، 47 کارکنوں، وکلاء، ماہرین تعلیم، محنت کشوں کے منتظمین اور طلباء نے متحدہ پاکستان کا بانی منشور دستخط کیا۔ وہ ہر صوبے سے آئے تھے۔ انہوں نے ترقی پسند طیف میں ہر سیاسی روایت کی نمائندگی کی۔ بانی منشور — جو ابھی بھی ہمارا رہنما دستاویز ہے — نے اعلان کیا: 'ہم اپنی خاطر اقتدار نہیں چاہتے۔ ہم ان حالات کو بدلنا چاہتے ہیں جو ناجائز اقتدار کو ممکن بناتے ہیں۔'"
+      }
+    },
+    {
+      "year": "2020–2024",
+      "period": {
+        "en": "The Movement Grows",
+        "ur": "تحریک کا ارتقاء"
+      },
+      "title": {
+        "en": "From Meeting Rooms to Millions",
+        "ur": "کمروں سے لاکھوں تک"
+      },
+      "detail": {
+        "en": "The COVID-19 pandemic revealed the catastrophic failure of Pakistan's public health and social welfare systems — and accelerated public anger at inequality. United Pakistan's membership surged from 50,000 in 2019 to over two million by 2024. Record-breaking rallies in Karachi, Lahore, and Islamabad demonstrated a movement that could no longer be ignored.",
+        "ur": "کووڈ-19 وبا نے پاکستان کے عوامی صحت اور سماجی بہبود کے نظاموں کی تباہ کن ناکامی کو ظاہر کیا — اور ناہمواری پر عوامی غصے کو تیز کیا۔ متحدہ پاکستان کی رکنیت 2019 میں 50,000 سے بڑھ کر 2024 تک 20 لاکھ سے زیادہ ہو گئی۔ کراچی، لاہور اور اسلام آباد میں ریکارڈ توڑ جلسوں نے ایک ایسی تحریک کا مظاہرہ کیا جسے اب نظرانداز نہیں کیا جا سکتا۔"
+      }
+    }
+  ]
+}
