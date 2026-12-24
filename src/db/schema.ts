@@ -1,17 +1,16 @@
 import {
-  pgTable,
-  serial,
+  mysqlTable,
   text,
   integer,
   boolean,
   timestamp,
   jsonb,
-} from "drizzle-orm/pg-core";
+} from "drizzle-orm/mysql-core";
 
-export const adminUsers = pgTable("admin_users", {
-  id: serial("id").primaryKey(),
+export const adminUsers = mysqlTable("admin_users", {
+  id: int("id").autoincrement().primaryKey(),
   name: text("name").notNull(),
-  email: text("email").notNull().unique(),
+  email: varchar("email", { length: 191 }).notNull().unique(),
   passwordHash: text("password_hash").notNull(),
   role: text("role").notNull().default("viewer"), // super_admin | editor | author | viewer
   isActive: boolean("is_active").notNull().default(true),
@@ -20,40 +19,40 @@ export const adminUsers = pgTable("admin_users", {
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const adminSessions = pgTable("admin_sessions", {
-  id: serial("id").primaryKey(),
-  userId: integer("user_id")
+export const adminSessions = mysqlTable("admin_sessions", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("user_id")
     .notNull()
     .references(() => adminUsers.id, { onDelete: "cascade" }),
-  tokenHash: text("token_hash").notNull().unique(),
+  tokenHash: varchar("token_hash", { length: 64 }).notNull().unique(),
   expiresAt: timestamp("expires_at").notNull(),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
-export const siteSettings = pgTable("site_settings", {
-  id: serial("id").primaryKey(),
-  key: text("key").notNull().unique(), // brand | contact | footer | seo_defaults | united_times_banner
-  value: jsonb("value").$type<Record<string, unknown>>().notNull(),
+export const siteSettings = mysqlTable("site_settings", {
+  id: int("id").autoincrement().primaryKey(),
+  key: varchar("key", { length: 191 }).notNull().unique(), // brand | contact | footer | seo_defaults | united_times_banner
+  value: json("value").$type<Record<string, unknown>>().notNull(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const menuItems = pgTable("menu_items", {
-  id: serial("id").primaryKey(),
+export const menuItems = mysqlTable("menu_items", {
+  id: int("id").autoincrement().primaryKey(),
   location: text("location").notNull().default("header"), // header | footer
   groupKey: text("group_key").notNull(), // home | about | vision | publications | media
   groupLabel: text("group_label").notNull(),
   label: text("label").notNull(),
   href: text("href").notNull(),
   description: text("description").notNull().default(""),
-  groupOrder: integer("group_order").notNull().default(0),
-  sortOrder: integer("sort_order").notNull().default(0),
+  groupOrder: int("group_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   isVisible: boolean("is_visible").notNull().default(true),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const homepageSections = pgTable("homepage_sections", {
-  id: serial("id").primaryKey(),
-  sectionKey: text("section_key").notNull().unique(),
+export const homepageSections = mysqlTable("homepage_sections", {
+  id: int("id").autoincrement().primaryKey(),
+  sectionKey: varchar("section_key", { length: 191 }).notNull().unique(),
   eyebrow: text("eyebrow").notNull().default(""),
   heading: text("heading").notNull().default(""),
   accent: text("accent").notNull().default(""),
@@ -62,53 +61,53 @@ export const homepageSections = pgTable("homepage_sections", {
   buttonHref: text("button_href").notNull().default(""),
   secondaryButtonLabel: text("secondary_button_label").notNull().default(""),
   imageUrl: text("image_url").notNull().default(""),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"), // published | draft
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const pages = pgTable("pages", {
-  id: serial("id").primaryKey(),
-  slug: text("slug").notNull().unique(),
+export const pages = mysqlTable("pages", {
+  id: int("id").autoincrement().primaryKey(),
+  slug: varchar("slug", { length: 191 }).notNull().unique(),
   title: text("title").notNull(),
   heroTag: text("hero_tag").notNull().default(""),
   heroTitle: text("hero_title").notNull().default(""),
   heroAccent: text("hero_accent").notNull().default(""),
   heroSubtitle: text("hero_subtitle").notNull().default(""),
   heroImage: text("hero_image").notNull().default(""),
-  content: jsonb("content").$type<Record<string, unknown>>().notNull().default({}),
+  content: json("content").$type<Record<string, unknown>>().notNull().default({}),
   seoTitle: text("seo_title").notNull().default(""),
   seoDescription: text("seo_description").notNull().default(""),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const statistics = pgTable("statistics", {
-  id: serial("id").primaryKey(),
+export const statistics = mysqlTable("statistics", {
+  id: int("id").autoincrement().primaryKey(),
   scope: text("scope").notNull().default("home"), // home | about | gallery
   value: text("value").notNull(),
   label: text("label").notNull(),
   description: text("description").notNull().default(""),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const ideologies = pgTable("ideologies", {
-  id: serial("id").primaryKey(),
-  slug: text("slug").notNull().unique(),
+export const ideologies = mysqlTable("ideologies", {
+  id: int("id").autoincrement().primaryKey(),
+  slug: varchar("slug", { length: 191 }).notNull().unique(),
   title: text("title").notNull(),
   shortDescription: text("short_description").notNull(),
   longDescription: text("long_description").notNull(),
-  pillars: jsonb("pillars").$type<string[]>().notNull().default([]),
+  pillars: json("pillars").$type<string[]>().notNull().default([]),
   color: text("color").notNull().default("#0B0B0B"),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const historyMilestones = pgTable("history_milestones", {
-  id: serial("id").primaryKey(),
+export const historyMilestones = mysqlTable("history_milestones", {
+  id: int("id").autoincrement().primaryKey(),
   year: text("year").notNull(),
   period: text("period").notNull().default(""),
   title: text("title").notNull(),
@@ -119,50 +118,50 @@ export const historyMilestones = pgTable("history_milestones", {
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
   homeYear: text("home_year").notNull().default(""),
   homeTitle: text("home_title").notNull().default(""),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const roadmapPhases = pgTable("roadmap_phases", {
-  id: serial("id").primaryKey(),
+export const roadmapPhases = mysqlTable("roadmap_phases", {
+  id: int("id").autoincrement().primaryKey(),
   phaseLabel: text("phase_label").notNull(),
-  phaseNumber: integer("phase_number").notNull(),
+  phaseNumber: int("phase_number").notNull(),
   title: text("title").notNull(),
   period: text("period").notNull(),
   summary: text("summary").notNull(),
   phaseStatus: text("phase_status").notNull().default("upcoming"), // active | upcoming | completed
-  goals: jsonb("goals").$type<string[]>().notNull().default([]),
-  kpis: jsonb("kpis")
+  goals: json("goals").$type<string[]>().notNull().default([]),
+  kpis: json("kpis")
     .$type<Array<{ label: string; current: string; target: string }>>()
     .notNull()
     .default([]),
   color: text("color").notNull().default("#0B0B0B"),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const manifestoTopics = pgTable("manifesto_topics", {
-  id: serial("id").primaryKey(),
-  slug: text("slug").notNull().unique(),
+export const manifestoTopics = mysqlTable("manifesto_topics", {
+  id: int("id").autoincrement().primaryKey(),
+  slug: varchar("slug", { length: 191 }).notNull().unique(),
   title: text("title").notNull(),
   homepageExcerpt: text("homepage_excerpt").notNull(),
   quote: text("quote").notNull().default(""),
   overview: text("overview").notNull(),
-  policies: jsonb("policies")
+  policies: json("policies")
     .$type<Array<{ title: string; detail: string }>>()
     .notNull()
     .default([]),
   target: text("target").notNull().default(""),
   color: text("color").notNull().default("#0B0B0B"),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const newsItems = pgTable("news_items", {
-  id: serial("id").primaryKey(),
+export const newsItems = mysqlTable("news_items", {
+  id: int("id").autoincrement().primaryKey(),
   platform: text("platform").notNull().default("twitter"), // twitter | facebook | statement
   authorName: text("author_name").notNull(),
   handle: text("handle").notNull(),
@@ -174,14 +173,14 @@ export const newsItems = pgTable("news_items", {
   comments: text("comments").notNull().default("0"),
   imageUrl: text("image_url").notNull().default(""),
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const events = pgTable("events", {
-  id: serial("id").primaryKey(),
+export const events = mysqlTable("events", {
+  id: int("id").autoincrement().primaryKey(),
   type: text("type").notNull(), // Rally | Convention | March | Conference | Summit
   title: text("title").notNull(),
   eventDate: text("event_date").notNull(),
@@ -190,14 +189,14 @@ export const events = pgTable("events", {
   description: text("description").notNull(),
   imageUrl: text("image_url").notNull().default(""),
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const books = pgTable("books", {
-  id: serial("id").primaryKey(),
+export const books = mysqlTable("books", {
+  id: int("id").autoincrement().primaryKey(),
   title: text("title").notNull(),
   author: text("author").notNull(),
   year: text("year").notNull(),
@@ -208,15 +207,15 @@ export const books = pgTable("books", {
   coverUrl: text("cover_url").notNull().default(""),
   pdfUrl: text("pdf_url").notNull().default(""),
   isFeatured: boolean("is_featured").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const columns = pgTable("columns", {
-  id: serial("id").primaryKey(),
-  slug: text("slug").notNull().unique(),
+export const columns = mysqlTable("columns", {
+  id: int("id").autoincrement().primaryKey(),
+  slug: varchar("slug", { length: 191 }).notNull().unique(),
   title: text("title").notNull(),
   author: text("author").notNull(),
   publishedDate: text("published_date").notNull(),
@@ -232,72 +231,72 @@ export const columns = pgTable("columns", {
   canonicalUrl: text("canonical_url").notNull().default(""),
   robots: text("robots").notNull().default("index,follow"),
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const journalIssues = pgTable("journal_issues", {
-  id: serial("id").primaryKey(),
-  issueNumber: integer("issue_number").notNull().unique(),
+export const journalIssues = mysqlTable("journal_issues", {
+  id: int("id").autoincrement().primaryKey(),
+  issueNumber: int("issue_number").notNull().unique(),
   title: text("title").notNull(),
   author: text("author").notNull().default("United Pakistan"),
   publishDate: text("publish_date").notNull(),
-  topicsCount: integer("topics_count").notNull().default(8),
-  pagesCount: integer("pages_count").notNull().default(64),
+  topicsCount: int("topics_count").notNull().default(8),
+  pagesCount: int("pages_count").notNull().default(64),
   summary: text("summary").notNull(),
   coverUrl: text("cover_url").notNull().default(""),
   pdfUrl: text("pdf_url").notNull().default(""),
   color: text("color").notNull().default("#0B0B0B"),
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const leadershipProfiles = pgTable("leadership_profiles", {
-  id: serial("id").primaryKey(),
+export const leadershipProfiles = mysqlTable("leadership_profiles", {
+  id: int("id").autoincrement().primaryKey(),
   name: text("name").notNull(),
   role: text("role").notNull(),
   bio: text("bio").notNull().default(""),
   tier: text("tier").notNull().default("working_bureau"),
   photoUrl: text("photo_url").notNull().default(""),
   isFeaturedHome: boolean("is_featured_home").notNull().default(false),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const socialLinks = pgTable("social_links", {
-  id: serial("id").primaryKey(),
-  platform: text("platform").notNull().unique(), // facebook | x | instagram | youtube | tiktok
+export const socialLinks = mysqlTable("social_links", {
+  id: int("id").autoincrement().primaryKey(),
+  platform: varchar("platform", { length: 191 }).notNull().unique(), // facebook | x | instagram | youtube | tiktok
   label: text("label").notNull(),
   handle: text("handle").notNull().default("@unitedpakistan"),
   url: text("url").notNull(),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   isVisible: boolean("is_visible").notNull().default(true),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });
 
-export const mediaAssets = pgTable("media_assets", {
-  id: serial("id").primaryKey(),
+export const mediaAssets = mysqlTable("media_assets", {
+  id: int("id").autoincrement().primaryKey(),
   filename: text("filename").notNull(),
   originalName: text("original_name").notNull(),
   url: text("url").notNull(),
   mimeType: text("mime_type").notNull(),
-  sizeBytes: integer("size_bytes").notNull().default(0),
+  sizeBytes: int("size_bytes").notNull().default(0),
   altText: text("alt_text").notNull().default(""),
   folder: text("folder").notNull().default("uploads"),
-  uploadedBy: integer("uploaded_by").references(() => adminUsers.id, {
+  uploadedBy: int("uploaded_by").references(() => adminUsers.id, {
     onDelete: "set null",
   }),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
-export const contactMessages = pgTable("contact_messages", {
-  id: serial("id").primaryKey(),
+export const contactMessages = mysqlTable("contact_messages", {
+  id: int("id").autoincrement().primaryKey(),
   name: text("name").notNull(),
   phone: text("phone").notNull().default(""),
   email: text("email").notNull(),
@@ -307,8 +306,8 @@ export const contactMessages = pgTable("contact_messages", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
-export const membershipApplications = pgTable("membership_applications", {
-  id: serial("id").primaryKey(),
+export const membershipApplications = mysqlTable("membership_applications", {
+  id: int("id").autoincrement().primaryKey(),
   name: text("name").notNull(),
   email: text("email").notNull(),
   phone: text("phone").notNull(),
@@ -317,26 +316,26 @@ export const membershipApplications = pgTable("membership_applications", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
-export const auditLogs = pgTable("audit_logs", {
-  id: serial("id").primaryKey(),
-  userId: integer("user_id").references(() => adminUsers.id, {
+export const auditLogs = mysqlTable("audit_logs", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("user_id").references(() => adminUsers.id, {
     onDelete: "set null",
   }),
   userEmail: text("user_email").notNull(),
   action: text("action").notNull(), // create | update | delete | login | upload | publish
   resource: text("resource").notNull(),
   resourceId: text("resource_id").notNull().default(""),
-  details: jsonb("details").$type<Record<string, unknown>>().notNull().default({}),
+  details: json("details").$type<Record<string, unknown>>().notNull().default({}),
   ipAddress: text("ip_address").notNull().default(""),
   userAgent: text("user_agent").notNull().default(""),
   deviceLabel: text("device_label").notNull().default(""),
-  before: jsonb("before").$type<Record<string, unknown> | null>(),
-  after: jsonb("after").$type<Record<string, unknown> | null>(),
+  before: json("before").$type<Record<string, unknown> | null>(),
+  after: json("after").$type<Record<string, unknown> | null>(),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
-export const videos = pgTable("videos", {
-  id: serial("id").primaryKey(),
+export const videos = mysqlTable("videos", {
+  id: int("id").autoincrement().primaryKey(),
   title: text("title").notNull(),
   youtubeId: text("youtube_id").notNull(),
   kind: text("kind").notNull().default("video"), // video | playlist
@@ -350,7 +349,7 @@ export const videos = pgTable("videos", {
   duration: text("duration").notNull().default(""),
   publishedDate: text("published_date").notNull().default(""),
   isFeaturedHome: boolean("is_featured_home").notNull().default(true),
-  sortOrder: integer("sort_order").notNull().default(0),
+  sortOrder: int("sort_order").notNull().default(0),
   status: text("status").notNull().default("published"),
   createdAt: timestamp("created_at").notNull().defaultNow(),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
