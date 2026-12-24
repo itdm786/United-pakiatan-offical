@@ -66,6 +66,15 @@ export function SettingsManager({ canEdit }: { canEdit: boolean }) {
     fields: Array<{ name: string; label: string; textarea?: boolean; options?: Array<{ value: string; label: string }> }>;
   }> = [
     {
+      key: "brand",
+      title: "Branding — Logo & Favicon",
+      subtitle: "Change the logo shown in the website header and the browser tab icon.",
+      fields: [
+        { name: "logoUrl", label: "Website Logo URL" },
+        { name: "faviconUrl", label: "Favicon URL" },
+      ],
+    },
+    {
       key: "contact",
       title: "Contact Information",
       subtitle: "Displayed on the Contact page and site-wide Footer.",
@@ -152,13 +161,13 @@ export function SettingsManager({ canEdit }: { canEdit: boolean }) {
                 <label className="block text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--c-muted)] mb-1.5">
                   {f.label}
                 </label>
-                {f.name === "backgroundImage" ? (
+                {(f.name === "backgroundImage" || f.name === "logoUrl" || f.name === "faviconUrl") ? (
                   <div className="flex gap-2">
                     <input
                       disabled={!canEdit}
                       value={settings[sec.key]?.[f.name] || ""}
                       onChange={(e) => updateField(sec.key, f.name, e.target.value)}
-                      placeholder="/images/footer-sunset.jpg"
+                      placeholder={f.name === "logoUrl" ? "/images/logo.png" : f.name === "faviconUrl" ? "/images/favicon.png" : "/images/footer-sunset.jpg"}
                       className="flex-1 h-10 px-3 bg-[var(--c-paper)] border border-[var(--c-hairline)] text-sm focus:outline-none focus:border-[var(--c-text)] disabled:opacity-60"
                     />
                     <button
