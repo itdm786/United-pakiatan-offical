@@ -22,7 +22,7 @@ export async function GET(
     return NextResponse.json({ error: "Invalid filename" }, { status: 400 });
   }
 
-  const ext = path.extname(filename).toLowerCase();
+  const ext = filename.slice(filename.lastIndexOf(".")).toLowerCase();
   const mime = MIME_MAP[ext];
   if (!mime) {
     return NextResponse.json({ error: "Unsupported file type" }, { status: 400 });
