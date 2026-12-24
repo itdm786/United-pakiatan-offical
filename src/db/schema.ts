@@ -1,10 +1,11 @@
 import {
   mysqlTable,
+  int,
+  varchar,
   text,
-  integer,
   boolean,
   timestamp,
-  jsonb,
+  json,
 } from "drizzle-orm/mysql-core";
 
 export const adminUsers = mysqlTable("admin_users", {
