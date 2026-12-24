@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { asc } from "drizzle-orm";
+import { asc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { adminUsers } from "@/db/schema";
 import { hashPassword, recordAudit, requestContext, requireAdmin } from "@/lib/auth";
@@ -48,7 +48,7 @@ export async function POST(req: Request) {
     }
 
     const passwordHash = await hashPassword(parsed.data.password);
-    const [created] = await db
+    const insertResult = await db
       .insert(adminUsers)
       .values({
         name: parsed.data.name,
@@ -56,15 +56,17 @@ export async function POST(req: Request) {
         passwordHash,
         role: parsed.data.role,
         isActive: parsed.data.isActive,
-      })
-      .returning({
-        id: adminUsers.id,
-        name: adminUsers.name,
-        email: adminUsers.email,
-        role: adminUsers.role,
-        isActive: adminUsers.isActive,
-        createdAt: adminUsers.createdAt,
       });
+    const createdId = Number((insertResult as unknown as { insertId?: number }).insertId);
+    const [created] = await db.select({
+      id: adminUsers.id,
+      name: adminUsers.name,
+      email: adminUsers.email,
+      role: adminUsers.role,
+      isActive: adminUsers.isActive,
+      createdAt: adminUsers.createdAt,
+    }).from(adminUsers).where(eq(adminUsers.id, createdId)).limit(1);
+    if (!created) throw new Error("Created admin user could not be read back");
 
     await recordAudit(
       auth.user,
@@ -78,7 +80,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ data: created }, { status: 201 });
   } catch (err: unknown) {
     const pgErr = err as { code?: string; cause?: { code?: string } };
-    if ((pgErr?.code || pgErr?.cause?.code) === "23505") {
+    if (["ER_DUP_ENTRY", "23505"].includes(pgErr?.code || pgErr?.cause?.code || "")) {
       return NextResponse.json({ error: "An admin account with this email already exists." }, { status: 409 });
     }
     console.error("Create admin user error:", err);
