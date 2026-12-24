@@ -48,7 +48,7 @@ export async function POST(req: Request) {
     }
 
     const passwordHash = await hashPassword(parsed.data.password);
-    const [created] = await db
+    const inserted = await db
       .insert(adminUsers)
       .values({
         name: parsed.data.name,
@@ -56,15 +56,21 @@ export async function POST(req: Request) {
         passwordHash,
         role: parsed.data.role,
         isActive: parsed.data.isActive,
-      })
-      .returning({
+      });
+    const userId = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
+    const [created] = await db
+      .select({
         id: adminUsers.id,
         name: adminUsers.name,
         email: adminUsers.email,
         role: adminUsers.role,
         isActive: adminUsers.isActive,
         createdAt: adminUsers.createdAt,
-      });
+      })
+      .from(adminUsers)
+      .where(eq(adminUsers.id, userId))
+      .limit(1);
+    if (!created) throw new Error("Created admin account could not be loaded");
 
     await recordAudit(
       auth.user,
@@ -78,7 +84,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ data: created }, { status: 201 });
   } catch (err: unknown) {
     const pgErr = err as { code?: string; cause?: { code?: string } };
-    if ((pgErr?.code || pgErr?.cause?.code) === "23505") {
+    if (["23505", "ER_DUP_ENTRY", 1062].includes((pgErr?.code || pgErr?.cause?.code) as never)) {
       return NextResponse.json({ error: "An admin account with this email already exists." }, { status: 409 });
     }
     console.error("Create admin user error:", err);
