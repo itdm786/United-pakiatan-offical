@@ -1,6 +1,6 @@
 import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
-import { asc, desc } from "drizzle-orm";
+import { asc, desc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { isValidResource, RESOURCE_REGISTRY } from "@/lib/admin-registry";
 import { recordAudit, requestContext, requireAdmin } from "@/lib/auth";
@@ -78,7 +78,7 @@ export async function POST(
     const table = entry.table as any;
     const inserted = await db.insert(table).values(payload);
     const insertId = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
-    const [created] = await db.select().from(table).where((await import("drizzle-orm")).eq(table.id, insertId)).limit(1);
+    const [created] = await db.select().from(table).where(eq(table.id, insertId)).limit(1);
     if (!created) throw new Error("Inserted record could not be loaded");
 
     await recordAudit(
