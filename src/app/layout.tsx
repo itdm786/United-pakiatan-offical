@@ -45,7 +45,8 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   // Colours chosen in the admin panel are injected server-side, so the first
   // paint already uses the saved theme. The dark palette is scoped to the
   // public site wrapper, so the admin panel is never affected by it.
-  const theme = await getSiteTheme();
+  const [theme, settings] = await Promise.all([getSiteTheme(), getSiteSettingsMap()]);
+  const brand = (settings.brand || {}) as Record<string, string>;
   const light = deriveTokens(theme, "light");
   const dark = deriveTokens(theme, "dark");
   const css =
@@ -61,7 +62,8 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             __html: "try{if(sessionStorage.getItem('up_splash_seen')==='1'){document.documentElement.classList.add('up-splash-seen');}}catch(e){}",
           }}
         />
-        <style id="up-theme" dangerouslySetInnerHTML={{ __html: css }} />\n        {brand.faviconUrl ? <link rel="icon" href={brand.faviconUrl} /> : null}
+        <style id="up-theme" dangerouslySetInnerHTML={{ __html: css }} />
+        {brand.faviconUrl ? <link rel="icon" href={brand.faviconUrl} /> : null}
         <link
           rel="preload"
           href="/fonts/noto-nastaliq-urdu-400.woff2"
