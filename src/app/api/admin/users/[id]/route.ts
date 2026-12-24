@@ -38,18 +38,19 @@ export async function PATCH(
     if (parsed.data.isActive !== undefined) update.isActive = parsed.data.isActive;
     if (parsed.data.password) update.passwordHash = await hashPassword(parsed.data.password);
 
+    await db.update(adminUsers).set(update).where(eq(adminUsers.id, id));
     const [updated] = await db
-      .update(adminUsers)
-      .set(update)
-      .where(eq(adminUsers.id, id))
-      .returning({
+      .select({
         id: adminUsers.id,
         name: adminUsers.name,
         email: adminUsers.email,
         role: adminUsers.role,
         isActive: adminUsers.isActive,
         lastLoginAt: adminUsers.lastLoginAt,
-      });
+      })
+      .from(adminUsers)
+      .where(eq(adminUsers.id, id))
+      .limit(1);
 
     if (!updated) return NextResponse.json({ error: "User not found" }, { status: 404 });
     await recordAudit(auth.user, "update", "admin_users", String(id), { role: updated.role, isActive: updated.isActive }, requestContext(req));
@@ -75,8 +76,9 @@ export async function DELETE(
     return NextResponse.json({ error: "You cannot delete your own active account." }, { status: 400 });
   }
 
-  const [deleted] = await db.delete(adminUsers).where(eq(adminUsers.id, id)).returning({ id: adminUsers.id });
+  const [deleted] = await db.select({ id: adminUsers.id }).from(adminUsers).where(eq(adminUsers.id, id)).limit(1);
   if (!deleted) return NextResponse.json({ error: "User not found" }, { status: 404 });
+  await db.delete(adminUsers).where(eq(adminUsers.id, id));
   await recordAudit(auth.user, "delete", "admin_users", String(id), {}, { ...requestContext(req), before: deleted as unknown as Record<string, unknown> });
   return NextResponse.json({ success: true });
 }
