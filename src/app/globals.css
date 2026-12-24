@@ -836,7 +836,7 @@ html[lang="ur"] .pillar-tab {
   background:
     radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--c-brand) 92%, #000) 0%, color-mix(in srgb, var(--c-brand) 85%, #000) 45%, color-mix(in srgb, var(--c-accent2-deep) 80%, #000) 100%),
     var(--c-brand);
-  animation: preloader-fade 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: preloader-fade 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   will-change: opacity, visibility;
 }
 
@@ -981,7 +981,7 @@ html.up-splash-seen .site-preloader {
 
 @media (prefers-reduced-motion: reduce) {
   .site-preloader {
-    animation-duration: 0.5s;
+    animation-duration: 3s;
     animation-delay: 0s;
     animation-fill-mode: forwards;
     opacity: 1;
