@@ -271,9 +271,9 @@ export function AdminApp({ user }: { user: SessionUser }) {
   );
 
   return (
-    <div className="min-h-screen flex bg-[var(--c-paper)] text-[var(--c-text)]">
+    <div className="h-screen flex overflow-hidden bg-[var(--c-paper)] text-[var(--c-text)]">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:block w-64 shrink-0 sticky top-0 h-screen">
+      <aside className="hidden lg:block w-64 shrink-0 h-screen overflow-hidden">
         {sidebarContent}
       </aside>
 
@@ -289,8 +289,8 @@ export function AdminApp({ user }: { user: SessionUser }) {
       )}
 
       {/* Main Workspace */}
-      <div className="flex-1 min-w-0 flex flex-col">
-        <header className="h-[68px] bg-[var(--c-surface)] border-b border-[var(--c-hairline)] px-4 sm:px-8 flex items-center justify-between gap-4 sticky top-0 z-30">
+      <div className="flex-1 min-w-0 h-screen flex flex-col overflow-hidden">
+        <header className="h-[68px] min-h-[68px] shrink-0 bg-[var(--c-surface)] border-b border-[var(--c-hairline)] px-4 sm:px-8 flex items-center justify-between gap-4 z-30">
           <div className="flex items-center gap-3 min-w-0">
             <button
               type="button"
@@ -318,7 +318,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
           </div>
         </header>
 
-        <main className="flex-1 p-5 sm:p-8 max-w-[1440px] w-full mx-auto">
+        <main className="flex-1 min-h-0 overflow-y-auto overscroll-contain p-5 sm:p-8 max-w-[1440px] w-full mx-auto">
           <div className="mb-7">
             <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[var(--c-text)]">
               {currentHeading.title}
