@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Anton, Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
-import { getSiteTheme } from "@/lib/cms-data";
+import { getSiteTheme, getSiteSettingsMap } from "@/lib/cms-data";
 import { deriveTokens, tokensToCss } from "@/lib/theme";
 import "./globals.css";
 
@@ -61,7 +61,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             __html: "try{if(sessionStorage.getItem('up_splash_seen')==='1'){document.documentElement.classList.add('up-splash-seen');}}catch(e){}",
           }}
         />
-        <style id="up-theme" dangerouslySetInnerHTML={{ __html: css }} />
+        <style id="up-theme" dangerouslySetInnerHTML={{ __html: css }} />\n        {brand.faviconUrl ? <link rel="icon" href={brand.faviconUrl} /> : null}
         <link
           rel="preload"
           href="/fonts/noto-nastaliq-urdu-400.woff2"
