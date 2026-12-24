@@ -9,6 +9,7 @@ import { validateTheme } from "@/lib/theme";
 
 const ALLOWED_KEYS = new Set([
   "brand",
+  "hero_slides",
   "contact",
   "footer",
   "seo_defaults",
