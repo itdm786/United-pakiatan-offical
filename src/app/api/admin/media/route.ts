@@ -62,7 +62,7 @@ export async function POST(req: Request) {
     await fs.writeFile(destPath, Buffer.from(arrayBuf));
 
     const url = `/api/uploads/${safeName}`;
-    const [asset] = await db
+    const inserted = await db
       .insert(mediaAssets)
       .values({
         filename: safeName,
@@ -73,8 +73,10 @@ export async function POST(req: Request) {
         altText: altText || file.name.replace(/\.[^.]+$/, "").replace(/[-_]/g, " "),
         folder,
         uploadedBy: auth.user.id,
-      })
-      .returning();
+      });
+    const assetId = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
+    const [asset] = await db.select().from(mediaAssets).where((await import("drizzle-orm")).eq(mediaAssets.id, assetId)).limit(1);
+    if (!asset) throw new Error("Uploaded media record could not be loaded");
 
     await recordAudit(
       auth.user,
