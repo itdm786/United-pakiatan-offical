@@ -48,8 +48,19 @@ function renderNewsContent(text: string) {
 }
 
 export default async function HomePage() {
-  const data = await getHomepageData();
+  const [data, siteSettings] = await Promise.all([getHomepageData(), getSiteSettingsMap()]);
   const s = data.sections;
+  const storedHeroSlides = (siteSettings.hero_slides as { slides?: Array<{ word?: string; image?: string }> } | undefined)?.slides;
+  const defaultHeroSlides = [
+    { word: "Workers.", image: "/images/hero-workers.jpg" },
+    { word: "Nation.", image: "/images/hero-nation.jpg" },
+    { word: "Youth.", image: "/images/hero-youth.jpg" },
+    { word: "Farmers.", image: "/images/hero-farmers.jpg" },
+  ];
+  const editableHeroSlides = defaultHeroSlides.map((fallback, index) => ({
+    word: storedHeroSlides?.[index]?.word || fallback.word,
+    image: storedHeroSlides?.[index]?.image || fallback.image,
+  }));
 
   const hero = s.hero;
   const about = s.about;
@@ -89,10 +100,7 @@ export default async function HomePage() {
               description={hero.description}
               words={[
                 { word: hero.accent || "People.", image: hero.imageUrl || "/images/hero-rally.jpg" },
-                { word: "Workers.", image: "/images/hero-workers.jpg" },
-                { word: "Nation.", image: "/images/hero-nation.jpg" },
-                { word: "Youth.", image: "/images/hero-youth.jpg" },
-                { word: "Farmers.", image: "/images/hero-farmers.jpg" },
+                ...editableHeroSlides,
               ]}
               button={
                 <JoinButton className="group inline-flex items-center gap-3 px-8 py-4 bg-[var(--c-brand)] text-[var(--c-on-brand)] text-xs font-bold uppercase tracking-[0.22em] hover:bg-[var(--c-accent2-deep)] transition-all duration-300 shadow-[0_12px_30px_rgba(0,0,0,0.28)]">
