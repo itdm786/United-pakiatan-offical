@@ -22,7 +22,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const [created] = await db
+    const insertResult = await db
       .insert(contactMessages)
       .values({
         name: parsed.data.name,
@@ -31,10 +31,10 @@ export async function POST(req: Request) {
         subject: parsed.data.subject,
         message: parsed.data.message,
         isRead: false,
-      })
-      .returning({ id: contactMessages.id, createdAt: contactMessages.createdAt });
+      });
+    const createdId = Number((insertResult as unknown as { insertId?: number }).insertId);
 
-    return NextResponse.json({ success: true, id: created.id }, { status: 201 });
+    return NextResponse.json({ success: true, id: createdId }, { status: 201 });
   } catch (err) {
     console.error("Contact submission error:", err);
     return NextResponse.json({ error: "Unable to send message right now" }, { status: 500 });
