@@ -15,7 +15,7 @@ interface NavbarProps {
   groups: NavGroup[];
 }
 
-export function Navbar({ brandName, groups }: NavbarProps) {
+export function Navbar({ brandName, groups, logoUrl }: NavbarProps) {
   const pathname = usePathname();
   const { openJoinModal } = useSite();
   const [openGroup, setOpenGroup] = useState<string | null>(null);
