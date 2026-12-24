@@ -52,7 +52,7 @@ export async function POST(req: Request) {
     const ext = ALLOWED_MIME[file.type];
     if (!ext) {
       return NextResponse.json(
-        { error: "Unsupported file type. Allowed: JPG, PNG, WEBP, GIF, PDF." },
+        { error: "Unsupported file type. Allowed: JPG, PNG, WEBP, GIF, ICO, PDF." },
         { status: 400 }
       );
     }
@@ -79,7 +79,18 @@ export async function POST(req: Request) {
         uploadedBy: auth.user.id,
       });
     const assetId = Number((insertResult as unknown as { insertId?: number }).insertId);
-    const [asset] = await db.select().from(mediaAssets).where(eq(mediaAssets.id, assetId)).limit(1);
+    const [asset] = await db.select({
+      id: mediaAssets.id,
+      filename: mediaAssets.filename,
+      originalName: mediaAssets.originalName,
+      url: mediaAssets.url,
+      mimeType: mediaAssets.mimeType,
+      sizeBytes: mediaAssets.sizeBytes,
+      altText: mediaAssets.altText,
+      folder: mediaAssets.folder,
+      uploadedBy: mediaAssets.uploadedBy,
+      createdAt: mediaAssets.createdAt,
+    }).from(mediaAssets).where(eq(mediaAssets.id, assetId)).limit(1);
     if (!asset) throw new Error("Uploaded media record could not be read back");
 
     await recordAudit(
