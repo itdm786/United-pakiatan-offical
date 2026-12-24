@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
-import { desc } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { mediaAssets } from "@/db/schema";
 import { recordAudit, requestContext, requireAdmin } from "@/lib/auth";
@@ -62,7 +62,7 @@ export async function POST(req: Request) {
     await fs.writeFile(destPath, Buffer.from(arrayBuf));
 
     const url = `/api/uploads/${safeName}`;
-    const [asset] = await db
+    const insertResult = await db
       .insert(mediaAssets)
       .values({
         filename: safeName,
@@ -73,8 +73,10 @@ export async function POST(req: Request) {
         altText: altText || file.name.replace(/\.[^.]+$/, "").replace(/[-_]/g, " "),
         folder,
         uploadedBy: auth.user.id,
-      })
-      .returning();
+      });
+    const assetId = Number((insertResult as unknown as { insertId?: number }).insertId);
+    const [asset] = await db.select().from(mediaAssets).where(eq(mediaAssets.id, assetId)).limit(1);
+    if (!asset) throw new Error("Uploaded media record could not be read back");
 
     await recordAudit(
       auth.user,
