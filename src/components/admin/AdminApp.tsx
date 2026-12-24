@@ -37,6 +37,7 @@ import { PartyEmblem } from "@/components/PartyEmblem";
 import { ThemeManager } from "./ThemeManager";
 import { SeoDashboard } from "./SeoDashboard";
 import { HomepageManager } from "./HomepageManager";
+import { HeroSlidesManager } from "./HeroSlidesManager";
 import { CollectionManager } from "./CollectionManager";
 import { MediaLibraryView } from "./MediaLibraryModal";
 import { SettingsManager } from "./SettingsManager";
@@ -50,6 +51,7 @@ type ViewKey =
   | "theme"
   | "seo"
   | "homepage_manager"
+  | "hero_slides"
   | keyof typeof COLLECTION_CONFIGS;
 
 const NAV_GROUPS: Array<{
@@ -64,6 +66,7 @@ const NAV_GROUPS: Array<{
     title: "Site Structure",
     items: [
       { key: "homepage_manager", label: "Homepage Manager", icon: LayoutTemplate },
+      { key: "hero_slides", label: "Hero Slider Images", icon: ImageIcon },
       { key: "homepage_sections", label: "Homepage Sections", icon: LayoutTemplate },
       { key: "pages", label: "Pages & SEO", icon: FileText },
       { key: "menu_items", label: "Navigation Menu", icon: Navigation },
@@ -156,7 +159,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
     if (key === "users") return hasPermission(user.role, "admin_users", "read");
     if (key === "audit_logs") return hasPermission(user.role, "audit_logs", "read");
     if (key === "media_library") return hasPermission(user.role, "media_assets", "read");
-    if (key === "settings" || key === "theme" || key === "seo") return hasPermission(user.role, "site_settings", "read");
+    if (key === "settings" || key === "theme" || key === "seo" || key === "hero_slides") return hasPermission(user.role, "site_settings", "read");
     return hasPermission(user.role, key, "read");
   };
 
@@ -165,6 +168,8 @@ export function AdminApp({ user }: { user: SessionUser }) {
       return { title: "Editorial Dashboard", subtitle: "Manage all United Pakistan public pages, publications, media, and inbox submissions." };
     if (active === "homepage_manager")
       return { title: "Homepage Manager", subtitle: "Every homepage band in one place: show/hide, edit content and images, reorder, and add custom sections that appear on the site." };
+    if (active === "hero_slides")
+      return { title: "Hero Slider Images", subtitle: "Edit the four rotating hero background images and animated words." };
     if (active === "media_library")
       return { title: "Media Library", subtitle: "Upload images or PDFs, browse archive photography, and copy asset URLs." };
     if (active === "settings")
@@ -430,6 +435,10 @@ export function AdminApp({ user }: { user: SessionUser }) {
 
           {active === "homepage_manager" && (
             <HomepageManager canEdit={hasPermission(user.role, "homepage_sections", "update")} />
+          )}
+
+          {active === "hero_slides" && (
+            <HeroSlidesManager canEdit={hasPermission(user.role, "site_settings", "update")} />
           )}
 
           {active === "seo" && (
