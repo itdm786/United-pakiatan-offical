@@ -1,6 +1,6 @@
 import { revalidatePath } from "next/cache";
 import { NextResponse } from "next/server";
-import { asc, desc } from "drizzle-orm";
+import { asc, desc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { isValidResource, RESOURCE_REGISTRY } from "@/lib/admin-registry";
 import { recordAudit, requestContext, requireAdmin } from "@/lib/auth";
@@ -76,8 +76,10 @@ export async function POST(
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const table = entry.table as any;
-    const inserted = (await db.insert(table).values(payload).returning()) as Array<Record<string, unknown>>;
-    const created = inserted[0];
+    const inserted = await db.insert(table).values(payload);
+    const insertId = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
+    const [created] = await db.select().from(table).where(eq(table.id, insertId)).limit(1);
+    if (!created) throw new Error("Inserted record could not be loaded");
 
     await recordAudit(
       auth.user,
@@ -93,7 +95,7 @@ export async function POST(
   } catch (err: unknown) {
     const pgErr = err as { code?: string; cause?: { code?: string }; message?: string };
     const code = pgErr?.code || pgErr?.cause?.code;
-    if (code === "23505") {
+    if (code === "23505" || code === "ER_DUP_ENTRY" || code === 1062) {
       return NextResponse.json({ error: "A record with that unique value (slug, email, or issue number) already exists." }, { status: 409 });
     }
     console.error("Create error:", err);

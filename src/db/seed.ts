@@ -2,7 +2,7 @@ import "dotenv/config";
 import fs from "node:fs";
 import path from "node:path";
 import bcrypt from "bcryptjs";
-import { count, eq } from "drizzle-orm";
+import { count, eq, sql } from "drizzle-orm";
 import { db } from "./index";
 import { DEFAULT_THEME } from "../lib/theme";
 import {
@@ -201,7 +201,7 @@ export async function runSeed() {
     await db
       .insert(siteSettings)
       .values(s)
-      .onConflictDoNothing({ target: siteSettings.key });
+      .onDuplicateKeyUpdate({ set: { key: sql`key` } });
   }
 
   // 3. Menu Items (exact original header & footer structure)
@@ -530,7 +530,7 @@ export async function runSeed() {
     await db
       .insert(homepageSections)
       .values({ ...row, status: "published" })
-      .onConflictDoNothing({ target: homepageSections.sectionKey });
+      .onDuplicateKeyUpdate({ set: { sectionKey: sql`sectionKey` } });
   }
 
   // 5. Statistics
@@ -767,7 +767,7 @@ export async function runSeed() {
     await db
       .insert(pages)
       .values({ ...pg, status: "published" })
-      .onConflictDoNothing({ target: pages.slug });
+      .onDuplicateKeyUpdate({ set: { slug: sql`slug` } });
   }
 
   // 7. Ideologies (5)
@@ -785,7 +785,7 @@ export async function runSeed() {
         sortOrder: i + 1,
         status: "published",
       })
-      .onConflictDoNothing({ target: ideologies.slug });
+      .onDuplicateKeyUpdate({ set: { slug: sql`slug` } });
   }
 
   // 8. History Milestones (7)
@@ -854,7 +854,7 @@ export async function runSeed() {
         sortOrder: i + 1,
         status: "published",
       })
-      .onConflictDoNothing({ target: manifestoTopics.slug });
+      .onDuplicateKeyUpdate({ set: { slug: sql`slug` } });
   }
 
   // 11. News Items (6 — first 4 featured on homepage)
@@ -943,7 +943,7 @@ export async function runSeed() {
         sortOrder: i + 1,
         status: "published",
       })
-      .onConflictDoNothing({ target: columns.slug });
+      .onDuplicateKeyUpdate({ set: { slug: sql`slug` } });
   }
 
   // 15. United Times Journal Issues (6 — top 3 featured on homepage)
@@ -965,7 +965,7 @@ export async function runSeed() {
         sortOrder: i + 1,
         status: "published",
       })
-      .onConflictDoNothing({ target: journalIssues.issueNumber });
+      .onDuplicateKeyUpdate({ set: { issueNumber: sql`issueNumber` } });
   }
 
   // 16. Leadership Profiles (8 Working Bureau — first 4 featured on homepage)
@@ -1007,7 +1007,7 @@ export async function runSeed() {
         sortOrder: i + 1,
         isVisible: true,
       })
-      .onConflictDoNothing({ target: socialLinks.platform });
+      .onDuplicateKeyUpdate({ set: { platform: sql`platform` } });
   }
 
   // 18. Media Assets catalog (register existing generated & archive images)
@@ -1131,7 +1131,7 @@ export async function runSeed() {
         "Sardar Abdul Rouf is the Central President of United Pakistan. His messages and seminar addresses are published through the movement's official channels.",
       status: "published",
     })
-    .onConflictDoNothing({ target: pages.slug });
+    .onDuplicateKeyUpdate({ set: { slug: sql`slug` } });
 
   // 20. Hero background pictures for every inner page (fills blanks only).
   const HERO_IMAGES: Record<string, string> = {
