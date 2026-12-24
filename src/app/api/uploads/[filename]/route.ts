@@ -1,5 +1,6 @@
-import fs from "node:fs/promises";
-import path from "node:path";
+import { eq } from "drizzle-orm";
+import { db } from "@/db";
+import { mediaAssets } from "@/db/schema";
 import { NextResponse } from "next/server";
 
 const MIME_MAP: Record<string, string> = {
@@ -8,6 +9,7 @@ const MIME_MAP: Record<string, string> = {
   ".png": "image/png",
   ".webp": "image/webp",
   ".gif": "image/gif",
+  ".ico": "image/x-icon",
   ".pdf": "application/pdf",
 };
 
@@ -26,23 +28,30 @@ export async function GET(
     return NextResponse.json({ error: "Unsupported file type" }, { status: 400 });
   }
 
-  const uploadsDir = path.resolve(process.cwd(), "public", "uploads");
-  const target = path.resolve(uploadsDir, filename);
-  if (!target.startsWith(uploadsDir + path.sep)) {
-    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
-  }
-
   try {
-    const buffer = await fs.readFile(target);
+    const [asset] = await db
+      .select({ fileData: mediaAssets.fileData, mimeType: mediaAssets.mimeType })
+      .from(mediaAssets)
+      .where(eq(mediaAssets.filename, filename))
+      .limit(1);
+
+    if (!asset?.fileData) {
+      return NextResponse.json({ error: "File not found" }, { status: 404 });
+    }
+
+    const buffer = Buffer.from(asset.fileData, "base64");
     return new NextResponse(buffer, {
       status: 200,
       headers: {
         "Content-Type": mime,
+        "Content-Length": String(buffer.byteLength),
         "Cache-Control": "public, max-age=31536000, immutable",
         "X-Content-Type-Options": "nosniff",
+        "Content-Security-Policy": "default-src 'none'; sandbox",
       },
     });
-  } catch {
-    return NextResponse.json({ error: "File not found" }, { status: 404 });
+  } catch (error) {
+    console.error("Media read error:", error);
+    return NextResponse.json({ error: "Unable to read file" }, { status: 500 });
   }
 }
