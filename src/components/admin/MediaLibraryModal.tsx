@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Copy, FileText, Loader2, Trash2, Upload, X } from "lucide-react";
+import { Check, CheckCircle2, Copy, FileText, Loader2, Trash2, Upload, X } from "lucide-react";
 
 export interface MediaAsset {
   id: number;
@@ -34,6 +34,7 @@ export function MediaLibraryView({
   const [loading, setLoading] = useState(true);
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
   const [copiedId, setCopiedId] = useState<number | null>(null);
   const [search, setSearch] = useState("");
 
@@ -56,6 +57,7 @@ export function MediaLibraryView({
     const file = e.target.files?.[0];
     if (!file) return;
     setError("");
+    setSuccess("");
     setUploading(true);
     try {
       const fd = new FormData();
@@ -67,6 +69,7 @@ export function MediaLibraryView({
         setError(json.error || "Upload failed");
       } else {
         setAssets((prev) => [json.data, ...prev]);
+        setSuccess(`${file.name} uploaded successfully. Select it to use it as your logo or favicon, then save changes.`);
       }
     } catch {
       setError("Network error while uploading.");
@@ -125,6 +128,12 @@ export function MediaLibraryView({
           {error}
         </div>
       )}
+      {success && (
+        <div className="mb-4 p-3 bg-green-50 border border-green-200 text-green-800 text-xs font-semibold flex items-start gap-2">
+          <CheckCircle2 className="w-4 h-4 shrink-0" />
+          <span>{success}</span>
+        </div>
+      )}
 
       {loading ? (
         <div className="py-16 text-center text-sm text-[var(--c-muted)] flex items-center justify-center gap-2">
@@ -141,9 +150,7 @@ export function MediaLibraryView({
                 className="group bg-[var(--c-surface)] border border-[var(--c-hairline)] hover:border-[var(--c-brand)] overflow-hidden flex flex-col"
               >
                 <div
-                  className={`aspect-square bg-[var(--c-paper-alt)] relative overflow-hidden flex items-center justify-center ${
-                    onSelect ? "cursor-pointer" : ""
-                  }`}
+                  className={`aspect-square bg-[var(--c-paper-alt)] relative overflow-hidden flex items-center justify-center ${onSelect ? "cursor-pointer" : ""}`}
                   onClick={() => onSelect?.(asset.url)}
                 >
                   {isPdf ? (
