@@ -21,7 +21,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const [created] = await db
+    const inserted = await db
       .insert(membershipApplications)
       .values({
         name: parsed.data.name,
@@ -29,10 +29,10 @@ export async function POST(req: Request) {
         phone: parsed.data.phone,
         message: parsed.data.message,
         status: "new",
-      })
-      .returning({ id: membershipApplications.id, createdAt: membershipApplications.createdAt });
+      });
+    const id = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
 
-    return NextResponse.json({ success: true, id: created.id }, { status: 201 });
+    return NextResponse.json({ success: true, id }, { status: 201 });
   } catch (err) {
     console.error("Join submission error:", err);
     return NextResponse.json({ error: "Unable to submit application right now" }, { status: 500 });
