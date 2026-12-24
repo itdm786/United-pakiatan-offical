@@ -111,7 +111,7 @@ export function MediaLibraryView({
             {uploading ? "Uploading..." : "Upload File"}
             <input
               type="file"
-              accept="image/jpeg,image/png,image/webp,image/gif,application/pdf"
+              accept="image/jpeg,image/png,image/webp,image/gif,image/x-icon,image/vnd.microsoft.icon,application/pdf"
               onChange={handleUpload}
               disabled={uploading}
               className="hidden"
