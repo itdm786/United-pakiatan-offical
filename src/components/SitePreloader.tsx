@@ -13,7 +13,7 @@ const SESSION_FLAG = "up_splash_seen";
  * Pure CSS timing, so it never blocks the app; once it has been seen, later
  * loads in the same browsing session skip it entirely (no flash, no replay).
  */
-export function SitePreloader() {
+export function SitePreloader({ logoUrl }: { logoUrl?: string }) {
   const doneRef = useRef(false);
 
   useEffect(() => {
@@ -45,7 +45,7 @@ export function SitePreloader() {
 
     const timer = setTimeout(() => {
       if (!cancelled) markSeen();
-    }, 2300);
+    }, 3000);
 
     return () => {
       cancelled = true;
@@ -58,7 +58,11 @@ export function SitePreloader() {
       <div className="site-preloader__rings" />
       <div className="site-preloader__inner">
         <div className="site-preloader__disc">
-          <PartyEmblem className="w-[68%] h-[68%]" title="United Pakistan emblem" />
+          {logoUrl ? (
+            <img src={logoUrl} alt="United Pakistan logo" className="no-grayscale w-[72%] h-[72%] object-contain" />
+          ) : (
+            <PartyEmblem className="w-[68%] h-[68%]" title="United Pakistan emblem" />
+          )}
         </div>
       </div>
     </div>
