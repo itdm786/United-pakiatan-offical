@@ -6,6 +6,7 @@ import {
   boolean,
   timestamp,
   json,
+  mediumtext,
 } from "drizzle-orm/mysql-core";
 
 export const adminUsers = mysqlTable("admin_users", {
@@ -286,6 +287,7 @@ export const mediaAssets = mysqlTable("media_assets", {
   filename: text("filename").notNull(),
   originalName: text("original_name").notNull(),
   url: text("url").notNull(),
+  fileData: mediumtext("file_data"),
   mimeType: text("mime_type").notNull(),
   sizeBytes: int("size_bytes").notNull().default(0),
   altText: text("alt_text").notNull().default(""),
