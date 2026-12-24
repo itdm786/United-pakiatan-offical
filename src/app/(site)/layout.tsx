@@ -33,7 +33,7 @@ export default async function SiteLayout({ children }: { children: ReactNode }) 
         <LanguageProvider>
           <SitePreloader />
           <div className="min-h-screen flex flex-col">
-            <Navbar brandName={brand.siteName || "United Pakistan"} groups={headerMenu} />
+            <Navbar brandName={brand.siteName || "United Pakistan"} groups={headerMenu} logoUrl={brand.logoUrl || ""} />
             <main className="flex-1">{children}</main>
             <AnnouncementBar
               items={stats.map((stat) => ({ id: stat.id, value: stat.value, label: stat.label }))}
