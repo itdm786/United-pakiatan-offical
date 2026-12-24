@@ -31,7 +31,7 @@ export default async function SiteLayout({ children }: { children: ReactNode }) 
     <SiteShell initialMode={initialMode}>
       <SiteProvider>
         <LanguageProvider>
-          <SitePreloader />
+          <SitePreloader logoUrl={brand.logoUrl || ""} />
           <div className="min-h-screen flex flex-col">
             <Navbar brandName={brand.siteName || "United Pakistan"} groups={headerMenu} logoUrl={brand.logoUrl || ""} />
             <main className="flex-1">{children}</main>
