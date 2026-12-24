@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
-import { desc } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { mediaAssets } from "@/db/schema";
 import { recordAudit, requestContext, requireAdmin } from "@/lib/auth";
@@ -75,7 +75,7 @@ export async function POST(req: Request) {
         uploadedBy: auth.user.id,
       });
     const assetId = Number((inserted as unknown as [{ insertId?: number }])[0]?.insertId);
-    const [asset] = await db.select().from(mediaAssets).where((await import("drizzle-orm")).eq(mediaAssets.id, assetId)).limit(1);
+    const [asset] = await db.select().from(mediaAssets).where(eq(mediaAssets.id, assetId)).limit(1);
     if (!asset) throw new Error("Uploaded media record could not be loaded");
 
     await recordAudit(
