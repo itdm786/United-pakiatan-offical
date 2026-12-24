@@ -80,7 +80,8 @@ export async function PATCH(
     }
 
     const beforeRows = (await db.select().from(table).where(eq(table.id, id)).limit(1)) as Array<Record<string, unknown>>;
-    const [updated] = await db.update(table).set(payload).where(eq(table.id, id)).returning();
+    await db.update(table).set(payload).where(eq(table.id, id));
+    const [updated] = await db.select().from(table).where(eq(table.id, id)).limit(1);
     if (!updated) return NextResponse.json({ error: "Record not found" }, { status: 404 });
 
     await recordAudit(
@@ -97,7 +98,7 @@ export async function PATCH(
   } catch (err: unknown) {
     const pgErr = err as { code?: string; cause?: { code?: string } };
     const code = pgErr?.code || pgErr?.cause?.code;
-    if (code === "23505") {
+    if (code === "23505" || code === "ER_DUP_ENTRY" || code === 1062) {
       return NextResponse.json({ error: "Duplicate unique value" }, { status: 409 });
     }
     console.error("Update error:", err);
@@ -142,9 +143,9 @@ export async function DELETE(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const table = RESOURCE_REGISTRY[resource].table as any;
   const beforeRows = (await db.select().from(table).where(eq(table.id, id)).limit(1)) as Array<Record<string, unknown>>;
-  const deletedRows = (await db.delete(table).where(eq(table.id, id)).returning()) as Array<Record<string, unknown>>;
-  const deleted = deletedRows[0];
+  const deleted = beforeRows[0];
   if (!deleted) return NextResponse.json({ error: "Record not found" }, { status: 404 });
+  await db.delete(table).where(eq(table.id, id));
 
   await recordAudit(
     auth.user,
