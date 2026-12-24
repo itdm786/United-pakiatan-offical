@@ -98,10 +98,14 @@ export function Navbar({ brandName, groups, logoUrl }: NavbarProps) {
             className="flex items-center gap-2 sm:gap-3 group shrink-0 whitespace-nowrap min-w-0"
             data-testid="nav-logo"
           >
-            <PartyEmblem
-              title="United Pakistan emblem"
-              className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 transition-transform duration-300 group-hover:scale-[1.04] max-sm:w-9 max-sm:h-9 max-[350px]:hidden"
-            />
+            {logoUrl ? (
+              <img src={logoUrl} alt={`${brandName} logo`} className="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.04] max-sm:w-9 max-sm:h-9 max-[350px]:hidden" />
+            ) : (
+              <PartyEmblem
+                title="United Pakistan emblem"
+                className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 transition-transform duration-300 group-hover:scale-[1.04] max-sm:w-9 max-sm:h-9 max-[350px]:hidden"
+              />
+            )}
             <div className="flex flex-col leading-none">
               <span
                 data-no-translate
