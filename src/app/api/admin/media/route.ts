@@ -1,6 +1,4 @@
 import crypto from "node:crypto";
-import fs from "node:fs/promises";
-import path from "node:path";
 import { NextResponse } from "next/server";
 import { desc, eq } from "drizzle-orm";
 import { db } from "@/db";
@@ -12,15 +10,28 @@ const ALLOWED_MIME: Record<string, string> = {
   "image/png": ".png",
   "image/webp": ".webp",
   "image/gif": ".gif",
+  "image/x-icon": ".ico",
+  "image/vnd.microsoft.icon": ".ico",
   "application/pdf": ".pdf",
 };
-const MAX_BYTES = 10 * 1024 * 1024; // 10MB
+const MAX_BYTES = 4 * 1024 * 1024; // 4MB to stay within serverless request limits
 
 export async function GET() {
   const auth = await requireAdmin("media_assets", "read");
   if ("error" in auth) return auth.error;
 
-  const rows = await db.select().from(mediaAssets).orderBy(desc(mediaAssets.id));
+  const rows = await db.select({
+    id: mediaAssets.id,
+    filename: mediaAssets.filename,
+    originalName: mediaAssets.originalName,
+    url: mediaAssets.url,
+    mimeType: mediaAssets.mimeType,
+    sizeBytes: mediaAssets.sizeBytes,
+    altText: mediaAssets.altText,
+    folder: mediaAssets.folder,
+    uploadedBy: mediaAssets.uploadedBy,
+    createdAt: mediaAssets.createdAt,
+  }).from(mediaAssets).orderBy(desc(mediaAssets.id));
   return NextResponse.json({ data: rows });
 }
 
@@ -47,20 +58,12 @@ export async function POST(req: Request) {
     }
 
     if (file.size > MAX_BYTES) {
-      return NextResponse.json({ error: "File exceeds 10 MB limit." }, { status: 400 });
+      return NextResponse.json({ error: "File exceeds 4 MB limit." }, { status: 400 });
     }
 
     const safeName = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}${ext}`;
-    const uploadsDir = path.resolve(process.cwd(), "public", "uploads");
-    await fs.mkdir(uploadsDir, { recursive: true });
-    const destPath = path.resolve(uploadsDir, safeName);
-    if (!destPath.startsWith(uploadsDir + path.sep)) {
-      return NextResponse.json({ error: "Invalid destination" }, { status: 400 });
-    }
-
     const arrayBuf = await file.arrayBuffer();
-    await fs.writeFile(destPath, Buffer.from(arrayBuf));
-
+    const fileData = Buffer.from(arrayBuf).toString("base64");
     const url = `/api/uploads/${safeName}`;
     const insertResult = await db
       .insert(mediaAssets)
@@ -68,6 +71,7 @@ export async function POST(req: Request) {
         filename: safeName,
         originalName: file.name.slice(0, 200),
         url,
+        fileData,
         mimeType: file.type,
         sizeBytes: file.size,
         altText: altText || file.name.replace(/\.[^.]+$/, "").replace(/[-_]/g, " "),
