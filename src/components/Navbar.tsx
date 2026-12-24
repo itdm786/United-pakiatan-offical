@@ -13,6 +13,7 @@ import { ModeToggle } from "./ModeToggle";
 interface NavbarProps {
   brandName: string;
   groups: NavGroup[];
+  logoUrl?: string;
 }
 
 export function Navbar({ brandName, groups, logoUrl }: NavbarProps) {
