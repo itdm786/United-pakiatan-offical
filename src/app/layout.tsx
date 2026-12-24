@@ -64,14 +64,12 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         />
         <style id="up-theme" dangerouslySetInnerHTML={{ __html: css }} />
         {brand.faviconUrl ? <link rel="icon" href={brand.faviconUrl} /> : null}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          rel="preload"
-          href="/fonts/noto-nastaliq-urdu-400.woff2"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap"
         />
-        <link rel="stylesheet" href="/fonts/noto-nastaliq.css" />
       </head>
       <body className="min-h-screen bg-[var(--c-paper)] text-[var(--c-text)] antialiased selection:bg-[var(--c-ink)] selection:text-[var(--c-on-ink)]">
         {children}
