@@ -69,7 +69,7 @@ export function HeroSlidesManager({ canEdit }: { canEdit: boolean }) {
       <div className="bg-[var(--c-surface)] border border-[var(--c-hairline)] p-5 flex items-center justify-between gap-4">
         <div>
           <h2 className="font-display text-xl font-semibold text-[var(--c-text)]">Hero Background Slides</h2>
-          <p className="text-xs text-[var(--c-muted)] mt-1">Edit the four rotating backgrounds and their animated words. The first People slide is managed in Homepage Manager → Hero.</p>
+          <p className="text-xs text-[var(--c-muted)] mt-1">Edit the four rotating backgrounds and their animated words. The main homepage headline and primary hero content are managed in Homepage Manager → Hero.</p>
         </div>
         {canEdit && (
           <button type="button" onClick={save} disabled={saving} className="inline-flex items-center gap-2 px-5 py-3 bg-[var(--c-ink)] text-white text-xs font-bold uppercase tracking-wider disabled:opacity-60">
@@ -86,7 +86,7 @@ export function HeroSlidesManager({ canEdit }: { canEdit: boolean }) {
         {slides.map((slide, index) => (
           <div key={index} className="bg-[var(--c-surface)] border border-[var(--c-hairline)] p-5 space-y-4">
             <div className="flex items-center justify-between">
-              <h3 className="font-bold text-sm text-[var(--c-text)]">Slide {index + 2}</h3>
+              <h3 className="font-bold text-sm text-[var(--c-text)]">Slide {index + 1}</h3>
               <span className="text-[10px] uppercase tracking-wider text-[var(--c-muted)]">Hero background</span>
             </div>
             <div className="aspect-video bg-[var(--c-paper-alt)] border border-[var(--c-hairline)] overflow-hidden">
