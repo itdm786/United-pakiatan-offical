@@ -66,7 +66,7 @@ const NAV_GROUPS: Array<{
     title: "Site Structure",
     items: [
       { key: "homepage_manager", label: "Homepage Manager", icon: LayoutTemplate },
-      { key: "hero_slides", label: "Hero Slider Images", icon: ImageIcon },
+      { key: "hero_slides", label: "Edit 4 Hero Slides", icon: ImageIcon },
       { key: "homepage_sections", label: "Homepage Sections", icon: LayoutTemplate },
       { key: "pages", label: "Pages & SEO", icon: FileText },
       { key: "menu_items", label: "Navigation Menu", icon: Navigation },
@@ -368,6 +368,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
                   </h2>
                   <div className="space-y-2">
                     {[
+                      { key: "hero_slides" as ViewKey, label: "Edit 4 Hero Slides" },
                       { key: "homepage_sections" as ViewKey, label: "Edit Homepage Sections" },
                       { key: "pages" as ViewKey, label: "Edit Inner Pages & SEO" },
                       { key: "manifesto_topics" as ViewKey, label: "Manage Manifesto Policies" },
