@@ -99,7 +99,7 @@ export function Navbar({ brandName, groups, logoUrl }: NavbarProps) {
             data-testid="nav-logo"
           >
             {logoUrl ? (
-              <img src={logoUrl} alt={`${brandName} logo`} className="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.04] max-sm:w-9 max-sm:h-9 max-[350px]:hidden" style={{ filter: "brightness(0) saturate(100%) invert(13%) sepia(96%) saturate(7494%) hue-rotate(355deg) brightness(92%) contrast(115%)" }} />
+              <img src={logoUrl} alt={`${brandName} logo`} className="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.04] max-sm:w-9 max-sm:h-9 max-[350px]:hidden" />
             ) : (
               <PartyEmblem
                 title="United Pakistan emblem"
