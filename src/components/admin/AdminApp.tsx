@@ -42,6 +42,7 @@ import { CollectionManager } from "./CollectionManager";
 import { MediaLibraryView } from "./MediaLibraryModal";
 import { SettingsManager } from "./SettingsManager";
 import { UsersManager } from "./UsersManager";
+import { SecurityMonitor } from "./SecurityMonitor";
 
 type ViewKey =
   | "dashboard"
@@ -116,6 +117,7 @@ const NAV_GROUPS: Array<{
       { key: "seo", label: "SEO Dashboard", icon: Search },
       { key: "users", label: "Admins & Roles", icon: Shield },
       { key: "audit_logs", label: "Audit Log", icon: Activity },
+      { key: "security_monitor", label: "Live Security Monitoring", icon: Shield },
     ],
   },
 ];
@@ -158,6 +160,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
     if (key === "dashboard") return true;
     if (key === "users") return hasPermission(user.role, "admin_users", "read");
     if (key === "audit_logs") return hasPermission(user.role, "audit_logs", "read");
+    if (key === "security_monitor") return user.role === "super_admin";
     if (key === "media_library") return hasPermission(user.role, "media_assets", "read");
     if (key === "settings" || key === "theme" || key === "seo" || key === "hero_slides") return hasPermission(user.role, "site_settings", "read");
     return hasPermission(user.role, key, "read");
