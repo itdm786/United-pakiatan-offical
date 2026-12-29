@@ -70,10 +70,10 @@ export function SettingsManager({ canEdit }: { canEdit: boolean }) {
     {
       key: "brand",
       title: "Branding — Logo & Favicon",
-      subtitle: "Change or remove the logo shown in the website header and browser tab icon.",
+      subtitle: "Change or remove the logo shown in the website header and browser tab icon. The same uploaded logo can be used as the site preloader.",
       fields: [
         { name: "logoUrl", label: "Website Logo URL" },
-        { name: "faviconUrl", label: "Favicon URL" },
+        { name: "faviconUrl", label: "Favicon URL" },\n        { name: "preloaderEnabled", label: "Use Website Logo as Preloader", options: [{ value: "true", label: "Enabled — show logo preloader" }, { value: "false", label: "Disabled — no preloader" }] },
       ],
     },
     {

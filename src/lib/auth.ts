@@ -61,7 +61,7 @@ export function attachSessionCookie(res: NextResponse, token: string, expiresAt:
   res.cookies.set(SESSION_COOKIE_NAME, token, {
     httpOnly: true,
     sameSite: "lax",
-    secure: isHttpsRequest(req),
+    secure: process.env.NODE_ENV === "production" || isHttpsRequest(req),
     path: "/",
     expires: expiresAt,
   });
@@ -71,7 +71,7 @@ export function clearSessionCookie(res: NextResponse, req: Request) {
   res.cookies.set(SESSION_COOKIE_NAME, "", {
     httpOnly: true,
     sameSite: "lax",
-    secure: isHttpsRequest(req),
+    secure: process.env.NODE_ENV === "production" || isHttpsRequest(req),
     path: "/",
     maxAge: 0,
   });
@@ -152,13 +152,13 @@ export function requestContext(req?: Request): AuditContext {
           : /Linux/i.test(ua)
             ? "Linux"
             : "Unknown OS";
-  const browser = /Edg\//i.test(ua)
+  const browser = ua.includes("Edg/")
     ? "Edge"
-    : /Chrome\//i.test(ua)
+    : ua.includes("Chrome/")
       ? "Chrome"
-      : /Firefox\//i.test(ua)
+      : ua.includes("Firefox/")
         ? "Firefox"
-        : /Safari\//i.test(ua)
+        : ua.includes("Safari/")
           ? "Safari"
           : "Unknown browser";
   const device = /Mobile|Android|iPhone/i.test(ua) ? "Mobile" : "Laptop / Desktop";
