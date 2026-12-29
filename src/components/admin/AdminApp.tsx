@@ -68,7 +68,7 @@ const NAV_GROUPS: Array<{
     title: "Site Structure",
     items: [
       { key: "homepage_manager", label: "Homepage Manager", icon: LayoutTemplate },
-      { key: "hero_slides", label: "Edit 4 Hero Slides", icon: ImageIcon },
+      { key: "hero_slides", label: "Hero Slider", icon: ImageIcon },
       { key: "homepage_sections", label: "Homepage Sections", icon: LayoutTemplate },
       { key: "pages", label: "Pages & SEO", icon: FileText },
       { key: "menu_items", label: "Navigation Menu", icon: Navigation },
@@ -173,7 +173,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
     if (active === "homepage_manager")
       return { title: "Homepage Manager", subtitle: "Every homepage band in one place: show/hide, edit content and images, reorder, and add custom sections that appear on the site." };
     if (active === "hero_slides")
-      return { title: "Hero Slider Images", subtitle: "Edit the four rotating hero background images and animated words." };
+      return { title: "Hero Slider", subtitle: "Add, edit, remove and reorder homepage hero background slides and animated words." };
     if (active === "media_library")
       return { title: "Media Library", subtitle: "Upload images or PDFs, browse archive photography, and copy asset URLs." };
     if (active === "settings")
@@ -374,7 +374,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
                   </h2>
                   <div className="space-y-2">
                     {[
-                      { key: "hero_slides" as ViewKey, label: "Edit 4 Hero Slides" },
+                      { key: "hero_slides" as ViewKey, label: "Manage Hero Slider" },
                       { key: "homepage_sections" as ViewKey, label: "Edit Homepage Sections" },
                       { key: "pages" as ViewKey, label: "Edit Inner Pages & SEO" },
                       { key: "manifesto_topics" as ViewKey, label: "Manage Manifesto Policies" },
