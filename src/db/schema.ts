@@ -337,6 +337,23 @@ export const auditLogs = mysqlTable("audit_logs", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
+export const securityEvents = mysqlTable("security_events", {
+  id: int("id").autoincrement().primaryKey(),
+  eventType: varchar("event_type", { length: 64 }).notNull(),
+  ipAddress: varchar("ip_address", { length: 45 }).notNull(),
+  email: varchar("email", { length: 191 }),
+  details: json("details").$type<Record<string, unknown>>().notNull().default({}),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
+export const securityIpBlocks = mysqlTable("security_ip_blocks", {
+  id: int("id").autoincrement().primaryKey(),
+  ipAddress: varchar("ip_address", { length: 45 }).notNull().unique(),
+  reason: varchar("reason", { length: 191 }).notNull(),
+  blockedUntil: timestamp("blocked_until").notNull(),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
 export const videos = mysqlTable("videos", {
   id: int("id").autoincrement().primaryKey(),
   title: text("title").notNull(),
