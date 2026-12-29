@@ -9,8 +9,7 @@
     "typecheck": "tsc --noEmit",
     "db:push": "drizzle-kit push --config=drizzle.config.ts",
     "db:generate": "drizzle-kit generate --config=drizzle.config.ts",
-    "db:seed": "tsx src/db/seed.ts",
-    "prebuild": "npm run db:seed"
+    "db:seed": "tsx src/db/seed.ts"
   },
   "dependencies": {
     "@playwright/test": "^1.66.0",
