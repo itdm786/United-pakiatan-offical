@@ -56,6 +56,7 @@ export default async function SiteLayout({ children }: { children: ReactNode }) 
                 locationShort: contact.locationShort || "Islamabad, Pakistan",
               }}
               groups={footerMenu}
+              logoUrl={brand.logoUrl || ""}
               socials={socials}
             />
           </div>
