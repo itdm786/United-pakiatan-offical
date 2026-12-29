@@ -10,6 +10,12 @@ import {
   requestContext,
   verifyPassword,
 } from "@/lib/auth";
+import {
+  getClientIp,
+  isIpBlocked,
+  recordFailedAdminLogin,
+  recordSuccessfulAdminLogin,
+} from "@/lib/security-monitor";
 
 const loginSchema = z.object({
   email: z.string().trim().email().max(200),
@@ -17,7 +23,15 @@ const loginSchema = z.object({
 });
 
 export async function POST(req: Request) {
+  const ipAddress = getClientIp(req);
   try {
+    if (await isIpBlocked(ipAddress)) {
+      return NextResponse.json(
+        { error: "Too many failed attempts. Try again later." },
+        { status: 429, headers: { "Retry-After": "1800" } }
+      );
+    }
+
     const body = await req.json();
     const parsed = loginSchema.safeParse(body);
     if (!parsed.success) {
@@ -33,11 +47,13 @@ export async function POST(req: Request) {
 
     const user = rows[0];
     if (!user || !user.isActive) {
+      await recordFailedAdminLogin(ipAddress, email);
       return NextResponse.json({ error: "Invalid email or password." }, { status: 401 });
     }
 
     const valid = await verifyPassword(parsed.data.password, user.passwordHash);
     if (!valid) {
+      await recordFailedAdminLogin(ipAddress, email);
       return NextResponse.json({ error: "Invalid email or password." }, { status: 401 });
     }
 
@@ -56,6 +72,7 @@ export async function POST(req: Request) {
     };
 
     await recordAudit(sessionUser, "login", "auth", String(user.id), {}, requestContext(req));
+    await recordSuccessfulAdminLogin(ipAddress, user.email);
 
     const res = NextResponse.json({ user: sessionUser });
     attachSessionCookie(res, token, expiresAt, req);
