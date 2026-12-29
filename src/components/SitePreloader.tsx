@@ -13,7 +13,7 @@ const SESSION_FLAG = "up_splash_seen";
  * Pure CSS timing, so it never blocks the app; once it has been seen, later
  * loads in the same browsing session skip it entirely (no flash, no replay).
  */
-export function SitePreloader({ logoUrl }: { logoUrl?: string }) {
+export function SitePreloader({ logoUrl, enabled = true }: { logoUrl?: string; enabled?: boolean }) {
   const doneRef = useRef(false);
 
   useEffect(() => {
