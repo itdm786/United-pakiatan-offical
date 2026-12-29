@@ -65,7 +65,7 @@ const FIELD_LABELS: Record<string, string> = {
   status: "Visibility",
 };
 
-export function HomepageManager({ canEdit, onEditHeroSlides }: { canEdit: boolean; onEditHeroSlides: () => void }) {
+export function HomepageManager({ canEdit, canEditHeroSlides, onEditHeroSlides }: { canEdit: boolean; canEditHeroSlides: boolean; onEditHeroSlides: () => void }) {
   const [sections, setSections] = useState<Section[]>([]);
   const [loading, setLoading] = useState(true);
   const [editing, setEditing] = useState<number | "new" | null>(null);
@@ -216,7 +216,7 @@ export function HomepageManager({ canEdit, onEditHeroSlides }: { canEdit: boolea
           Homepage Manager · {published}/{sections.length} visible
         </div>
         <div className="flex items-center gap-3">
-          {canEdit && (
+          {canEditHeroSlides && (
             <button type="button" onClick={onEditHeroSlides} className="inline-flex items-center gap-2 px-4 py-2 border border-[var(--c-hairline)] text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--c-text)] hover:border-[var(--c-brand)] hover:text-[var(--c-brand)] transition-colors">
               <ImageIcon className="w-4 h-4" /> Edit 4 Hero Slides
             </button>
