@@ -44,7 +44,7 @@ export function Footer({ footerSettings, contactSettings, groups, socials, logoU
           <div className="col-span-2 lg:col-span-2 pr-4 text-center sm:text-start">
             <Link href="/" className="inline-flex items-center gap-3 mb-5 mx-auto sm:mx-0 group">
               {logoUrl ? (
-                <img src={logoUrl} alt={`${footerSettings.brand} logo`} loading="lazy" className="w-12 h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.05]" style={{ filter: "brightness(0) saturate(100%) invert(13%) sepia(96%) saturate(7494%) hue-rotate(355deg) brightness(92%) contrast(115%)" }} />
+                <img src={logoUrl} alt={`${footerSettings.brand} logo`} loading="lazy" className="w-12 h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.05]" />
               ) : (
                 <PartyEmblem title="United Pakistan emblem" className="w-12 h-12 shrink-0 transition-transform duration-300 group-hover:scale-[1.05]" />
               )}
