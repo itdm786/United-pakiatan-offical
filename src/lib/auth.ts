@@ -152,13 +152,13 @@ export function requestContext(req?: Request): AuditContext {
           : /Linux/i.test(ua)
             ? "Linux"
             : "Unknown OS";
-  const browser = /Edg\\//i.test(ua)
+  const browser = ua.includes("Edg/")
     ? "Edge"
-    : /Chrome\\//i.test(ua)
+    : ua.includes("Chrome/")
       ? "Chrome"
-      : /Firefox\\//i.test(ua)
+      : ua.includes("Firefox/")
         ? "Firefox"
-        : /Safari\\//i.test(ua)
+        : ua.includes("Safari/")
           ? "Safari"
           : "Unknown browser";
   const device = /Mobile|Android|iPhone/i.test(ua) ? "Mobile" : "Laptop / Desktop";
