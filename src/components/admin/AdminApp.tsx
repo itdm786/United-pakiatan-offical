@@ -441,7 +441,7 @@ export function AdminApp({ user }: { user: SessionUser }) {
           )}
 
           {active === "homepage_manager" && (
-            <HomepageManager canEdit={hasPermission(user.role, "homepage_sections", "update")} onEditHeroSlides={() => setActive("hero_slides")} />
+            <HomepageManager canEdit={hasPermission(user.role, "homepage_sections", "update")} canEditHeroSlides={hasPermission(user.role, "site_settings", "update")} onEditHeroSlides={() => setActive("hero_slides")} />
           )}
 
           {active === "hero_slides" && (
