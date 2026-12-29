@@ -57,10 +57,11 @@ export default async function HomePage() {
     { word: "Youth.", image: "/images/hero-youth.jpg" },
     { word: "Farmers.", image: "/images/hero-farmers.jpg" },
   ];
-  const editableHeroSlides = defaultHeroSlides.map((fallback, index) => ({
-    word: storedHeroSlides?.[index]?.word || fallback.word,
-    image: storedHeroSlides?.[index]?.image || fallback.image,
-  }));
+  const editableHeroSlides = Array.isArray(storedHeroSlides) && storedHeroSlides.length
+    ? storedHeroSlides
+        .filter((slide) => slide && typeof slide.word === "string" && typeof slide.image === "string")
+        .map((slide) => ({ word: slide.word!, image: slide.image! }))
+    : defaultHeroSlides;
 
   const hero = s.hero;
   const about = s.about;
