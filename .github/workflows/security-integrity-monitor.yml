@@ -1,0 +1,67 @@
+name: Security and File Integrity Monitor
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity-monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detect changes to security-sensitive files
+        id: integrity
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${{ github.event_name }}" == "push" ]]; then
+            RANGE="${{ github.event.before }}..${{ github.sha }}"
+            if [[ "${{ github.event.before }}" =~ ^0+$ ]]; then
+              RANGE="HEAD~1..HEAD"
+            fi
+            CHANGED="$(git diff --name-only "$RANGE" || true)"
+          else
+            CHANGED="$(git log --since='24 hours ago' --name-only --pretty=format: | sort -u)"
+          fi
+
+          WATCHED="$(printf '%s\n' "$CHANGED" | grep -E '^(src/lib/auth\.ts|src/lib/security-monitor\.ts|src/db/schema\.ts|src/app/api/admin/|next\.config\.ts|middleware\.ts|proxy\.ts|\.github/workflows/)' || true)"
+          if [[ -n "$WATCHED" ]]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            {
+              echo "files<<EOF"
+              printf '%s\n' "$WATCHED"
+              echo "EOF"
+            } >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Send integrity alert
+        if: steps.integrity.outputs.changed == 'true'
+        env:
+          WEBHOOK_URL: ${{ secrets.SECURITY_ALERT_WEBHOOK_URL }}
+          CHANGED_FILES: ${{ steps.integrity.outputs.files }}
+          COMMIT_SHA: ${{ github.sha }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          MESSAGE="United Pakistan integrity alert: security-sensitive repository files changed. Repository: $REPOSITORY. Commit: $COMMIT_SHA. Files: $CHANGED_FILES"
+          if [[ -z "$WEBHOOK_URL" ]]; then
+            echo "::warning::SECURITY_ALERT_WEBHOOK_URL is not configured. $MESSAGE"
+            exit 0
+          fi
+          PAYLOAD="$(jq -n --arg text "$MESSAGE" --arg content "$MESSAGE" '{text:$text,content:$content}')"
+          curl --fail --silent --show-error -X POST "$WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            --data "$PAYLOAD"
