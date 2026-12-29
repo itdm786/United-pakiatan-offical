@@ -18,12 +18,18 @@ export function getClientIp(req: Request): string {
 
 export async function isIpBlocked(ipAddress: string): Promise<boolean> {
   if (ipAddress === "unknown") return false;
-  const rows = await db
-    .select({ id: securityIpBlocks.id })
-    .from(securityIpBlocks)
-    .where(and(eq(securityIpBlocks.ipAddress, ipAddress), gt(securityIpBlocks.blockedUntil, new Date())))
-    .limit(1);
-  return rows.length > 0;
+  try {
+    const rows = await db
+      .select({ id: securityIpBlocks.id })
+      .from(securityIpBlocks)
+      .where(and(eq(securityIpBlocks.ipAddress, ipAddress), gt(securityIpBlocks.blockedUntil, new Date())))
+      .limit(1);
+    return rows.length > 0;
+  } catch (error) {
+    // Keep authentication available during rollout if the security tables have not yet been migrated.
+    console.error("IP block lookup unavailable; run npm run db:push:", error);
+    return false;
+  }
 }
 
 async function sendSecurityAlert(title: string, details: Record<string, unknown>) {
@@ -69,35 +75,41 @@ export async function recordFailedAdminLogin(ipAddress: string, email: string) {
   await recordSecurityEvent("admin_login_failed", ipAddress, email);
   if (ipAddress === "unknown") return { blocked: false };
 
-  const since = new Date(Date.now() - LOGIN_WINDOW_MS);
-  const recentFailures = await db
-    .select({ id: securityEvents.id })
-    .from(securityEvents)
-    .where(and(
-      eq(securityEvents.ipAddress, ipAddress),
-      eq(securityEvents.eventType, "admin_login_failed"),
-      gt(securityEvents.createdAt, since)
-    ))
-    .limit(FAILED_LOGIN_LIMIT);
+  try {
+    const since = new Date(Date.now() - LOGIN_WINDOW_MS);
+    const recentFailures = await db
+      .select({ id: securityEvents.id })
+      .from(securityEvents)
+      .where(and(
+        eq(securityEvents.ipAddress, ipAddress),
+        eq(securityEvents.eventType, "admin_login_failed"),
+        gt(securityEvents.createdAt, since)
+      ))
+      .limit(FAILED_LOGIN_LIMIT);
 
-  if (recentFailures.length < FAILED_LOGIN_LIMIT) return { blocked: false };
+    if (recentFailures.length < FAILED_LOGIN_LIMIT) return { blocked: false };
 
-  const blockedUntil = new Date(Date.now() + BLOCK_DURATION_MS);
-  await db.insert(securityIpBlocks).values({
-    ipAddress,
-    reason: "5 or more failed admin logins within 15 minutes",
-    blockedUntil,
-  }).onDuplicateKeyUpdate({
-    set: {
-      reason: "Repeated failed admin login attempts",
+    const blockedUntil = new Date(Date.now() + BLOCK_DURATION_MS);
+    await db.insert(securityIpBlocks).values({
+      ipAddress,
+      reason: "5 or more failed admin logins within 15 minutes",
       blockedUntil,
-    },
-  });
-  await recordSecurityEvent("admin_ip_auto_blocked", ipAddress, email, {
-    failedAttempts: recentFailures.length,
-    blockedUntil: blockedUntil.toISOString(),
-  }, true);
-  return { blocked: true, blockedUntil };
+    }).onDuplicateKeyUpdate({
+      set: {
+        reason: "Repeated failed admin login attempts",
+        blockedUntil,
+      },
+    });
+    await recordSecurityEvent("admin_ip_auto_blocked", ipAddress, email, {
+      failedAttempts: recentFailures.length,
+      blockedUntil: blockedUntil.toISOString(),
+    }, true);
+    return { blocked: true, blockedUntil };
+  } catch (error) {
+    // Failed-login handling must not turn an invalid password response into a server error.
+    console.error("Failed-login monitoring unavailable; run npm run db:push:", error);
+    return { blocked: false };
+  }
 }
 
 export async function recordSuccessfulAdminLogin(ipAddress: string, email: string) {
