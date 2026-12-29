@@ -53,6 +53,7 @@ type ViewKey =
   | "seo"
   | "homepage_manager"
   | "hero_slides"
+  | "security_monitor"
   | keyof typeof COLLECTION_CONFIGS;
 
 const NAV_GROUPS: Array<{
@@ -183,6 +184,8 @@ export function AdminApp({ user }: { user: SessionUser }) {
       return { title: "Theme Colors", subtitle: "Choose black, white and two colours. Every change is saved and applied to the public site." };
     if (active === "users")
       return { title: "Admins & Role Permissions", subtitle: "Manage CMS accounts and role-based access control." };
+    if (active === "security_monitor")
+      return { title: "Live Security Monitoring", subtitle: "Review recent attack signals, failed admin logins and automatically blocked IP addresses." };
     const cfg = COLLECTION_CONFIGS[active];
     return { title: cfg?.title || active, subtitle: cfg?.subtitle || "" };
   })();
@@ -455,6 +458,10 @@ export function AdminApp({ user }: { user: SessionUser }) {
 
           {active === "users" && (
             <UsersManager currentUserRole={user.role} currentUserId={user.id} />
+          )}
+
+          {active === "security_monitor" && user.role === "super_admin" && (
+            <SecurityMonitor />
           )}
 
           {active in COLLECTION_CONFIGS && (
