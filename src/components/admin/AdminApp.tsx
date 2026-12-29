@@ -162,8 +162,9 @@ export function AdminApp({ user }: { user: SessionUser }) {
     if (key === "users") return hasPermission(user.role, "admin_users", "read");
     if (key === "audit_logs") return hasPermission(user.role, "audit_logs", "read");
     if (key === "security_monitor") return user.role === "super_admin";
+    if (key === "hero_slides") return true;
     if (key === "media_library") return hasPermission(user.role, "media_assets", "read");
-    if (key === "settings" || key === "theme" || key === "seo" || key === "hero_slides") return hasPermission(user.role, "site_settings", "read");
+    if (key === "settings" || key === "theme" || key === "seo") return hasPermission(user.role, "site_settings", "read");
     return hasPermission(user.role, key, "read");
   };
 
